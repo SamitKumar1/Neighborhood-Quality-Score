@@ -7,7 +7,7 @@ A full-stack project for exploring and scoring neighborhood quality using docume
 - `frontend/` — user interface source code
 - `backend/` — API, application services, data models, and tests
 - `database/` — database initialization and notes
-- `docs/` — implementation plan, indicator definitions, scoring method, and architecture decisions
+- `docs/` — product and implementation documentation, including the [conceptual database design](docs/database-design.md)
 
 ## Local development
 
