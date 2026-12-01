@@ -1,0 +1,10 @@
+station_id,station_name,latitude,longitude,timestamp,PM2.5,PM10,AQI,source
+dasna_dehat_ghaziabad_uppcb,"Dasna Dehat, Ghaziabad-UPPCB",28.684514,77.536291,01-12-2026 11:00:00,268.0,186.0,,data.gov.in - CPCB
+govindpuram_ghaziabad_uppcb,"Govindpuram, Ghaziabad - UPPCB",28.694528,77.494705,01-12-2026 11:00:00,228.0,,,data.gov.in - CPCB
+indirapuram_ghaziabad_uppcb,"Indirapuram, Ghaziabad - UPPCB",28.646233,77.358075,01-12-2026 11:00:00,231.0,185.0,,data.gov.in - CPCB
+loni_ghaziabad_uppcb,"Loni, Ghaziabad - UPPCB",28.757294,77.278792,01-12-2026 11:00:00,220.0,135.0,,data.gov.in - CPCB
+new_tehsil_loni_ghaziabad_uppcb,"New Tehsil-Loni, Ghaziabad-UPPCB",28.737621,77.311662,01-12-2026 11:00:00,268.0,226.0,,data.gov.in - CPCB
+sanjay_nagar_ghaziabad_uppcb,"Sanjay Nagar, Ghaziabad - UPPCB",28.685382,77.453839,01-12-2026 11:00:00,243.0,153.0,,data.gov.in - CPCB
+vasundhara_ghaziabad_uppcb,"Vasundhara, Ghaziabad - UPPCB",28.6603346,77.3572563,01-12-2026 11:00:00,,147.0,,data.gov.in - CPCB
+ved_vihar_loni_ghaziabad_uppcb,"Ved Vihar-Loni, Ghaziabad - UPPCB",28.739153,77.273668,01-12-2026 11:00:00,,191.0,,data.gov.in - CPCB
+wave_city_ghaziabad_uppcb,"Wave City, Ghaziabad - UPPCB",28.646675,77.489049,01-12-2026 11:00:00,343.0,297.0,,data.gov.in - CPCB

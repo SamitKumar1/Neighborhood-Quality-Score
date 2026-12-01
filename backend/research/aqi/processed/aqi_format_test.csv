@@ -1,0 +1,64 @@
+country,state,city,station,last_update,latitude,longitude,pollutant_id,pollutant_min,pollutant_max,pollutant_avg
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,NH3,5,24,12
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,OZONE,4,14,8
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,SO2,NA,NA,NA
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,PM2.5,83,347,234
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,CO,30,35,32
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,NH3,10,12,11
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,SO2,8,8,8
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,NH3,0,5,2
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,CO,47,81,70
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,PM2.5,96,339,264
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,PM10,98,204,147
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,CO,8,72,33
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,SO2,15,31,24
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,OZONE,24,25,24
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,CO,8,108,61
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,NO2,6,74,37
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,NH3,NA,NA,NA
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,OZONE,5,43,13
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,PM10,85,195,152
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,NO2,22,86,53
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,CO,71,107,96
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,PM10,121,337,191
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,NO2,34,147,91
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,SO2,4,50,10
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,PM2.5,18,419,283
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,PM10,13,500,225
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,PM2.5,227,421,331
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,NO2,NA,NA,NA
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,SO2,2,8,4
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,SO2,6,30,14
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,PM10,106,257,189
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,NO2,13,142,75
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,PM10,118,315,185
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,PM10,95,237,154
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,PM2.5,60,323,219
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,OZONE,7,15,9
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,PM2.5,118,352,270
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,NH3,NA,NA,NA
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,NH3,7,10,9
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,PM2.5,78,350,246
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,NO2,42,115,71
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,PM2.5,232,416,343
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,PM10,160,434,296
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,SO2,9,32,16
+India,"Uttar Pradesh",Ghaziabad,"Wave City, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646675,77.489049,CO,25,37,33
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,OZONE,3,87,21
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,SO2,6,18,11
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,OZONE,3,26,8
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,NH3,NA,NA,NA
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,SO2,7,15,10
+India,"Uttar Pradesh",Ghaziabad,"Govindpuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.694528,77.494705,OZONE,3,15,6
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,PM2.5,74,357,220
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,PM10,67,242,135
+India,"Uttar Pradesh",Ghaziabad,"Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.757294,77.278792,NH3,3,18,10
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,NO2,19,245,105
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,NH3,NA,NA,NA
+India,"Uttar Pradesh",Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.737621,77.311662,CO,70,103,95
+India,"Uttar Pradesh",Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.739153,77.273668,CO,74,103,94
+India,"Uttar Pradesh",Ghaziabad,"Vasundhara, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.6603346,77.3572563,NO2,63,156,116
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,CO,55,93,78
+India,"Uttar Pradesh",Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB","01-12-2026 12:00:00",28.684514,77.536291,OZONE,2,38,7
+India,"Uttar Pradesh",Ghaziabad,"Indirapuram, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.646233,77.358075,NO2,44,113,72
+India,"Uttar Pradesh",Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB","01-12-2026 12:00:00",28.685382,77.453839,OZONE,11,59,20

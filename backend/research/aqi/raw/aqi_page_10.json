@@ -1,0 +1,226 @@
+{
+    "index_name": "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69",
+    "title": "Real time Air Quality Index from various locations",
+    "desc": "Real time Air Quality Index from various locations",
+    "org_type": "Central",
+    "org": [
+        "Ministry of Environment, Forest and Climate Change",
+        "Central Pollution Control Board"
+    ],
+    "sector": [
+        "Environment and Forest",
+        "Industrial Air Pollution",
+        "Residential Air Pollution",
+        "Vehicular Air Pollution"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "a3e7afc6-b799-4ede-b143-8e074b27e062",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1470249000,
+    "updated": 1796105113,
+    "created_date": "2016-04-08T00:00:00Z",
+    "updated_date": "2026-12-01T06:05:13Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "air_quality",
+        "type": "3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69"
+    },
+    "field": [
+        {
+            "name": "country",
+            "id": "country",
+            "type": "keyword"
+        },
+        {
+            "name": "state",
+            "id": "state",
+            "type": "keyword"
+        },
+        {
+            "name": "city",
+            "id": "city",
+            "type": "keyword"
+        },
+        {
+            "name": "station",
+            "id": "station",
+            "type": "keyword"
+        },
+        {
+            "name": "last_update",
+            "id": "last_update",
+            "type": "keyword"
+        },
+        {
+            "name": "latitude",
+            "id": "latitude",
+            "type": "keyword"
+        },
+        {
+            "name": "longitude",
+            "id": "longitude",
+            "type": "keyword"
+        },
+        {
+            "name": "pollutant_id",
+            "id": "pollutant_id",
+            "type": "keyword"
+        },
+        {
+            "name": "pollutant_min",
+            "id": "min_value",
+            "type": "keyword"
+        },
+        {
+            "name": "pollutant_max",
+            "id": "max_value",
+            "type": "keyword"
+        },
+        {
+            "name": "pollutant_avg",
+            "id": "avg_value",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 63,
+    "count": 10,
+    "limit": "10",
+    "offset": "10",
+    "records": [
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "New Tehsil-Loni, Ghaziabad-UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.737621",
+            "longitude": "77.311662",
+            "pollutant_id": "CO",
+            "min_value": "83",
+            "max_value": "105",
+            "avg_value": "99"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Ved Vihar-Loni, Ghaziabad - UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.739153",
+            "longitude": "77.273668",
+            "pollutant_id": "CO",
+            "min_value": "88",
+            "max_value": "104",
+            "avg_value": "98"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Vasundhara, Ghaziabad - UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.6603346",
+            "longitude": "77.3572563",
+            "pollutant_id": "SO2",
+            "min_value": "6",
+            "max_value": "37",
+            "avg_value": "15"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Dasna Dehat, Ghaziabad-UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.684514",
+            "longitude": "77.536291",
+            "pollutant_id": "PM2.5",
+            "min_value": "118",
+            "max_value": "352",
+            "avg_value": "268"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Dasna Dehat, Ghaziabad-UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.684514",
+            "longitude": "77.536291",
+            "pollutant_id": "NO2",
+            "min_value": "13",
+            "max_value": "142",
+            "avg_value": "75"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Indirapuram, Ghaziabad - UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.646233",
+            "longitude": "77.358075",
+            "pollutant_id": "SO2",
+            "min_value": "15",
+            "max_value": "33",
+            "avg_value": "24"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Wave City, Ghaziabad - UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.646675",
+            "longitude": "77.489049",
+            "pollutant_id": "OZONE",
+            "min_value": "5",
+            "max_value": "25",
+            "avg_value": "9"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "New Tehsil-Loni, Ghaziabad-UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.737621",
+            "longitude": "77.311662",
+            "pollutant_id": "NH3",
+            "min_value": "NA",
+            "max_value": "NA",
+            "avg_value": "NA"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "New Tehsil-Loni, Ghaziabad-UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.737621",
+            "longitude": "77.311662",
+            "pollutant_id": "SO2",
+            "min_value": "6",
+            "max_value": "18",
+            "avg_value": "11"
+        },
+        {
+            "country": "India",
+            "state": "Uttar Pradesh",
+            "city": "Ghaziabad",
+            "station": "Ved Vihar-Loni, Ghaziabad - UPPCB",
+            "last_update": "01-12-2026 11:00:00",
+            "latitude": "28.739153",
+            "longitude": "77.273668",
+            "pollutant_id": "SO2",
+            "min_value": "2",
+            "max_value": "8",
+            "avg_value": "4"
+        }
+    ]
+}

@@ -1,0 +1,263 @@
+{
+  "Vasundhara, Ghaziabad, Uttar Pradesh, India": [
+    {
+      "candidate_number": 1,
+      "latitude": 28.6619725,
+      "longitude": 77.3732972,
+      "display_name": "Vasundhara, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "node",
+      "osm_id": 10811272468,
+      "category": null,
+      "type": "suburb",
+      "boundingbox": [
+        "28.6419725",
+        "28.6819725",
+        "77.3532972",
+        "77.3932972"
+      ],
+      "address": {
+        "suburb": "Vasundhara",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    },
+    {
+      "candidate_number": 2,
+      "latitude": 28.6628814,
+      "longitude": 77.3757245,
+      "display_name": "Vasundhara, Ghaziabad, Uttar Pradesh, 201012, India",
+      "osm_type": "way",
+      "osm_id": 513482517,
+      "category": null,
+      "type": "residential",
+      "boundingbox": [
+        "28.6488052",
+        "28.6721610",
+        "77.3505111",
+        "77.3993228"
+      ],
+      "address": {
+        "residential": "Vasundhara",
+        "suburb": "Vasundhara",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201012",
+        "country": "India",
+        "country_code": "in"
+      }
+    }
+  ],
+  "Vaishali, Ghaziabad, Uttar Pradesh, India": [
+    {
+      "candidate_number": 1,
+      "latitude": 28.6496701,
+      "longitude": 77.339575,
+      "display_name": "Vaishali, Madan Mohan Malviya Marg, Vaishali, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "node",
+      "osm_id": 10314380322,
+      "category": null,
+      "type": "station",
+      "boundingbox": [
+        "28.6446701",
+        "28.6546701",
+        "77.3345750",
+        "77.3445750"
+      ],
+      "address": {
+        "railway": "Vaishali",
+        "road": "Madan Mohan Malviya Marg",
+        "suburb": "Vaishali",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    },
+    {
+      "candidate_number": 2,
+      "latitude": 28.6471629,
+      "longitude": 77.3346949,
+      "display_name": "Vaishali, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "node",
+      "osm_id": 10811714127,
+      "category": null,
+      "type": "suburb",
+      "boundingbox": [
+        "28.6271629",
+        "28.6671629",
+        "77.3146949",
+        "77.3546949"
+      ],
+      "address": {
+        "suburb": "Vaishali",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    }
+  ],
+  "Indirapuram, Ghaziabad, Uttar Pradesh, India": [
+    {
+      "candidate_number": 1,
+      "latitude": 28.6380466,
+      "longitude": 77.3644168,
+      "display_name": "Windsor Park, Indirapuram, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "way",
+      "osm_id": 113685210,
+      "category": null,
+      "type": "neighbourhood",
+      "boundingbox": [
+        "28.6373140",
+        "28.6387641",
+        "77.3628684",
+        "77.3658270"
+      ],
+      "address": {
+        "neighbourhood": "Windsor Park, Indirapuram",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    },
+    {
+      "candidate_number": 2,
+      "latitude": 28.6399139,
+      "longitude": 77.3683422,
+      "display_name": "Indirapuram Habitat Center, Doctor Sushila Naiyar Marg, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "way",
+      "osm_id": 536967391,
+      "category": null,
+      "type": "mall",
+      "boundingbox": [
+        "28.6393694",
+        "28.6403586",
+        "77.3677567",
+        "77.3693210"
+      ],
+      "address": {
+        "shop": "Indirapuram Habitat Center",
+        "road": "Doctor Sushila Naiyar Marg",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    },
+    {
+      "candidate_number": 3,
+      "latitude": 28.6479107,
+      "longitude": 77.3763943,
+      "display_name": "DPS Indirapuram, BN Tripathi Marg, Vasundhara, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "way",
+      "osm_id": 1548186959,
+      "category": null,
+      "type": "school",
+      "boundingbox": [
+        "28.6474010",
+        "28.6484205",
+        "77.3759014",
+        "77.3768872"
+      ],
+      "address": {
+        "amenity": "DPS Indirapuram",
+        "road": "BN Tripathi Marg",
+        "suburb": "Vasundhara",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    }
+  ],
+  "Pratap Vihar, Ghaziabad, Uttar Pradesh, India": [
+    {
+      "candidate_number": 1,
+      "latitude": 28.6444638,
+      "longitude": 77.4097432,
+      "display_name": "Pratap Vihar, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "node",
+      "osm_id": 4009531294,
+      "category": null,
+      "type": "locality",
+      "boundingbox": [
+        "28.6344638",
+        "28.6544638",
+        "77.3997432",
+        "77.4197432"
+      ],
+      "address": {
+        "locality": "Pratap Vihar",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    }
+  ],
+  "Mohan Nagar, Ghaziabad, Uttar Pradesh, India": [
+    {
+      "candidate_number": 1,
+      "latitude": 28.6785372,
+      "longitude": 77.3840026,
+      "display_name": "Mohan Nagar, GT Road, Rajendra Nagar, Ghaziabad, Uttar Pradesh, 201001, India",
+      "osm_type": "node",
+      "osm_id": 6397652318,
+      "category": null,
+      "type": "station",
+      "boundingbox": [
+        "28.6735372",
+        "28.6835372",
+        "77.3790026",
+        "77.3890026"
+      ],
+      "address": {
+        "railway": "Mohan Nagar",
+        "road": "GT Road",
+        "suburb": "Rajendra Nagar",
+        "city": "Ghaziabad",
+        "county": "Ghaziabad",
+        "state_district": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "ISO3166-2-lvl4": "IN-UP",
+        "postcode": "201001",
+        "country": "India",
+        "country_code": "in"
+      }
+    }
+  ]
+}
