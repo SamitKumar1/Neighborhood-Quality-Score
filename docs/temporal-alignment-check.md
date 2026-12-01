@@ -47,3 +47,20 @@ This check records the time covered by each source, whether observations overlap
 ## Current status
 
 No source-specific temporal ranges have been verified in this document yet. Populate the table from the actual candidate datasets documented in `data-source-research.md` and the indicator research files under `phase-2/`. Do not mark an indicator as historically comparable or ML-eligible until the overlap and alignment rule have been checked.
+
+## ML Eligibility Rules
+- **Yes:** Sufficient historical overlap with property prices, comparable measurements, appropriate geographic coverage, usable data.
+- **Conditional:** Some historical overlap exists, but gaps, inconsistent frequency, or geographic limits need handling.
+- **No:** Historical data starts too late, cannot be reliably retrieved, or isn't comparable. *(Note: Can still be used for Current Quality Score, just not historical ML training.)*
+
+| Indicator | Data source | Earliest available period | Latest available period | Temporal frequency | Geographic resolution | Continuity | Earliest price-data period | Historical overlap | ML eligibility | Reason |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| AQI | Pending | — | — | — | — | — | — | — | Pending | — |
+| Crime | Pending | — | — | — | — | — | — | — | Pending | — |
+| Schools | Pending | — | — | — | — | — | — | — | Pending | — |
+| Healthcare | Pending | — | — | — | — | — | — | — | Pending | — |
+| Green cover | Pending | — | — | — | — | — | — | — | Pending | — |
+| Water | Pending | — | — | — | — | — | — | — | Pending | — |
+| Power | Pending | — | — | — | — | — | — | — | Pending | — |
+| Metro / Infrastructure | Pending | — | — | — | — | — | — | — | Pending | — |
+| Property prices | Pending | — | — | — | — | — | — | — | Pending | — |
