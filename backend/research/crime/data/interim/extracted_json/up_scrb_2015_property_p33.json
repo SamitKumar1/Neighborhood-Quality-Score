@@ -1,0 +1,56 @@
+{
+  "headers": [
+    [
+      "SL.",
+      "District/ Range/ Zone",
+      "Dacoity With Murder",
+      "Other Dacoity",
+      "Robbery",
+      "Criminal Trespass / Burglary",
+      "Theft",
+      "Criminal Breach of Trust",
+      "Cheating",
+      "Forgery",
+      "Total Crime Against Property"
+    ],
+    [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    [
+      "1",
+      "MEERUT",
+      "0",
+      "5",
+      "190",
+      "249",
+      "3683",
+      "99",
+      "356",
+      "0",
+      "4582"
+    ]
+  ],
+  "ghaziabad": [
+    "3",
+    "GHAZIABAD",
+    "0",
+    "6",
+    "112",
+    "156",
+    "3531",
+    "173",
+    "365",
+    "0",
+    "4343"
+  ]
+}

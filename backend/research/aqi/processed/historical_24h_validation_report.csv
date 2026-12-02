@@ -1,0 +1,30 @@
+year,station_id,station_name,file,rows,unique_dates,expected_days_in_year,coverage_pct,start_date,end_date,invalid_timestamps,duplicate_timestamps,negative_values,missing_PM2.5,missing_PM10,missing_NO2,missing_SO2,missing_CO,missing_Ozone,missing_NH3
+2021,indirapuram,Indirapuram,raw/historical/24H/2021/Indirapuram.csv,365,365,365,100.0,2021-01-01,2021-12-31,0,0,0,1,1,7,0,0,1,3
+2021,loni,Loni,raw/historical/24H/2021/Loni.csv,365,365,365,100.0,2021-01-01,2021-12-31,0,0,0,0,0,0,0,169,1,0
+2021,sanjay_nagar,Sanjay Nagar,raw/historical/24H/2021/Sanjay Nagar.csv,365,365,365,100.0,2021-01-01,2021-12-31,0,0,0,0,0,2,0,13,0,2
+2021,vasundhara,Vasundhara,raw/historical/24H/2021/vasundhara.csv,365,365,365,100.0,2021-01-01,2021-12-31,0,0,0,0,10,13,0,0,0,22
+2022,indirapuram,Indirapuram,raw/historical/24H/2022/Indirapuram.csv,365,365,365,100.0,2022-01-01,2022-12-31,0,0,0,1,0,9,0,24,6,2
+2022,loni,Loni,raw/historical/24H/2022/Loni.csv,365,365,365,100.0,2022-01-01,2022-12-31,0,0,0,20,20,20,21,43,21,20
+2022,sanjay_nagar,Sanjay Nagar,raw/historical/24H/2022/Sanjay Nagar.csv,365,365,365,100.0,2022-01-01,2022-12-31,0,0,0,0,0,1,0,168,31,3
+2022,vasundhara,Vasundhara,raw/historical/24H/2022/vasundhara.csv,365,365,365,100.0,2022-01-01,2022-12-31,0,0,0,1,1,1,11,1,9,3
+2023,indirapuram,Indirapuram,raw/historical/24H/2023/Indirapuram.csv,365,365,365,100.0,2023-01-01,2023-12-31,0,0,0,2,2,3,1,2,2,3
+2023,loni,Loni,raw/historical/24H/2023/Loni.csv,365,365,365,100.0,2023-01-01,2023-12-31,0,0,0,4,0,0,0,0,0,0
+2023,sanjay_nagar,Sanjay Nagar,raw/historical/24H/2023/Sanjay Nagar.csv,365,365,365,100.0,2023-01-01,2023-12-31,0,0,0,3,2,0,0,1,0,0
+2023,vasundhara,Vasundhara,raw/historical/24H/2023/vasundhara.csv,365,365,365,100.0,2023-01-01,2023-12-31,0,0,0,3,3,4,4,3,5,4
+2024,indirapuram,Indirapuram,raw/historical/24H/2024/Indirapuram.csv,366,366,366,100.0,2024-01-01,2024-12-31,0,0,0,0,0,0,0,0,0,0
+2024,loni,Loni,raw/historical/24H/2024/Loni.csv,366,366,366,100.0,2024-01-01,2024-12-31,0,0,0,0,0,0,0,0,0,0
+2024,sanjay_nagar,Sanjay Nagar,raw/historical/24H/2024/Sanjay Nagar.csv,366,366,366,100.0,2024-01-01,2024-12-31,0,0,0,0,0,0,0,1,0,0
+2024,vasundhara,Vasundhara,raw/historical/24H/2024/vasundhara.csv,366,366,366,100.0,2024-01-01,2024-12-31,0,0,0,2,0,0,0,4,8,0
+2025,indirapuram,Indirapuram,raw/historical/24H/2025/Indirapuram.csv,365,365,365,100.0,2025-01-01,2025-12-31,0,0,0,7,6,6,6,6,8,6
+2025,loni,Loni,raw/historical/24H/2025/Loni.csv,365,365,365,100.0,2025-01-01,2025-12-31,0,0,0,11,11,9,9,9,12,9
+2025,sanjay_nagar,Sanjay Nagar,raw/historical/24H/2025/Sanjay Nagar.csv,365,365,365,100.0,2025-01-01,2025-12-31,0,0,0,1,1,1,4,6,5,1
+2025,vasundhara,Vasundhara,raw/historical/24H/2025/vasundhara.csv,365,365,365,100.0,2025-01-01,2025-12-31,0,0,0,1,1,1,1,4,1,1
+2026,dasna_dehat,Dasna Dehat,raw/historical/24H/2026/Dasna Dehat.csv,19,19,365,5.21,2026-11-12,2026-11-30,0,0,0,0,0,0,11,0,0,18
+2026,govindpuram,Govindpuram,raw/historical/24H/2026/Govindpuram.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,119,119,122,119,119,119,136
+2026,indirapuram,Indirapuram,raw/historical/24H/2026/Indirapuram.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,1,1,1,1,1,1,1
+2026,loni,Loni,raw/historical/24H/2026/Loni.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,5,4,4,4,4,5,4
+2026,new_tehsil_loni,New Tehsil-Loni,raw/historical/24H/2026/New Tehsil-Loni.csv,61,61,365,16.71,2026-10-01,2026-11-30,0,0,0,26,26,26,26,26,26,60
+2026,sanjay_nagar,Sanjay Nagar,raw/historical/24H/2026/Sanjay Nagar.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,2,2,2,2,2,2,2
+2026,ved_vihar_loni,Ved Vihar-Loni,raw/historical/24H/2026/Ved Vihar-Loni.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,123,122,151,121,129,121,153
+2026,wave_city,Wave City,raw/historical/24H/2026/Wave City.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,259,259,207,205,210,205,334
+2026,vasundhara,Vasundhara,raw/historical/24H/2026/vasundhara.csv,334,334,365,91.51,2026-01-01,2026-11-30,0,0,0,2,2,1,1,1,2,1

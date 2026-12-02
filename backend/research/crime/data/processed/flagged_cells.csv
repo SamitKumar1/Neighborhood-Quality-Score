@@ -1,0 +1,3 @@
+year,source,area_type,area_name,crime_head,raw_value,report_name,page_number,reason
+2014,UP_SCRB,district,Ghaziabad,Crime Against Body (Table 8),Rotated/reversed text (e.g. 'TSNIAGA LATOT EMIRC YDOB'),UP Police SCRB - Crime in Uttar Pradesh 2014,30,Landscape/rotated table text extracted reversed by pdfplumber; skipped rather than guessing values
+2015,UP_SCRB,district,Ghaziabad,Crime Against Body (Table 8),Rotated/reversed text (e.g. 'TSNIAGA LATOT EMIRC YDOB'),UP Police SCRB - Crime in Uttar Pradesh 2015,28,Landscape/rotated table text extracted reversed by pdfplumber; skipped rather than guessing values

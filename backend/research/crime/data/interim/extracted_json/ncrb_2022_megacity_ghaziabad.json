@@ -1,0 +1,566 @@
+[
+  [
+    "Murder (Sec.302 IPC)",
+    61
+  ],
+  [
+    "Culpable Homicide not amounting to Murder (Sec.304 IPC)",
+    16
+  ],
+  [
+    "Causing Death by Negligence (Sec.304-A IPC) (Total)",
+    188
+  ],
+  [
+    "Deaths due to Negligence relating to Road Accidents (Total)",
+    177
+  ],
+  [
+    "A) Hit and Run",
+    177
+  ],
+  [
+    "B) Other Accidents (other than Hit and Run)",
+    0
+  ],
+  [
+    "Deaths due to Negligence relating to Rail Accidents",
+    0
+  ],
+  [
+    "Deaths due to Medical Negligence",
+    0
+  ],
+  [
+    "Deaths due to Negligence of Civic Bodies",
+    0
+  ],
+  [
+    "Deaths due to other Negligence",
+    11
+  ],
+  [
+    "Dowry Deaths (Sec.304-B IPC)",
+    32
+  ],
+  [
+    "Abetment of Suicide (Sec.305/306 IPC)",
+    36
+  ],
+  [
+    "Attempt to Commit Murder (Sec.307 IPC)",
+    66
+  ],
+  [
+    "Attempt to commit Culpable Homicide (Sec.308 IPC)",
+    57
+  ],
+  [
+    "Attempt to Commit Suicide (Sec.309 IPC)",
+    3
+  ],
+  [
+    "Miscarriage, Infanticide, Foeticide and Abandonment (Sec.313 to 317 IPC)",
+    0
+  ],
+  [
+    "Hurt (Simple +Grievous)",
+    2390
+  ],
+  [
+    "Simple Hurt (Total)",
+    2291
+  ],
+  [
+    "A) Voluntarily Causing Simple Hurt (Sec.323 r/w 341/342)",
+    2050
+  ],
+  [
+    "B) Voluntarily causing hurt by Dangerous weapons or means (Sec.324 IPC)",
+    107
+  ],
+  [
+    "C) Voluntarily Causing hurt/Force to deter public servant from his duty (Sec.332/353 IPC)",
+    57
+  ],
+  [
+    "D) Causing Hurt by act endangering life/safety of others (Sec.336/337)",
+    45
+  ],
+  [
+    "E) Other Simple Hurt (Sec.327, 328, 330 & 334)",
+    32
+  ],
+  [
+    "Grievous Hurt (Total)",
+    99
+  ],
+  [
+    "A) Voluntarily causing grievous hurt (Sec.325 IPC)",
+    71
+  ],
+  [
+    "B) Voluntarily causing grievous hurt by dangerous weapons or means (Sec.326 IPC)",
+    14
+  ],
+  [
+    "C) Acid Attack (Sec.326A IPC)",
+    2
+  ],
+  [
+    "D) Attempt to Acid Attack (Sec.326B IPC)",
+    0
+  ],
+  [
+    "E) Voluntarily Causing Grievous hurt/Force to deter public servant from his duty (Sec.333/353 IPC)",
+    2
+  ],
+  [
+    "F) Causing Grievous Hurt by act endangering life/safety of others (Sec.338 IPC)",
+    10
+  ],
+  [
+    "G) Other Grievous Hurt (Sec.329, 331 & 335)",
+    0
+  ],
+  [
+    "Wrongful Restraint/Confinement (Sec.341 to 348 IPC)",
+    0
+  ],
+  [
+    "Assault on Women with Intent to Outrage her Modesty (Total)",
+    130
+  ],
+  [
+    "Assault on Women (Sec. 354 IPC)",
+    3
+  ],
+  [
+    "Sexual Harassment (Sec.354A IPC) (Total)",
+    100
+  ],
+  [
+    "a) at Work or Office Premises",
+    0
+  ],
+  [
+    "b) In Public Transport System",
+    0
+  ],
+  [
+    "c) In Shelter Homes for women and Children",
+    0
+  ],
+  [
+    "d) Other Places",
+    100
+  ],
+  [
+    "Assault or use of Criminal Force on women with intent to Disrobe (Sec.354B IPC)",
+    5
+  ],
+  [
+    "Voyeurism (Sec.354C IPC)",
+    6
+  ],
+  [
+    "Stalking (Sec.354D IPC)",
+    16
+  ],
+  [
+    "Kidnapping and Abduction (Total)",
+    55
+  ],
+  [
+    "Kidnapping and Abduction (Sec.363 IPC)",
+    0
+  ],
+  [
+    "A) Missing Children Deemed as Kidnapped",
+    0
+  ],
+  [
+    "B) Other Kidnapping & Abduction",
+    0
+  ],
+  [
+    "Kidnapping and Abduction for the Purpose of Begging (Sec 363A IPC)",
+    0
+  ],
+  [
+    "Kidnapping and Abduction in order to Murder (Sec.364 IPC)",
+    5
+  ],
+  [
+    "Kidnapping for Ransom (Sec.364A IPC)",
+    0
+  ],
+  [
+    "Kidnapping and Abduction of Women to compel her for marriage (Sec.366 IPC)",
+    50
+  ],
+  [
+    "Procuration of Minor Girls (Sec.366A)",
+    0
+  ],
+  [
+    "Importation of Girls from Foreign Country (Sec.366-B IPC)",
+    0
+  ],
+  [
+    "Other Kidnapping & Abduction (Sec.365, 367, 368, 369 IPC)",
+    0
+  ],
+  [
+    "Human Trafficking (Sec 370 IPC)",
+    1
+  ],
+  [
+    "Exploitation of Trafficked Person (Sec. 370A IPC)",
+    0
+  ],
+  [
+    "Selling of Minors for Prostitution (Sec.372 IPC)",
+    0
+  ],
+  [
+    "Buying of Minors for Prostitution (Sec.373 IPC)",
+    0
+  ],
+  [
+    "Rape (Sec.376 IPC)",
+    68
+  ],
+  [
+    "Attempt to Commit Rape (Sec.376/511 IPC)",
+    0
+  ],
+  [
+    "Unnatural Offences (Sec.377 IPC)",
+    0
+  ],
+  [
+    "Offences Affecting the Human Body (Total)",
+    3103
+  ],
+  [
+    "Sedition (Sec.124A IPC)",
+    0
+  ],
+  [
+    "Others (Sec.121, 121A, 122 & 123 IPC)",
+    0
+  ],
+  [
+    "Offences against the State (Total)",
+    0
+  ],
+  [
+    "Unlawful Assembly (Sec.143, 144 & 145)",
+    0
+  ],
+  [
+    "Rioting (Total)",
+    16
+  ],
+  [
+    "A) Communal/ Religious",
+    0
+  ],
+  [
+    "B) Sectarian",
+    0
+  ],
+  [
+    "C) Industrial",
+    0
+  ],
+  [
+    "D) Political",
+    0
+  ],
+  [
+    "E) Caste Conflict",
+    0
+  ],
+  [
+    "F) Agrarian",
+    0
+  ],
+  [
+    "G) Students",
+    0
+  ],
+  [
+    "H) Money Dispute",
+    0
+  ],
+  [
+    "I) Water Dispute",
+    0
+  ],
+  [
+    "J) Land/Property Dispute",
+    0
+  ],
+  [
+    "K) Family Disputes",
+    0
+  ],
+  [
+    "L) Enmity/Rivalry",
+    0
+  ],
+  [
+    "M) Electricity/Power Supply Disputes",
+    0
+  ],
+  [
+    "N) Rioting while in Aandolan/Morcha",
+    0
+  ],
+  [
+    "O) Rioting/Attacks on Police Personnel or Govt Servants",
+    0
+  ],
+  [
+    "P) Other Rioting",
+    16
+  ],
+  [
+    "Offences promoting enmity between different groups (Total)",
+    11
+  ],
+  [
+    "A) Promoting enmity between groups (Sec.153A & 153AA IPC)",
+    11
+  ],
+  [
+    "B) Imputation, assertions prejudicial to national integration (Sec.153 B IPC)",
+    0
+  ],
+  [
+    "Affray (Sec.159 & 160 IPC)",
+    0
+  ],
+  [
+    "Offences against Public Tranquility (Total)",
+    27
+  ],
+  [
+    "Theft (Total)",
+    2973
+  ],
+  [
+    "A) Auto/Motor Vehicle Theft",
+    2036
+  ],
+  [
+    "B) Other Thefts",
+    937
+  ],
+  [
+    "Burglary (Total)",
+    144
+  ],
+  [
+    "A) Day Time",
+    33
+  ],
+  [
+    "B) Night",
+    111
+  ],
+  [
+    "Extortion & Blackmailing (Sec.384 to 389 IPC)",
+    36
+  ],
+  [
+    "Robbery (Sec.392/394/397 IPC)",
+    51
+  ],
+  [
+    "Attempt to Commit Dacoity/Robbery (Sec.393 & 398 IPC)",
+    29
+  ],
+  [
+    "Dacoity (Total)",
+    1
+  ],
+  [
+    "A) Dacoity (Sec.395/397 IPC)",
+    1
+  ],
+  [
+    "B) Dacoity with Murder (Sec.396 IPC)",
+    0
+  ],
+  [
+    "Making Preparation and Assembly for committing Dacoity (Sec.399 & 402 IPC)",
+    3
+  ],
+  [
+    "Criminal Misappropriation (Sec.403/404 r/w Other IPC)",
+    3
+  ],
+  [
+    "Criminal Breach of Trust (Sec.406 to 409 IPC)",
+    365
+  ],
+  [
+    "Dishonestly Receiving/Dealing-in Stolen Property (Sec.411 to 414 IPC)",
+    581
+  ],
+  [
+    "Offences against Property (Total)",
+    4186
+  ],
+  [
+    "Counterfeiting (Total)",
+    10
+  ],
+  [
+    "A) Counterfeit Coin (Sec.231-235,237,238-240 & 242-254 IPC)",
+    0
+  ],
+  [
+    "B) Counterfeiting Government Stamp (Sec.255 to 260 IPC)",
+    0
+  ],
+  [
+    "C) Counterfeiting of Seal or Mark (Sec.472/473 IPC)",
+    0
+  ],
+  [
+    "D) Counterfeit Currency & Bank notes (Sec.489-A to 489-E IPC)",
+    10
+  ],
+  [
+    "Forgery, Cheating & Fraud (Total)",
+    649
+  ],
+  [
+    "Fraud (Sec.420 r/w Sec.465,468-471 IPC/IT Act)",
+    24
+  ],
+  [
+    "a) Bank",
+    0
+  ],
+  [
+    "b) ATMs",
+    0
+  ],
+  [
+    "c) Credit Card/Debit Card",
+    24
+  ],
+  [
+    "d) Other Frauds",
+    0
+  ],
+  [
+    "Cheating (Sec.420 IPC)",
+    311
+  ],
+  [
+    "Forgery (Sec 467-469, 471 &474 IPC)",
+    314
+  ],
+  [
+    "Offences Relating to Documents & Property Marks (Total)",
+    659
+  ],
+  [
+    "Offences relating to Elections (Sec.171-E to 171-I r/w IPC/SLL)",
+    12
+  ],
+  [
+    "Disobedience to order duly promulgated by Public Servant (Sec.188)",
+    26
+  ],
+  [
+    "Harbouring an Offender (Sec.212/216/216A IPC)",
+    0
+  ],
+  [
+    "Offences relating to Adulteration or Sale of Food/Drugs (Sec.272/273/274/275/276 IPC)",
+    0
+  ],
+  [
+    "Rash Driving on Public way (Total)",
+    410
+  ],
+  [
+    "A) Rash Driving on Public Way (Sec.279 or Sec.279 r/w 336/Other IPC)",
+    66
+  ],
+  [
+    "B) Causing Hurt by Rash/Negligent Driving on Public Way (Sec.279 r/w 337 IPC)",
+    91
+  ],
+  [
+    "C) Causing Grievous Hurt by Rash/Negligent Driving on Public way(Sec.279 r/w 338 IPC)",
+    253
+  ],
+  [
+    "Obstruction on Public way (Sec.283 IPC)",
+    0
+  ],
+  [
+    "Sale of obscene Books/Objects (Sec292 & 293 IPC)",
+    0
+  ],
+  [
+    "Obscene Acts and Songs at Public Places (Sec.294)",
+    12
+  ],
+  [
+    "Offences relating to Religion (Sec.295 to 297)",
+    7
+  ],
+  [
+    "Cheating by Impersonation (Sec.419 IPC)",
+    7
+  ],
+  [
+    "Offences related to Mischief (Sec.428 to 433)",
+    2
+  ],
+  [
+    "Arson (Sec.435, 436 & 438 IPC)",
+    3
+  ],
+  [
+    "Criminal Trespass (Sec.447 to 452 IPC)",
+    279
+  ],
+  [
+    "Cruelty by Husband or his Relatives (Sec.498-A IPC)",
+    611
+  ],
+  [
+    "Circulate False/Fake News/Rumours (Sec.505 IPC/Sec.505 r/w IT Act)",
+    0
+  ],
+  [
+    "Criminal Intimidation (Sec.506 r/w Other IPC Crimes)",
+    342
+  ],
+  [
+    "Insult to the Modesty of Women (Sec. 509 IPC)",
+    0
+  ],
+  [
+    "Miscellaneous IPC Crimes(Total)",
+    1711
+  ],
+  [
+    "Other IPC Crimes",
+    174
+  ],
+  [
+    "Total Cognizable IPC crimes",
+    9860
+  ]
+]

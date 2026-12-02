@@ -1,0 +1,8 @@
+check_name,status,details
+Schema & Null Check,PASS,"rows=1255, total_nulls=0"
+Duplicate Check,PASS,"exact_dups=0, key_dups=0"
+Crime Count Validity,PASS,"dtype=int64, negative_counts=0"
+District vs City Separation,PASS,"area_types=['city', 'district']; 2022_district_ipc=14704, 2022_city_ipc=9860"
+Flagged Cells (Unreadable Rotated PDF),PASS,flagged_rows=2; skipped rather than coerced to 0
+Reproduce 15 UP_SCRB vs NCRB Comparisons,PASS,"matched=15/15, mismatches=0, source_differences_rows=0"
+Row-Level Traceability,PASS,"report_name_populated=1255/1255, page_or_sheet_row_populated=1255/1255"

@@ -1,0 +1,36 @@
+{
+  "headers": [
+    [
+      "SL.",
+      "District/ Range/ Zone",
+      "Unlawful Assembly (Sec 143, 144 & 145 IPC)",
+      "Rioting",
+      "Offences Promoting Enmity Between Different Groups",
+      "Total Offences against Public Tranquility"
+    ],
+    [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    [
+      "1",
+      "MEERUT",
+      "3",
+      "219",
+      "7",
+      "229"
+    ]
+  ],
+  "ghaziabad": [
+    "3",
+    "GHAZIABAD",
+    "0",
+    "93",
+    "3",
+    "96"
+  ]
+}

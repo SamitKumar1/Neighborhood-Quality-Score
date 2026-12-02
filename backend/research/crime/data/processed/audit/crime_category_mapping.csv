@@ -1,0 +1,9 @@
+source_a_crime_head,source_a_scope,source_b_crime_head,source_b_scope,legal_framework,comparable,audit_notes
+Total Cognizable Cases (IPC),UP_SCRB (2010-2016),Total Cognizable IPC crimes,NCRB District (2014-2022),IPC,Yes (100% match in 2014-2016),"Exact numeric match verified for 2014 (10088), 2015 (9514), 2016 (10939)."
+Total Cognizable IPC Crimes,NCRB City Table 1B.1 (2020-2022),Total Cognizable IPC crimes,NCRB District (2020-2022),IPC,No (different geographic unit),City (9860 in 2022) != District (14704 in 2022); never merge.
+Murder,NCRB District (2014-2016),Murder (Sec.302 IPC),NCRB District (2017-2022),IPC,Yes,Same IPC Sec. 302 definition; 2022 District=107 vs City=61.
+Theft,UP_SCRB (2014-2015) / NCRB (2014-2016),Total Theft,UP_SCRB (2016),IPC,Yes (100% match in 2014-2016),2016 UP_SCRB splits Total Theft (4520) and Auto Theft (3555); matches NCRB Theft (4520).
+Theft (Total) (Col.92+Col.93),NCRB District (2019-2022),Theft,NCRB District (2014-2016),IPC,Yes (with schema check),2017-2022 NCRB splits Auto Theft vs Other Theft under Theft (Total).
+Criminal Trespass / Burglary,UP_SCRB (2014-2016),Burglary (Total) / House Trespass,NCRB District (2014-2022),IPC,Partial (verify subheads),UP_SCRB combines Criminal Trespass / Burglary in one column; NCRB separates Burglary and Criminal Trespass.
+Total Cognizable Cases (LL & SA),UP_SCRB (2014-2015),Total Cognizable Cases (LL & SA),UP_SCRB (2016),LL & SA / SLL,No (scope break in 2016),"2014 (141299) and 2015 (192634) include MV Act/petty cases; 2016 (8119) excludes them and retroactively revises 2014=6065, 2015=7512."
+IPC (pre-July 2024),NCRB / UP_SCRB (2010-2022),BNS (from 1 July 2024),Future 2024+ datasets,IPC vs BNS,No (requires concordance),BNS replaced IPC on 1 July 2024; section numbers and offence scopes changed.

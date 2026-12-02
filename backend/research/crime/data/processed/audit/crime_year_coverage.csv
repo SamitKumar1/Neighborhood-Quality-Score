@@ -1,0 +1,30 @@
+year,source,area_type,area_name,status,crime_head_count,total_ipc_cases,total_ll_sa_cases,notes
+2010,UP_SCRB,district,Ghaziabad,Available,2,10217.0,117167.0,Complete for extracted table(s)
+2011,UP_SCRB,district,Ghaziabad,Available,2,7813.0,113875.0,Complete for extracted table(s)
+2012,UP_SCRB,district,Ghaziabad,Available,2,7477.0,125941.0,Complete for extracted table(s)
+2013,UP_SCRB,district,Ghaziabad,Available,2,9150.0,134933.0,Complete for extracted table(s)
+2014,NCRB,district,Ghaziabad,Available,88,10088.0,,Complete for extracted table(s)
+2014,UP_SCRB,district,Ghaziabad,Available,11,10088.0,141299.0,Crime Against Body (Table 8) rotated/flagged
+2015,NCRB,district,Ghaziabad,Available,88,9514.0,,Complete for extracted table(s)
+2015,UP_SCRB,district,Ghaziabad,Available,11,9514.0,192634.0,Crime Against Body (Table 8) rotated/flagged
+2016,NCRB,district,Ghaziabad,Available,35,10939.0,,Complete for extracted table(s)
+2016,UP_SCRB,district,Ghaziabad,Available,16,10939.0,8119.0,Complete for extracted table(s)
+2017,NCRB,district,Ghaziabad,Available,143,11102.0,,Complete for extracted table(s)
+2017,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2018,NCRB,district,Ghaziabad,Available,143,15250.0,,Complete for extracted table(s)
+2018,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2019,NCRB,district,Ghaziabad,Available,142,12690.0,,Complete for extracted table(s)
+2019,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2020,NCRB,city,Ghaziabad (Metropolitan City),Available,1,7328.0,,Table 1B.1 total only
+2020,NCRB,district,Ghaziabad,Available,142,11380.0,,Complete for extracted table(s)
+2020,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2021,NCRB,city,Ghaziabad (Metropolitan City),Available,1,12259.0,,Table 1B.1 total only
+2021,NCRB,district,Ghaziabad,Available,142,18154.0,,Complete for extracted table(s)
+2021,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2022,NCRB,city,Ghaziabad (Metropolitan City),Available,142,9860.0,,Complete for extracted table(s)
+2022,NCRB,district,Ghaziabad,Available,142,14704.0,,Complete for extracted table(s)
+2022,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2023,NCRB,district,Ghaziabad,Missing,0,,,District-wise supplementary Excel tables could not be located/downloaded as of 2 Dec 2026; 2024 includes IPC->BNS transition
+2023,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
+2024,NCRB,district,Ghaziabad,Missing,0,,,District-wise supplementary Excel tables could not be located/downloaded as of 2 Dec 2026; 2024 includes IPC->BNS transition
+2024,UP_SCRB,district,Ghaziabad,Missing,0,,,No Crime in Uttar Pradesh PDF located on uppolice.gov.in as of 2 Dec 2026
