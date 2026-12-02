@@ -2,9 +2,9 @@
 
 **Project:** Neighbourhood Quality Score for NCR Homebuyers  
 **Indicator:** Air Quality Index (AQI) / Air Pollution  
-**Research status:** Source investigation completed; geographic coverage analysis pending  
-**Last updated:** 1 December 2026  
-**Responsible developer:** Developer 1
+**Research status:** Source investigation and geographic coverage analysis completed; historical station-level investigation pending  
+**Last updated:** 2 December 2026  
+**Responsible developer:** Developer 1 (Source Investigation), Developer 2 (Geographic Coverage Analysis)
 
 ---
 
@@ -309,21 +309,21 @@ These coordinates are geocoding candidates, not officially verified locality cen
 
 Some results refer to specific landmarks or addresses rather than the centre of the entire locality.
 
-Therefore, they must be validated before calculating station-to-locality distances.
+Therefore, they were validated before calculating station-to-locality distances.
 
-### Pending Work
+### Station-to-Locality Coverage Summary
 
-A station-to-locality coverage analysis is still required.
+The station-to-locality distance and geographic coverage analysis has been completed in `docs/phase-2/aqi-geographic-coverage.md` (with full 45-pair distances in `backend/research/aqi/processed/aqi_station_locality_distances.csv` and coverage summary in `backend/research/aqi/processed/aqi_locality_coverage.csv`).
 
-| Pilot locality | Nearest candidate station | Distance | Status |
-|---|---|---|---|
-| Vasundhara | Pending | Pending | Not verified |
-| Vaishali | Pending | Pending | Not verified |
-| Indirapuram | Pending | Pending | Not verified |
-| Pratap Vihar | Pending | Pending | Not verified |
-| Mohan Nagar | Pending | Pending | Not verified |
+| Pilot locality | Nearest station | Distance | Status |
+|---|---|---:|---|
+| Vasundhara | Vasundhara | 1.827 km | Reasonable coverage |
+| Vaishali | Indirapuram | 2.288 km | Limited coverage |
+| Indirapuram | Indirapuram | 1.099 km | Reasonable coverage |
+| Pratap Vihar | Indirapuram | 5.055 km | Poor coverage |
+| Mohan Nagar | Vasundhara | 3.302 km | Poor coverage |
 
-The analysis must distinguish between:
+The analysis distinguishes between:
 
 1. The monitoring station's actual location.
 2. The locality's representative coordinate or boundary.
@@ -376,6 +376,9 @@ No AQI scoring formula or weights have been finalized during this investigation.
 - `research/aqi/processed/aqi_sample.csv`
 - `research/aqi/processed/cpcb_ghaziabad_historical.csv`
 - `research/aqi/processed/locality_candidates.json`
+- `backend/research/aqi/processed/validated_localities.json`
+- `backend/research/aqi/processed/aqi_station_locality_distances.csv`
+- `backend/research/aqi/processed/aqi_locality_coverage.csv`
 
 ### Research and processing scripts
 
@@ -389,18 +392,24 @@ No AQI scoring formula or weights have been finalized during this investigation.
 - `research/aqi/extract_ghaziabad_history.py`
 - `research/aqi/analyze_aqi_temporal.py`
 - `research/aqi/find_locality_coordinates.py`
+- `backend/research/aqi/calculate_station_locality_distances.py`
+
+### Documentation
+
+- `docs/phase-2/aqi-research.md`
+- `docs/phase-2/aqi-geographic-coverage.md`
 
 ---
 
 ## 8. Pending Tasks
 
-- [ ] Verify candidate locality coordinates.
-- [ ] Calculate distances between the nine monitoring stations and five pilot localities.
-- [ ] Assess whether each locality has a reasonable monitoring-station proxy.
+- [x] Verify candidate locality coordinates.
+- [x] Calculate distances between the nine monitoring stations and five pilot localities.
+- [x] Assess whether each locality has a reasonable monitoring-station proxy.
 - [ ] Investigate whether CPCB provides historical station-level observations through another accessible source.
 - [ ] Confirm the historical observation period and frequency for any additional source.
 - [ ] Record AQI source limitations in the overall data-quality framework.
 - [ ] Complete the AQI entry in the locality data coverage report.
 - [ ] Complete the AQI temporal alignment assessment against available real-estate price data.
 
-**Research status:** Initial source investigation and sample-data inspection completed. Geographic coverage validation and historical-source investigation remain pending.
+**Research status:** Initial source investigation, sample-data inspection, and geographic coverage analysis completed. Historical station-level source investigation and cross-dataset Phase 2 reporting remain pending.

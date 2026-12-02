@@ -1,0 +1,42 @@
+[
+  {
+    "locality": "Vasundhara",
+    "latitude": 28.6628814,
+    "longitude": 77.3757245,
+    "coordinate_source": "OSM Nominatim way 513482517 (type=residential, bbox 28.6488052-28.6721610, 77.3505111-77.3993228)",
+    "coordinate_confidence": "High",
+    "validation_note": "Selected Candidate 2 (residential way with bounding box); Candidate 1 (suburb node 28.6619725, 77.3732972) is consistent (~0.26 km away)."
+  },
+  {
+    "locality": "Vaishali",
+    "latitude": 28.6471629,
+    "longitude": 77.3346949,
+    "coordinate_source": "OSM Nominatim node 10811714127 (type=suburb)",
+    "coordinate_confidence": "Medium",
+    "validation_note": "Selected Candidate 2 (suburb node). Rejected Candidate 1 (node 10314380322) because it points to Vaishali Metro/railway station; no polygon boundary available."
+  },
+  {
+    "locality": "Indirapuram",
+    "latitude": 28.6380466,
+    "longitude": 77.3644168,
+    "coordinate_source": "OSM Nominatim way 113685210 (type=neighbourhood, Windsor Park, Indirapuram)",
+    "coordinate_confidence": "Medium",
+    "validation_note": "No top-level Indirapuram suburb/locality node exists in OSM Nominatim. Used Candidate 1 (Windsor Park residential neighbourhood inside central Indirapuram). Rejected Candidate 2 (mall), Candidate 3 (DPS school in Vasundhara), and out-of-locality school/police hits."
+  },
+  {
+    "locality": "Pratap Vihar",
+    "latitude": 28.6444638,
+    "longitude": 77.4097432,
+    "coordinate_source": "OSM Nominatim node 4009531294 (type=locality)",
+    "coordinate_confidence": "Medium",
+    "validation_note": "Kept Candidate 1 (locality node); point-only representation with no polygon boundary."
+  },
+  {
+    "locality": "Mohan Nagar",
+    "latitude": 28.6785372,
+    "longitude": 77.3840026,
+    "coordinate_source": "OSM Nominatim node 6397652318 (type=station, GT Road, Rajendra Nagar)",
+    "coordinate_confidence": "Low",
+    "validation_note": "No separate Mohan Nagar suburb/locality node found in OSM. Retained Candidate 1 only as a provisional intersection/metro-station proxy on GT Road (tagged under Rajendra Nagar)."
+  }
+]
