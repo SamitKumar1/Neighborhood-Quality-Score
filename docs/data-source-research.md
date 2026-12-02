@@ -27,3 +27,19 @@
 - **Licensing:** (Public, ODbL, commercial allowed/restricted, unclear)
 - **Reliability:** (High / Medium / Low + brief reason)
 - **Limitations:**
+
+### AQI — [Source Name, e.g., CPCB]
+- **Status:** Conditional *(keep Conditional until Dev 1 downloads and verifies a sample)*
+- **Indicator:** Air Quality (AQI, PM2.5, PM10)
+- **Source name:** 
+- **Source URL:** 
+- **Publisher:** 
+- **Data format:** (e.g., CSV / JSON / API / Web table)
+- **Geographic resolution:** Station
+- **Locality coverage:** Ghaziabad stations (exact distance to 5 pilot localities pending Dev 1 calculation)
+- **Historical availability:** (e.g., Earliest date tested – latest date)
+- **Update frequency:** 
+- **Collection method:** 
+- **Licensing:** 
+- **Reliability:** 
+- **Limitations:** (e.g., station-level not locality-level, missing hours, sensor downtime)
