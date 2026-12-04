@@ -1,0 +1,466 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T19:44:08Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 714377672,
+      "lat": 28.6300443,
+      "lon": 77.3720823,
+      "tags": {
+        "amenity": "college",
+        "check_date": "2026-10-29",
+        "name": "Jaypee Institute of Information Technology, Noida",
+        "website": "https://www.jiit.ac.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 714378268,
+      "lat": 28.6291951,
+      "lon": 77.371384,
+      "tags": {
+        "amenity": "college",
+        "name": "Jaypee Business School, Noida"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153089458,
+      "lat": 28.644749,
+      "lon": 77.3756077,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2026-01-27",
+        "name": "Ralli International"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153089833,
+      "lat": 28.6459659,
+      "lon": 77.3800361,
+      "tags": {
+        "amenity": "school",
+        "name": "DPS Indirapuram"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153090437,
+      "lat": 28.6475454,
+      "lon": 77.3764446,
+      "tags": {
+        "amenity": "school",
+        "name": "DPS Indirapuram"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1870030560,
+      "lat": 28.6337977,
+      "lon": 77.4458036,
+      "tags": {
+        "amenity": "college",
+        "name": "ABES engineering college",
+        "wikidata": "Q4650294",
+        "wikimedia_commons": "Category:ABES Engineering College"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9138040808,
+      "lat": 28.6771753,
+      "lon": 77.3890552,
+      "tags": {
+        "amenity": "college",
+        "name": "Institute of Technology and Science"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11851022533,
+      "lat": 28.660439,
+      "lon": 77.4192579,
+      "tags": {
+        "amenity": "school",
+        "name": "A. R. Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13155763601,
+      "lat": 28.6698863,
+      "lon": 77.4432092,
+      "tags": {
+        "addr:postcode": "201002",
+        "addr:street": "A block",
+        "amenity": "school",
+        "email": "info@silverbellsschool.com",
+        "name": "Silver Bells School",
+        "opening_hours": "Mo-Sa 06:00-18:00",
+        "phone": "+911202752581",
+        "website": "https://silverbellsschool.org/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71847437,
+      "center": {
+        "lat": 28.6300649,
+        "lon": 77.3699951
+      },
+      "tags": {
+        "addr:city": "Noida",
+        "addr:postcode": "201010",
+        "amenity": "college",
+        "check_date": "2026-10-25",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "name": "MGMCoET",
+        "website": "https://mgmnoida.org",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71956310,
+      "center": {
+        "lat": 28.6472526,
+        "lon": 77.3646474
+      },
+      "tags": {
+        "addr:postcode": "201014",
+        "addr:street": "Suchitrakriplani Marg",
+        "amenity": "school",
+        "name": "Cambridge School",
+        "name:en": "Cambridge School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76580726,
+      "center": {
+        "lat": 28.6643661,
+        "lon": 77.3862065
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76582938,
+      "center": {
+        "lat": 28.6611136,
+        "lon": 77.3776115
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76593292,
+      "center": {
+        "lat": 28.6577156,
+        "lon": 77.3707014
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "Sector 9, Vasundhara",
+        "addr:postcode": "201012",
+        "addr:street": "Sector 9, Vasundhara",
+        "amenity": "school",
+        "name": "\u0926\u093f\u0932\u094d\u0932\u0940 \u092a\u092c\u094d\u0932\u093f\u0915 \u0938\u094d\u0915\u0942\u0932 \u0917\u093e\u091c\u093f\u092f\u093e\u092c\u093e\u0926 \u0935\u0938\u0941\u0902\u0927\u0930\u093e"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76593303,
+      "center": {
+        "lat": 28.6551227,
+        "lon": 77.3644473
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 155618063,
+      "center": {
+        "lat": 28.6667012,
+        "lon": 77.4259642
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Girls School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351087944,
+      "center": {
+        "lat": 28.6685182,
+        "lon": 77.3766225
+      },
+      "tags": {
+        "addr:city": "Ghazaibad",
+        "addr:housename": "Mewar Institute of Management",
+        "addr:housenumber": "Sector - 4C, Vasundhara, Delhi-Gzb",
+        "addr:postcode": "201012",
+        "amenity": "college",
+        "building": "yes",
+        "name": "Mewar Institute of Management"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351576589,
+      "center": {
+        "lat": 28.6554128,
+        "lon": 77.3682051
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Vidya Bal Bhawan Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351638360,
+      "center": {
+        "lat": 28.6652259,
+        "lon": 77.3753204
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "Sector 6, Vasundhara",
+        "addr:postcode": "201012",
+        "amenity": "school",
+        "building": "school",
+        "name": "Amity International School",
+        "wikidata": "Q4746968",
+        "wikipedia": "en:Amity International School Vasundhara"
+      }
+    },
+    {
+      "type": "way",
+      "id": 376211471,
+      "center": {
+        "lat": 28.6489828,
+        "lon": 77.3676308
+      },
+      "tags": {
+        "addr:city": "Indirapuram",
+        "addr:postcode": "201014",
+        "amenity": "school",
+        "name": "G D Goenka school ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 861022897,
+      "center": {
+        "lat": 28.683717,
+        "lon": 77.4104291
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:postcode": "201003",
+        "addr:street": "Mariam Nagar",
+        "amenity": "college",
+        "building:levels": "6",
+        "layer": "1",
+        "name": "Christ (Deemed to be University)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 955965830,
+      "center": {
+        "lat": 28.660779,
+        "lon": 77.4384683
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Saraswati Shisu Mandir Ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 984708512,
+      "center": {
+        "lat": 28.6337909,
+        "lon": 77.3596137
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Vivekanand Global School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1162537994,
+      "center": {
+        "lat": 28.6302301,
+        "lon": 77.3611491
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Indian Academy of Highway Engineers"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1209178668,
+      "center": {
+        "lat": 28.6449279,
+        "lon": 77.4442879
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1254237570,
+      "center": {
+        "lat": 28.6736503,
+        "lon": 77.4200228
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Ch. Chhabil Dass Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1255956560,
+      "center": {
+        "lat": 28.6562753,
+        "lon": 77.4306696
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Holy Trinity Church School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1257912352,
+      "center": {
+        "lat": 28.6348082,
+        "lon": 77.3598223
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Vivekanand Global School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1265535022,
+      "center": {
+        "lat": 28.6573655,
+        "lon": 77.4408137
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Shambhu Dayal Global School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1285081838,
+      "center": {
+        "lat": 28.6216168,
+        "lon": 77.4238754
+      },
+      "tags": {
+        "addr:street": "16th Avenue",
+        "amenity": "school",
+        "name": "Gaurs International School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1408778624,
+      "center": {
+        "lat": 28.6478165,
+        "lon": 77.377615
+      },
+      "tags": {
+        "amenity": "college"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1408871701,
+      "center": {
+        "lat": 28.6224882,
+        "lon": 77.4037218
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1409147998,
+      "center": {
+        "lat": 28.6478795,
+        "lon": 77.4085174
+      },
+      "tags": {
+        "amenity": "college",
+        "check_date": "2026-10-25",
+        "name": "Santhosh Deemed To Be Uniersity"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1409397290,
+      "center": {
+        "lat": 28.6766332,
+        "lon": 77.3890883
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "ITS Ghaziabad"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1413092300,
+      "center": {
+        "lat": 28.6311986,
+        "lon": 77.4247489
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Shree Balaji Academy School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1548186959,
+      "center": {
+        "lat": 28.6479108,
+        "lon": 77.3763943
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "DPS Indirapuram"
+      }
+    }
+  ]
+}

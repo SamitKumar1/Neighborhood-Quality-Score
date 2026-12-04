@@ -1,0 +1,2 @@
+dataset,record_id,name,latitude,longitude,valid_wgs84,within_ghaziabad_ncr_bbox
+ALL_DATASETS,NONE,All coordinates valid WGS84 and within Ghaziabad/NCR bbox,,,True,True

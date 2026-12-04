@@ -1,0 +1,6 @@
+dataset,expected_count,actual_count,unique_source_ids,duplicate_source_ids,matches_expected
+schools.csv,186,186,186,0,True
+schools.geojson,186,186,186,0,True
+healthcare_facilities.csv,274,274,274,0,True
+healthcare_facilities.geojson,274,274,274,0,True
+facilities_combined.geojson,460,460,460,0,True

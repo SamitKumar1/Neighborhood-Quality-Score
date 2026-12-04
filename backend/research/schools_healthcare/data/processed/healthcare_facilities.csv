@@ -1,0 +1,275 @@
+facility_id,facility_name,facility_type,facility_subtype,ownership,speciality,capacity,latitude,longitude,address,locality_reference,source,source_id,source_updated_at,verification_status
+osm_node_571595057,,pharmacy,,,,,28.6342666,77.3698195,,Indirapuram,OpenStreetMap (Overpass API),node/571595057,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_1153085078,Shanti Gopal Hospital,doctors,,,,,28.6418773,77.3790623,,Indirapuram,OpenStreetMap (Overpass API),node/1153085078,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_1355998753,"Yashoda Super Speciality Hospital, Anand Vihar",hospital,yes,private,,,28.6450931,77.3287535,201010,Vaishali,OpenStreetMap (Overpass API),node/1355998753,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_1355999060,Vikas Mediacl Store,pharmacy,,,,,28.6408743,77.3204776,,Vaishali,OpenStreetMap (Overpass API),node/1355999060,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_1738096147,Shanti Gopal Hospital,hospital,,,,,28.6418223,77.3792669,201014,Indirapuram,OpenStreetMap (Overpass API),node/1738096147,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_1743184050,Neelkanth,pharmacy,,,,,28.6417646,77.3794073,,Indirapuram,OpenStreetMap (Overpass API),node/1743184050,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_2084273405,,pharmacy,,,,,28.5954714,77.3623628,,Indirapuram,OpenStreetMap (Overpass API),node/2084273405,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_2084278124,,pharmacy,,,,,28.5953984,77.3625881,,Indirapuram,OpenStreetMap (Overpass API),node/2084278124,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_3316266551,Apollo Pharmacy,pharmacy,,,,,28.639222,77.3620199,,Indirapuram,OpenStreetMap (Overpass API),node/3316266551,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_3527396166,awasthi hospital,hospital,,,,,28.6526314,77.3713857,,Vasundhara,OpenStreetMap (Overpass API),node/3527396166,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_3813078061,,hospital,,,,,28.6393915,77.3607146,,Indirapuram,OpenStreetMap (Overpass API),node/3813078061,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_3824723605,Dr. Shweta Nihalani ( Dentist in Indirapuram),clinic,,,,,28.6393065,77.3605586,"A-102, Ahinsa Khand-1, Dr. Sushila Naiyar Marg, Indirapuram, 201014",Indirapuram,OpenStreetMap (Overpass API),node/3824723605,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_3901053082,Dr. Achal Swami,clinic,,,,,28.6723029,77.4336922,,Pratap Vihar,OpenStreetMap (Overpass API),node/3901053082,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_4258202994,Eye7 Chaudhary Eye Centre,hospital,,,,,28.6395242,77.373357,"Doctor Sushila Naiyar Marg, Ghaziabad, 201014",Indirapuram,OpenStreetMap (Overpass API),node/4258202994,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_4437543449,Doctor Archna Dental and Orthodontal Clinic,dentist,,,,,28.6362984,77.3055299,"1, Patparpanj, New Delhi, 110092",Vaishali,OpenStreetMap (Overpass API),node/4437543449,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_4438975401,,dentist,,,,,28.627982,77.3089375,"Delhi, 110092",Vaishali,OpenStreetMap (Overpass API),node/4438975401,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_4438975404,Kalpanta,dentist,,,,,28.6280902,77.3085735,"Delhi, 110092",Vaishali,OpenStreetMap (Overpass API),node/4438975404,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_4562908189,,hospital,,,,,28.6622833,77.4392583,,Pratap Vihar,OpenStreetMap (Overpass API),node/4562908189,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_4739903522,Sharp Sight Center,hospital,,,,,28.6403964,77.2934473,"Vikas Marg, 110092",Vaishali,OpenStreetMap (Overpass API),node/4739903522,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_5122054872,Lifespan Diabetes Clinics,clinic,,,,,28.6510976,77.2987351,,Vaishali,OpenStreetMap (Overpass API),node/5122054872,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_5200574281,Aradhya Clinic,clinic,,,gynaecology;paediatrics,,28.6360093,77.3756869,,Indirapuram,OpenStreetMap (Overpass API),node/5200574281,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_5369815822,Mangalam Hospital,hospital,,,,,28.6228832,77.2966806,,Vaishali,OpenStreetMap (Overpass API),node/5369815822,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_5455135434,Apollo Pharmacy,pharmacy,,,,,28.6371339,77.3760252,,Indirapuram,OpenStreetMap (Overpass API),node/5455135434,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_5531799828,Doctor Chander Lata,doctors,doctor,,,,28.667554,77.330627,,Vaishali,OpenStreetMap (Overpass API),node/5531799828,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_5534226218,Dr Lal Path Labs,doctors,,,,,28.663813,77.322127,,Vaishali,OpenStreetMap (Overpass API),node/5534226218,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_5534273697,Tirath Ram Hospital,hospital,,,,,28.666922,77.3178057,,Vaishali,OpenStreetMap (Overpass API),node/5534273697,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_5534281912,Apollo Pharmacy,pharmacy,,,,,28.660058,77.317221,,Vaishali,OpenStreetMap (Overpass API),node/5534281912,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_5534307413,Om Medicos,pharmacy,,,,,28.6645034,77.323046,,Vaishali,OpenStreetMap (Overpass API),node/5534307413,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_6352740524,Apollo Pharmacy,pharmacy,,,,,28.6383442,77.3689305,,Indirapuram,OpenStreetMap (Overpass API),node/6352740524,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7009263589,Dr Fateh Singh Hospital,hospital,,,,,28.6471512,77.3412971,123001,Vaishali,OpenStreetMap (Overpass API),node/7009263589,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018011421,Sakshi Medicare,hospital,,,,,28.6863918,77.4169093,201301,Mohan Nagar,OpenStreetMap (Overpass API),node/7018011421,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018033056,"Chandra Laxmi Hospital, Maliwara Chowk",hospital,,,,,28.666936,77.4325258,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7018033056,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7018070850,"Shree Krishna Hospital, Ghaziabad",hospital,,,,,28.6520842,77.3603535,201012,Indirapuram,OpenStreetMap (Overpass API),node/7018070850,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018342523,"Lokpriya Hospital, Ghaziabad",hospital,,,,,28.6675714,77.4346152,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7018342523,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7018342549,"Sood Nursing Home, Ghaziabad",clinic,,,,,28.665804,77.437638,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7018342549,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7018342570,Jai Nursing Home,clinic,,,,,28.6779906,77.4211961,201002,Mohan Nagar,OpenStreetMap (Overpass API),node/7018342570,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018342587,Param Jyoti Eye Center,hospital,,,,,28.6574453,77.3587207,201012,Vasundhara,OpenStreetMap (Overpass API),node/7018342587,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018342610,Meha Maternity and Pain Clinic,clinic,,,,,28.6763916,77.4200581,201002,Mohan Nagar,OpenStreetMap (Overpass API),node/7018342610,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018342625,Vardhman Medicare,hospital,,,,,28.6627578,77.442312,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7018342625,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7018342677,Bhagwati Upchaar Kendra,clinic,,,,,28.670379,77.4291381,201003,Pratap Vihar,OpenStreetMap (Overpass API),node/7018342677,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7018562712,Dr. Ranjan's Gynae and Eye Clinic,clinic,,,,,28.6371608,77.3356269,201012,Vaishali,OpenStreetMap (Overpass API),node/7018562712,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7018738271,Krishna Hospital and Trauma Centre,hospital,,,,,28.6703284,77.4289886,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7018738271,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7018939993,Avantika Hospital,hospital,,,,,28.6455529,77.3717563,201014,Indirapuram,OpenStreetMap (Overpass API),node/7018939993,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7019995882,Mittal Hospital and Diagnostic Centre,hospital,,,,,28.6701642,77.4282107,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7019995882,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7020001187,Mithlesh Nursing Home,clinic,,,,,28.6526097,77.4365316,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7020001187,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7020446795,Dr. Ravi Prakash Sharma,doctors,doctor,,,,28.6579608,77.4338602,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7020446795,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7020474636,Shiv Krishna Hospital,hospital,,,,,28.6861947,77.3702958,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7020474636,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7021030803,Prem Dharam Hospital and Diagnostics,hospital,,,,,28.6600937,77.367961,201012,Vasundhara,OpenStreetMap (Overpass API),node/7021030803,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7021222684,"Ganesh Hospital, Ghaziabad",hospital,,,,,28.6623575,77.439385,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7021222684,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7021248743,Jain Hospital and Research Centre,hospital,,,,,28.661683,77.360141,201012,Vasundhara,OpenStreetMap (Overpass API),node/7021248743,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7021267999,City Central Hospital,hospital,,,,,28.6603055,77.4269811,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7021267999,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7022535115,Krishna Family Hospital and Infertility Center,hospital,,,,,28.6537077,77.411115,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7022535115,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7024789109,Dr. Roopa Kaushik,doctors,doctor,,,,28.6577254,77.4374302,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7024789109,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7024789288,Aasha Deep Hospital,hospital,,,,,28.6875033,77.3394397,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7024789288,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7024811606,Dr. Rani Ghai Hospital Pvt. Ltd.,hospital,,,,,28.6439075,77.4272177,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7024811606,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7024843272,R.N. Hospital,hospital,,,,,28.6141769,77.3522092,201301,Indirapuram,OpenStreetMap (Overpass API),node/7024843272,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7024849103,Dr. Rakesh Taneja,doctors,,,,,28.6705426,77.4304739,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7024849103,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7024852288,S.S. Medicare Centre,hospital,,,,,28.6661429,77.3310229,201011,Vaishali,OpenStreetMap (Overpass API),node/7024852288,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7024933937,Kalawati Memorial Clinic,clinic,,,,,28.6374372,77.3532185,201012,Indirapuram,OpenStreetMap (Overpass API),node/7024933937,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7025113021,"Aarogya Hospital, Ghaziabad",hospital,,,,,28.6481363,77.3516937,201010,Vaishali,OpenStreetMap (Overpass API),node/7025113021,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7025113030,Sanjivani Maternity and Nursing Home Pvt Ltd,clinic,,,,,28.6756803,77.3698917,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7025113030,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7025117453,Pannalal Shyamlal Hospital,hospital,,,,,28.6633309,77.4351072,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7025117453,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7025481517,R K Medicare,hospital,,,,,28.6267789,77.3483944,201010,Indirapuram,OpenStreetMap (Overpass API),node/7025481517,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7025501342,"Life Care Hospital, Gautam Buddha Nagar",hospital,,,,,28.5935471,77.3701425,201307,Indirapuram,OpenStreetMap (Overpass API),node/7025501342,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7025610751,Getwell physiotherapy center,hospital,,,,,28.6921759,77.3416096,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7025610751,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7025643254,Om Arpan Nursing Home,clinic,,,,,28.6142729,77.3522647,201005,Indirapuram,OpenStreetMap (Overpass API),node/7025643254,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7025804773,Sparsh Multispeciality Hospital,hospital,,,,,28.6927335,77.3397857,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7025804773,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7025849063,"Meenakshi Hospital, Ghaziabad",hospital,,,,,28.642142,77.3257148,201010,Vaishali,OpenStreetMap (Overpass API),node/7025849063,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7025924014,Rizvi Surgical Centre,hospital,,,,,28.6724376,77.4490426,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7025924014,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7026264222,Family Medicare,clinic,,,,,28.6013748,77.3783062,201305,Indirapuram,OpenStreetMap (Overpass API),node/7026264222,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7026434076,Sahibabad Medicare Centre,hospital,,,,,28.6783954,77.3657387,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7026434076,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027347754,New Vision Eye and Medical Care,hospital,,,,,28.6837476,77.3551735,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7027347754,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027531400,Drishti Eye Care,clinic,,,,,28.6441329,77.3418112,201001,Vaishali,OpenStreetMap (Overpass API),node/7027531400,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027606290,"Tewari Eye Centre, Vaishali",hospital,,,,,28.6463402,77.3470599,201001,Vaishali,OpenStreetMap (Overpass API),node/7027606290,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027606300,Tej Nursing Home and Surgical Clinic,clinic,,,,,28.6711245,77.4287846,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7027606300,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7027683516,Dr. Ajit Dinker's Centre For Ultrasound,clinic,,,,,28.6711126,77.4301839,201102,Pratap Vihar,OpenStreetMap (Overpass API),node/7027683516,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7027718160,Jeevanlok Hospital,hospital,yes,,,,28.6461731,77.4157552,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7027718160,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027783655,"Sharp Sight Centre, Indirapuram",hospital,,private,,,28.6362843,77.3607058,201014,Indirapuram,OpenStreetMap (Overpass API),node/7027783655,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027903595,Saras Health Care Pvt Ltd,hospital,,,,,28.644829,77.4092596,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7027903595,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027932255,Sarvodaya Hospital and Trauma Centre,hospital,,,,,28.6449508,77.3391154,201001,Vaishali,OpenStreetMap (Overpass API),node/7027932255,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7027933698,"Shivam Hospital, Gautam Buddha Nagar",hospital,,,,,28.6098891,77.3467249,201301,Indirapuram,OpenStreetMap (Overpass API),node/7027933698,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7028293108,Poddar Nursing Home Pvt. Ltd.,clinic,,,,,28.6706673,77.4313845,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7028293108,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7028298210,Sparsh Medicare and Trauma Centre,hospital,,,,,28.6501229,77.364914,201001,Indirapuram,OpenStreetMap (Overpass API),node/7028298210,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7028455910,Nidaan Nursing Home,clinic,,,,,28.6395126,77.345653,201014,Vaishali,OpenStreetMap (Overpass API),node/7028455910,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7028478538,Astha Nursing Home,clinic,,,,,28.6454722,77.4210157,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7028478538,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7028806719,Dr. Bharat S. Rastogi,doctors,,,,,28.6767929,77.3727977,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7028806719,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7029003729,Akhilesh Gaumat Clinic,clinic,,,,,28.6722534,77.4458992,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7029003729,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7029056021,Dr. P.S. Butola,doctors,,,,,28.5989733,77.3497608,201301,Indirapuram,OpenStreetMap (Overpass API),node/7029056021,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7030633268,Uttam Hospital,hospital,,,,,28.6452075,77.422169,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7030633268,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7030696544,Dr. Rakesh Taneja's clinic,clinic,,,,,28.6705619,77.4304456,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7030696544,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7030703289,Ghaziabad Orthopaedic Clinic,clinic,,,,,28.6705494,77.430567,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7030703289,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7030705676,Sri Hari Hospital and Stone Centre,hospital,,,,,28.6715608,77.4177649,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7030705676,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7030999391,Gupta Nursing Home,clinic,,,,,28.6827315,77.3670463,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7030999391,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7031006667,Jeevan Jyoti Hospital and Diagnostic Centre,hospital,yes,,,,28.6469801,77.4124877,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7031006667,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7031530453,Santosh Medical and Dental College Hospitals,hospital,,,,,28.6488083,77.4085039,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7031530453,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7031558968,"Parakh Hospital, Ghaziabad",hospital,,,,,28.6934335,77.3396918,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7031558968,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7031610785,"Sunetra Eye, Laser and Dental Care Centre",hospital,,,,,28.6711297,77.4492574,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7031610785,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7034701079,Rajendrs Nursing and Maternity Home,clinic,,,,,28.6881394,77.3614727,201004,Mohan Nagar,OpenStreetMap (Overpass API),node/7034701079,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7034888054,City Nursing Home,clinic,,,,,28.6617995,77.4440707,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7034888054,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7034910550,Meera Medi Care,clinic,,,,,28.5994808,77.3491793,201301,Indirapuram,OpenStreetMap (Overpass API),node/7034910550,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7034914349,Pulse Medicare,hospital,,,,,28.6405677,77.3412821,201010,Vaishali,OpenStreetMap (Overpass API),node/7034914349,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7035025470,Dr. Mala Sharma,hospital,,,,,28.6519941,77.4105571,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7035025470,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7035164731,Shree Tilak Hospital and Trauma Hospital,hospital,,,,,28.6429168,77.4164055,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7035164731,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7035230160,"Om Hospital, Gautam Buddha Nagar",hospital,,,,,28.6054251,77.3796433,201301,Indirapuram,OpenStreetMap (Overpass API),node/7035230160,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7035329353,"Manav Hospital, Ghaziabad",hospital,,,,,28.666913,77.4453996,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7035329353,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7035396480,Eternity Hospital,hospital,,,,,28.6415217,77.3622827,201010,Indirapuram,OpenStreetMap (Overpass API),node/7035396480,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7035409533,Dr. Malhotra's Dental Care,dentist,,,,,28.603251,77.3429956,201301,Indirapuram,OpenStreetMap (Overpass API),node/7035409533,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7035500016,Mata Kaushalya Clinic and Physiotherapy Centre,clinic,,,,,28.6137067,77.3519213,201301,Indirapuram,OpenStreetMap (Overpass API),node/7035500016,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7035680845,Yashoda Super speciality Hospital,hospital,,private,,,28.6600637,77.4385178,201012,Pratap Vihar,OpenStreetMap (Overpass API),node/7035680845,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7035744523,Anand Nursing Home Orthopaedic Centre and Maernity Home,hospital,,,,,28.6622837,77.449201,201002,Pratap Vihar,OpenStreetMap (Overpass API),node/7035744523,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7035825553,Swami Nand Lal Jee Hospital Pvt Ltd,hospital,,,,,28.6937758,77.3447263,201005,Mohan Nagar,OpenStreetMap (Overpass API),node/7035825553,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7035875614,Dr.S.Kumar,doctors,,,,,28.6022938,77.342435,201301,Indirapuram,OpenStreetMap (Overpass API),node/7035875614,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7036050227,"Nagar Hospital, Ghaziabad",hospital,,,,,28.6728959,77.4359617,201010,Pratap Vihar,OpenStreetMap (Overpass API),node/7036050227,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7036238981,Aakash Medicare,clinic,,,,,28.6705931,77.3800188,201012,Vasundhara,OpenStreetMap (Overpass API),node/7036238981,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7037315938,Dr. Vandana Agarwal,doctors,,,,,28.6624507,77.440217,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7037315938,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7037553684,"Sanjeevani Nursing Home, Ghaziabad",clinic,,,,,28.6886094,77.3604768,201011,Mohan Nagar,OpenStreetMap (Overpass API),node/7037553684,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7037752003,"Sanjivani Nursing Home, Ghaziabad",clinic,,,,,28.6717225,77.4186558,201003,Pratap Vihar,OpenStreetMap (Overpass API),node/7037752003,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7037813514,Vaishali Health Clinic,hospital,,,,,28.6376181,77.3385546,201012,Vaishali,OpenStreetMap (Overpass API),node/7037813514,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7038575956,Ahuja E.N.T. Centre and Nursing Home,clinic,,,,,28.6607074,77.4421167,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7038575956,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7038580344,Kaushik Nursing Home,clinic,,,,,28.6701437,77.3316841,201011,Vaishali,OpenStreetMap (Overpass API),node/7038580344,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7038608967,"Kamal Hospital, Ghaziabad",hospital,,,,,28.6446849,77.3253943,201010,Vaishali,OpenStreetMap (Overpass API),node/7038608967,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7039972813,Sanskriti Clinic,clinic,,,,,28.599407,77.3488334,201301,Indirapuram,OpenStreetMap (Overpass API),node/7039972813,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7138534290,"SPUHC, Ghazipur",clinic,centre,,,,28.6308574,77.3197627,110096,Vaishali,OpenStreetMap (Overpass API),node/7138534290,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534303,Maternity and Child Welfare Centre,centre,,,,,28.6147187,77.3182158,110091,Vaishali,OpenStreetMap (Overpass API),node/7138534303,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534351,"DGD, Jagatpuri",clinic,centre,,,,28.6463656,77.2948251,110051,Vaishali,OpenStreetMap (Overpass API),node/7138534351,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534363,Raj Rani Hospital,hospital,,,,,28.6138358,77.3233982,110096,Vaishali,OpenStreetMap (Overpass API),node/7138534363,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534366,Malhotra Nursing Home,hospital,,,,,28.6197989,77.3039095,110091,Vaishali,OpenStreetMap (Overpass API),node/7138534366,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534373,Mahesh Hospital,hospital,,,,,28.6264544,77.3023362,110092,Vaishali,OpenStreetMap (Overpass API),node/7138534373,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534377,Aam Aadmi Polyclinic,clinic,centre,,,,28.6326476,77.308463,110091,Vaishali,OpenStreetMap (Overpass API),node/7138534377,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534388,Malik Nursing Home,hospital,,,,,28.6094473,77.3343703,110096,Vaishali,OpenStreetMap (Overpass API),node/7138534388,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534415,DGD Trilokpuri,clinic,centre,,,,28.6121398,77.3114035,110091,Vaishali,OpenStreetMap (Overpass API),node/7138534415,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534421,"DGD, Kalyanpuri",clinic,centre,,,,28.616698,77.318866,110091,Vaishali,OpenStreetMap (Overpass API),node/7138534421,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138534434,Sankhwar Hospital,hospital,,,,,28.6151295,77.3237989,110096,Vaishali,OpenStreetMap (Overpass API),node/7138534434,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632127,CGHS Dispensary Vivek Vihar,clinic,centre,,,,28.6636226,77.3184333,110092,Vaishali,OpenStreetMap (Overpass API),node/7138632127,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632142,jp memorial,hospital,,,,,28.6845119,77.3296536,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632142,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632194,IG ESI Hospital,hospital,,,,,28.6665856,77.3111297,110092,Vaishali,OpenStreetMap (Overpass API),node/7138632194,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632197,DGD Mukesh Nagar,clinic,centre,,,,28.6716803,77.2942542,110032,Vaishali,OpenStreetMap (Overpass API),node/7138632197,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632200,Red Cross Hospital Society Mat. Welfare and Child Care Hospital,hospital,,,,,28.678117,77.3225828,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632200,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632224,Tondan hospital,hospital,,,,,28.6664871,77.3207024,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632224,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632227,DGD Jhilmil,clinic,centre,,,,28.6707889,77.3117511,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632227,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632233,"Delhi Government Dispensary, old Seemapuri",clinic,centre,,,,28.680655,77.328367,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632233,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632251,DGD Surajmal Vihar,clinic,centre,,,,28.6589056,77.3060238,110092,Vaishali,OpenStreetMap (Overpass API),node/7138632251,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632254,Sona Maternity and Nursing Home,hospital,,,,,28.6656992,77.2906128,110032,Vaishali,OpenStreetMap (Overpass API),node/7138632254,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632256,DGD Vivek Vihar,hospital,,,,,28.6696193,77.3190619,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632256,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632265,Kalyan Nursing Home,hospital,,,,,28.6814958,77.3283939,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632265,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632267,best care hospital,hospital,,,,,28.68452,77.3278636,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632267,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7138632270,DGD New Seemapuri,clinic,centre,,,,28.6894792,77.327676,110095,Vaishali,OpenStreetMap (Overpass API),node/7138632270,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7151275052,Bharat Hospital,hospital,,,,,28.6012158,77.3739616,,Indirapuram,OpenStreetMap (Overpass API),node/7151275052,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7167993732,"UPHC Sarswati Colony, Sahibabad",centre,,,,,28.6709579,77.3730344,"H.No.-70, Saraswati Colony, Ward-36, Opp. Bharat Battery, Sahibabad, Ghaziabad",Vasundhara,OpenStreetMap (Overpass API),node/7167993732,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7170123355,UHC Tilak Ram Colony Loni,centre,,,,,28.6719828,77.3728895,"H. No.-6, Mohalla- Tilakram Colony, Ward-15, Behind Kavita Cinema, Loni, Ghaziabad",Vasundhara,OpenStreetMap (Overpass API),node/7170123355,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7173737316,DISTRICT MMG MALE HOSPITAL,hospital,,,,,28.6623585,77.4234813,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7173737316,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7188358522,District Women Hospital Ghaziabad,hospital,,,,,28.6614276,77.4222234,201001,Pratap Vihar,OpenStreetMap (Overpass API),node/7188358522,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7201016200,UPHC VIJAY NAGAR,centre,,,,,28.6446831,77.4259141,"54, Shanti Nagar Vijaynagar Ghaziabad-201009",Pratap Vihar,OpenStreetMap (Overpass API),node/7201016200,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7234588285,,doctors,,,,,28.6580831,77.3610787,,Vasundhara,OpenStreetMap (Overpass API),node/7234588285,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7544955467,Taravati Hospital,hospital,,,,,28.628851,77.300537,110092,Vaishali,OpenStreetMap (Overpass API),node/7544955467,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7544955481,Virmani Hospital,hospital,,,,,28.619588,77.3012574,110091,Vaishali,OpenStreetMap (Overpass API),node/7544955481,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7544955501,Silver Line Nursing Home,hospital,,,,,28.6228036,77.2959726,110092,Vaishali,OpenStreetMap (Overpass API),node/7544955501,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7544955515,Aarogya Hospital,hospital,,,,,28.6413801,77.2863392,110092,Vaishali,OpenStreetMap (Overpass API),node/7544955515,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7544955517,Apex Citi Hospital,hospital,,,,,28.6265513,77.3019477,110091,Vaishali,OpenStreetMap (Overpass API),node/7544955517,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7813122578,Doctor Lal Path Labs,diagnostic_laboratory,laboratory,,,,28.6279423,77.3081729,,Vaishali,OpenStreetMap (Overpass API),node/7813122578,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7813122579,Kailash Chemists,pharmacy,,,,,28.628125,77.3086876,,Vaishali,OpenStreetMap (Overpass API),node/7813122579,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_7863644263,"Urban Health Centre, Chipiyana Buzurg",centre,,,,,28.6222112,77.4516512,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7863644263,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7863674823,"Urban Health Centre, Tigri",centre,,,,,28.625962,77.4101994,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/7863674823,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7864268485,"Urban Health Centre, Chouda Raghunathpur",centre,,,,,28.5960337,77.3512803,201301,Indirapuram,OpenStreetMap (Overpass API),node/7864268485,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_7864454317,"Urban Health Centre, Ghukna",centre,,,,,28.6793414,77.4364847,281003,Pratap Vihar,OpenStreetMap (Overpass API),node/7864454317,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_7944515382,Anita's clinic,hospital,,,,,28.6360396,77.3756924,,Indirapuram,OpenStreetMap (Overpass API),node/7944515382,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_7983486743,"SubCentre, Mamura",centre,,,,,28.6068851,77.3770483,201301,Indirapuram,OpenStreetMap (Overpass API),node/7983486743,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_node_8266759426,Platinum Orthopedic & Diagnostic Center,clinic,,,orthopaedics,,28.6362159,77.3604566,"2nd Floor, Gc 204, Aditya Gold Crest , Above Nathu Sweets, Vaibhav Khand, Indirapuram, Ghaziabad, 201014",Indirapuram,OpenStreetMap (Overpass API),node/8266759426,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_8266858285,Aditya Orthopaedics Clinic,clinic,,,orthopaedics,,28.6347048,77.3641493,"LG 05, Amrapali Greens Market, Vaibhav Khand 1, Indrapuram, Ghaziabad, 201014",Indirapuram,OpenStreetMap (Overpass API),node/8266858285,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_8266909244,Max Superspeciality Hospital,hospital,,,SR._CONSULTANT_ORTHOPAEDICS;JOINT_REPLACEMENTS_AND_ARTHROSCOPY_SURGEON,,28.6346135,77.3330229,"W-3, Near Radisson Blu Hotel, Sector 1, Vaishali, Ghaziabad, 201012",Vaishali,OpenStreetMap (Overpass API),node/8266909244,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_8311261509,Supertech Medicare Tower B2,hospital,,private,,,28.6099112,77.441714,,Pratap Vihar,OpenStreetMap (Overpass API),node/8311261509,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_8911103217,Dr.Arun,doctors,doctor,,,,28.6646168,77.4353902,,Pratap Vihar,OpenStreetMap (Overpass API),node/8911103217,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_8911103220,homopathic medicine,doctors,doctor,,,,28.6648428,77.4370461,,Pratap Vihar,OpenStreetMap (Overpass API),node/8911103220,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_9085975369,Max Lab,diagnostic_laboratory,laboratory,,,,28.6797656,77.3112692,"B Block, Dilshad Garden, Delhi, 110095",Vaishali,OpenStreetMap (Overpass API),node/9085975369,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9103840592,Santoshi Medicos,pharmacy,,,,,28.6373924,77.3694578,,Indirapuram,OpenStreetMap (Overpass API),node/9103840592,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_9104120006,Om Prem Charitable Hospital,hospital,,,,,28.6317452,77.3498755,,Indirapuram,OpenStreetMap (Overpass API),node/9104120006,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_9111080040,Pathkind Labs,diagnostic_laboratory,laboratory,,,,28.6349089,77.3042852,,Vaishali,OpenStreetMap (Overpass API),node/9111080040,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9111080043,Malhotra Clinic,clinic,,,gynaecology;radiology,,28.634961,77.3041563,A-131,Vaishali,OpenStreetMap (Overpass API),node/9111080043,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9547388352,Family Dental Clinic,dentist,,,orthodontics,,28.622073,77.2941027,E-54A,Vaishali,OpenStreetMap (Overpass API),node/9547388352,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9562708320,Bade Miyan & Sons Medicos,pharmacy,,,,,28.6232345,77.2948536,"E-145, Gali #5",Vaishali,OpenStreetMap (Overpass API),node/9562708320,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9652337721,Tirupati Stone Hospital,hospital,,,,,28.6448838,77.2976549,,Vaishali,OpenStreetMap (Overpass API),node/9652337721,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9653198725,Rheuma Clinic,clinic,,private,rheumatology,,28.6396489,77.3607776,"The Surgicare, 109A, 1st floor Rajhans Plaza, Kala pathar road Opposite Aditya mega mall, Ahinsa Khand 1, Indirapuram, Uttar Pradesh, India, Ghaziabad, 201014",Indirapuram,OpenStreetMap (Overpass API),node/9653198725,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_9722672185,Doctor Gupta Clinic,doctors,doctor,,general,,28.622938,77.2951415,"E-160, Gali #3",Vaishali,OpenStreetMap (Overpass API),node/9722672185,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_9787375559,Centre for Sight,hospital,,,,,28.6476839,77.3786785,,Vasundhara,OpenStreetMap (Overpass API),node/9787375559,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_10049931203,HOD Karkardooma - House Of Diagnostics,hospital,no,private,radiology;pathology;clinical_laboratory;laboratory,,28.6470935,77.3020999,"15, Hargovind Enclave, Delhi, 110092",Vaishali,OpenStreetMap (Overpass API),node/10049931203,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_10262806206,Choudhary Healthcare Clinic,clinic,,,,,28.6241393,77.2924633,"B-72A, 16",Vaishali,OpenStreetMap (Overpass API),node/10262806206,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_10899400007,Life Line Medicose,pharmacy,,,,,28.6221182,77.2937082,,Vaishali,OpenStreetMap (Overpass API),node/10899400007,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_10931188071,Kalra Medical Store,pharmacy,,,,,28.6220881,77.2937811,,Vaishali,OpenStreetMap (Overpass API),node/10931188071,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_10956661880,Arihant Ortho & Truma Center,clinic,,private,,,28.6479681,77.3684336,"Dr B K Jain, 343, Padmana Naidu Marg,Shakti Khand III, Indirapuram, Ghaziabad, 201014",Indirapuram,OpenStreetMap (Overpass API),node/10956661880,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_10956709241,Dr Sanyam Jain's Spine Cure Clinic,clinic,,private,,,28.6393999,77.3602066,"A 211 2nd floor, Rajhans plaza Near aditya mall, Indirapuram, Ghaziabad, 201014",Indirapuram,OpenStreetMap (Overpass API),node/10956709241,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_10959514280,Flores Hospital,hospital,yes,,,,28.6579873,77.4113195,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/10959514280,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_10959514281,Medha Hospital,hospital,yes,,,,28.6572794,77.4122774,201009,Pratap Vihar,OpenStreetMap (Overpass API),node/10959514281,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_11091069271,Neelkanth,pharmacy,,,,,28.6375094,77.3040932,,Vaishali,OpenStreetMap (Overpass API),node/11091069271,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11091110562,Doctor Lal PathLabs,diagnostic_laboratory,laboratory,,,,28.6393303,77.2927183,,Vaishali,OpenStreetMap (Overpass API),node/11091110562,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11113323429,GACSS Pharmarcy,pharmacy,,,,,28.6367333,77.3048618,"9;10, Indraprastha Extension, Delhi, 110092",Vaishali,OpenStreetMap (Overpass API),node/11113323429,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11113323432,Agarwal Polyclinic and Lab,clinic,,,paediatrics;gynaecology,,28.6367178,77.3048481,"9, Madhu Vihar",Vaishali,OpenStreetMap (Overpass API),node/11113323432,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11559662593,Mahi Medical Store,pharmacy,,,,,28.6467176,77.4443117,,Pratap Vihar,OpenStreetMap (Overpass API),node/11559662593,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_11569376996,Jan Aushadhi,pharmacy,,,,,28.6484189,77.4437515,,Pratap Vihar,OpenStreetMap (Overpass API),node/11569376996,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_11575886671,Pradhan Mantri Bharatiya Jan Aushadhi Kendra,pharmacy,,,,,28.637447,77.3041487,"7, Madhu Vihar",Vaishali,OpenStreetMap (Overpass API),node/11575886671,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11576809450,Davaindia generic pharmacy,pharmacy,,,,,28.6141064,77.3455651,"334, Thapar Rd, near Electricity Transfermer, near Kallu cement agency, Shiv Vihar, Shital Vihar, Khora Colony, Sector 62, Noida, Uttar Pradesh 201309, Thapar road, noida, 201309",Indirapuram,OpenStreetMap (Overpass API),node/11576809450,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11581275761,IP Heart Care Clinic,clinic,,,cardiology;paediatrics,,28.6361631,77.3044716,,Vaishali,OpenStreetMap (Overpass API),node/11581275761,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11586192727,,diagnostic_laboratory,laboratory,,clinical_pathology,,28.6364888,77.305217,"5, Hasanpur Depot, Delhi, 110092",Vaishali,OpenStreetMap (Overpass API),node/11586192727,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11687907877,HOMEOPATHIC CLINIC,clinic,,,,,28.6840891,77.318886,,Vaishali,OpenStreetMap (Overpass API),node/11687907877,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11850272201,,pharmacy,,,,,28.6483093,77.3152306,,Vaishali,OpenStreetMap (Overpass API),node/11850272201,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11932509027,Medical Mantra Multispeciality Clinic & Diagnostic centre,clinic,,private,orthodontics;physiotherapy;dermatology;neurology;paediatrics;gynaecology,,28.6417153,77.3720645,"Plot no 477, Ground Floor, near Patanjali store, opposite to SHIPRA SRISHTI, Niti Khand 2, Indirapuram, 201014",Indirapuram,OpenStreetMap (Overpass API),node/11932509027,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_11937415400,DENT 'O' SKIN MULTI SPECIALITY DENTAL SKIN HAIR COSMETIC CLINIC,dentist,,,,,28.6459243,77.4403704,,Pratap Vihar,OpenStreetMap (Overpass API),node/11937415400,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_11982171879,NEETU MEDICO,pharmacy,,,,,28.6696209,77.3079737,,Vaishali,OpenStreetMap (Overpass API),node/11982171879,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11982201439,IndraGandhi ESI HOSPITAL,hospital,,,,,28.6665679,77.3110943,,Vaishali,OpenStreetMap (Overpass API),node/11982201439,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11985412783,Dental Life,dentist,,,,,28.6435124,77.2982731,,Vaishali,OpenStreetMap (Overpass API),node/11985412783,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_11985412785,Doctor Anand Imaging,clinic,,,,,28.6436517,77.2984564,,Vaishali,OpenStreetMap (Overpass API),node/11985412785,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_12020153456,Kanak Homoeo Pharmacy,pharmacy,,,,,28.6612528,77.2865945,,Vaishali,OpenStreetMap (Overpass API),node/12020153456,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_12592577912,Apollo Pharmacy,pharmacy,,,,,28.6308917,77.305956,,Vaishali,OpenStreetMap (Overpass API),node/12592577912,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_12595641493,dr naveen clinic,doctors,doctor,,,,28.688695,77.3403105,,Mohan Nagar,OpenStreetMap (Overpass API),node/12595641493,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_12595654412,parakh hospital,hospital,,,,,28.6930519,77.3394581,,Mohan Nagar,OpenStreetMap (Overpass API),node/12595654412,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_12786144103,Shreya Health Care,clinic,,,,,28.6229016,77.2931845,,Vaishali,OpenStreetMap (Overpass API),node/12786144103,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_12985396101,Chandralakshmi Hospital,hospital,,,,,28.6460547,77.340079,,Vaishali,OpenStreetMap (Overpass API),node/12985396101,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_12986009477,Paras Hospital,hospital,,,,,28.6471942,77.3446415,"130, Sector 4, Vaishali",Vaishali,OpenStreetMap (Overpass API),node/12986009477,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_12997288857,Family Care Medicos,pharmacy,,,,,28.6449103,77.3387218,,Vaishali,OpenStreetMap (Overpass API),node/12997288857,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_12997313163,Doctor Bhargava Clinic,doctors,,,"Child specialist, Homeopathic specialist",,28.6446764,77.3388901,,Vaishali,OpenStreetMap (Overpass API),node/12997313163,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_12997331780,Good Will Medicos,pharmacy,,,,,28.644621,77.3388292,,Vaishali,OpenStreetMap (Overpass API),node/12997331780,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_13202970130,Aam Aadmi Mohallah Clinic,clinic,,,,,28.6048094,77.3323874,,Vaishali,OpenStreetMap (Overpass API),node/13202970130,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_13503029401,Yashodha Medicity,hospital,,,,,28.6464452,77.3784936,"Shaheed captain Manoj Pandey Marg, 201014",Indirapuram,OpenStreetMap (Overpass API),node/13503029401,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_node_13520960901,New Life Surgery,clinic,,,,,28.6348052,77.2977989,,Vaishali,OpenStreetMap (Overpass API),node/13520960901,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_13536544392,Malik Radix,hospital,,,,,28.6353257,77.2881381,"C-217,218",Vaishali,OpenStreetMap (Overpass API),node/13536544392,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_13675051533,Apollo Pharmacy,pharmacy,,,,,28.6112833,77.4366879,,Pratap Vihar,OpenStreetMap (Overpass API),node/13675051533,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_13681599960,Rise Vet clinic,clinic,,,,,28.609172,77.4376723,,Pratap Vihar,OpenStreetMap (Overpass API),node/13681599960,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_13681599962,Shri PM Modi Janaushadi Kendra,pharmacy,,,,,28.6091088,77.4378593,,Pratap Vihar,OpenStreetMap (Overpass API),node/13681599962,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_13945738977,Infirmary,hospital,,,,,28.6414623,77.299997,,Vaishali,OpenStreetMap (Overpass API),node/13945738977,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_node_14174170157,Dr Rupali Gupta,hospital,,,consultant_orthopedic_surgeon,,28.6199574,77.4266709,"Shop no 111, 1st Floor, Mahagun Mart, F 111 West, Greater Noida W Rd, opposite 11th Avenue, Extension, Gaur City 2, Noida, Greater Noida West, 201307",Pratap Vihar,OpenStreetMap (Overpass API),node/14174170157,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_node_14330392279,Dr D.D Sharma Clinic,doctors,doctor,,,,28.6536919,77.4092108,,Pratap Vihar,OpenStreetMap (Overpass API),node/14330392279,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_71656934,Fortis Hospital,hospital,,,,,28.6187342,77.3726265,"Sector 62, Noida, 201301",Indirapuram,OpenStreetMap (Overpass API),way/71656934,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_286838807,Lal Bahadur Shastri Hospital,hospital,,,,,28.6186316,77.3136539,,Vaishali,OpenStreetMap (Overpass API),way/286838807,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_286838808,Lal Bahadur Shastri Hospital,hospital,,,,,28.6178479,77.3114762,110091,Vaishali,OpenStreetMap (Overpass API),way/286838808,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_345715171,Government Dispensary,hospital,,,,,28.6098281,77.3377451,,Indirapuram,OpenStreetMap (Overpass API),way/345715171,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_351555549,Jan Aushadhi,pharmacy,,,,,28.6346183,77.2909059,A Block Preet Vihar,Vaishali,OpenStreetMap (Overpass API),way/351555549,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_351576409,,clinic,,,,,28.6442964,77.2912888,,Vaishali,OpenStreetMap (Overpass API),way/351576409,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_351576781,Dr. Rajiv Saxena,clinic,,,,,28.654815,77.3590343,,Vasundhara,OpenStreetMap (Overpass API),way/351576781,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_351578150,Ahinsa Dham,clinic,,,,,28.637529,77.3040226,"F-1;F-2, 110092",Vaishali,OpenStreetMap (Overpass API),way/351578150,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_352280534,,hospital,,,,,28.666886,77.3115102,,Vaishali,OpenStreetMap (Overpass API),way/352280534,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_352429480,Kansal Hospital,hospital,yes,,,,28.6770581,77.4208355,,Mohan Nagar,OpenStreetMap (Overpass API),way/352429480,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_352464765,Pushpanjali Medical Centre,hospital,,,,,28.6540075,77.3090007,110092,Vaishali,OpenStreetMap (Overpass API),way/352464765,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_352467406,CGHS Dishad Garden,clinic,,,,,28.6808693,77.31389,"No. 87, Pkt B, G.T.B Road, Dilshad Garden, Delhi, 110095",Vaishali,OpenStreetMap (Overpass API),way/352467406,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_352548697,Shanti Mukund Hospital,hospital,,,,,28.6457448,77.3017216,110092,Vaishali,OpenStreetMap (Overpass API),way/352548697,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_352730718,,hospital,,,,,28.6702252,77.4281053,,Pratap Vihar,OpenStreetMap (Overpass API),way/352730718,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_way_352730796,HOD Ghaziabad - House Of Diagnostics,hospital,no,private,radiology;pathology;clinical_pathology;diagnostic_radiology,,28.6701836,77.4279667,"F-56, Hapur Road, Ghaziabad, 201002",Pratap Vihar,OpenStreetMap (Overpass API),way/352730796,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_way_352742670,harmukh clinic,doctors,doctor,,dermatology,,28.6857193,77.3430659,,Vasundhara,OpenStreetMap (Overpass API),way/352742670,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_352795914,Homopathic medicines,doctors,doctor,,,,28.664828,77.4370519,,Pratap Vihar,OpenStreetMap (Overpass API),way/352795914,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_way_352936603,sai nursing home,hospital,,,,,28.6132251,77.3232862,"D-8, main market , opposite of state bank of india  ,old kondli, delhi, 110096",Vaishali,OpenStreetMap (Overpass API),way/352936603,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_479716409,Guru Teg Bahadur Hospital,hospital,,government,medicine;surgery;ophthalmology;ENT;orthopedics;paediatrics;psychiatry;dentistry;neurosurgery;neurology;plastic_surgery;urology;anaesthesia,,28.6854973,77.3080116,"GTB Hospital, GTB Enclave, Dilshad Garden, Dilshad Garden, 110095",Vaishali,OpenStreetMap (Overpass API),way/479716409,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_764108576,DGD Dilshad Garden,clinic,,,,,28.6802874,77.3132828,"A-13/G1&G2 block, G.T.B Road, Dilshad Garden, Delhi, 110095",Vaishali,OpenStreetMap (Overpass API),way/764108576,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_764108581,Garg Hospital,hospital,,,,,28.6531557,77.2949431,110092,Vaishali,OpenStreetMap (Overpass API),way/764108581,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_764108591,Parivar Seva Clinic,hospital,,,,,28.6521672,77.2946143,110092,Vaishali,OpenStreetMap (Overpass API),way/764108591,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_764108599,Shri Ram Singh Hospital,hospital,,,,,28.6605443,77.2875908,110051,Vaishali,OpenStreetMap (Overpass API),way/764108599,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_767656280,Max Superspeciality Hospital,hospital,yes,,,500,28.6333025,77.309241,"108-A, 110092",Vaishali,OpenStreetMap (Overpass API),way/767656280,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_806826371,Galaxy Hospital,hospital,,,,,28.6529838,77.2949809,110092,Vaishali,OpenStreetMap (Overpass API),way/806826371,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_816782228,Rajiv Gandhi Super Speciality Hospital,hospital,,government,,,28.6897226,77.3165616,"Rajiv Gandhi Super Speciality Hospital, Tahirpur Road, Dilshad Garen, Delhi, 110093",Vaishali,OpenStreetMap (Overpass API),way/816782228,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_816798914,Delhi State Cancer Institute,hospital,,government,,,28.6865811,77.3088412,"8, Delhi State Cancer Institue, East Nathu Colony, GTB Enclave, Dilshad Garden, Delhi, 110095",Vaishali,OpenStreetMap (Overpass API),way/816798914,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_956482402,Dr.Bali,doctors,doctor,,,,28.6647587,77.4351015,,Pratap Vihar,OpenStreetMap (Overpass API),way/956482402,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_way_1153422950,DGD Surajmal Vihar,hospital,,,,,28.6588834,77.3060133,,Vaishali,OpenStreetMap (Overpass API),way/1153422950,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1153428592,,hospital,,,,,28.6346631,77.3329568,,Vaishali,OpenStreetMap (Overpass API),way/1153428592,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1193556052,Kailash Deepak Hospital,hospital,,,,,28.6450481,77.3013758,,Vaishali,OpenStreetMap (Overpass API),way/1193556052,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1195536864,Metro Hospital and Cancer Institute,hospital,,,,,28.6384082,77.2948997,,Vaishali,OpenStreetMap (Overpass API),way/1195536864,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1257921916,Apollo Clinic,hospital,,,,,28.6354868,77.3611181,,Indirapuram,OpenStreetMap (Overpass API),way/1257921916,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_1364317029,PANT DENSTIST,dentist,,,,,28.6470297,77.3472115,,Vaishali,OpenStreetMap (Overpass API),way/1364317029,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_1389856430,Institute of Human Behaviour and Allied Sciences,hospital,,public,,300,28.6829106,77.3052373,,Vaishali,OpenStreetMap (Overpass API),way/1389856430,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1389870753,Swami Dayanand Hospital,hospital,yes,,,,28.6791534,77.3035364,,Vaishali,OpenStreetMap (Overpass API),way/1389870753,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1409201613,Yashoda Hospital,hospital,,,,,28.6599186,77.4382019,,Pratap Vihar,OpenStreetMap (Overpass API),way/1409201613,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_way_1413022854,ESIC Hospital,hospital,,,,,28.6856828,77.3467537,,Mohan Nagar,OpenStreetMap (Overpass API),way/1413022854,2026-12-03T19:40:04Z,OSM_unverified_official
+osm_way_1413417991,Fusion Diagnostics,hospital,,,,,28.6158768,77.4280375,,Pratap Vihar,OpenStreetMap (Overpass API),way/1413417991,2026-12-03T19:45:09Z,OSM_unverified_official
+osm_way_1421146889,Kailash Hospital,hospital,,,,,28.6002135,77.3759255,,Indirapuram,OpenStreetMap (Overpass API),way/1421146889,2026-12-03T19:43:05Z,OSM_unverified_official
+osm_way_1426199483,,hospital,,,,,28.6031508,77.3241897,,Vaishali,OpenStreetMap (Overpass API),way/1426199483,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1533964604,Tandon Medicose,pharmacy,,,,,28.6402208,77.2988938,,Vaishali,OpenStreetMap (Overpass API),way/1533964604,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1533964605,Pharmville,pharmacy,,,,,28.6402069,77.2988771,,Vaishali,OpenStreetMap (Overpass API),way/1533964605,2026-12-03T19:42:05Z,OSM_unverified_official
+osm_way_1548186958,Yashoda Medicity,hospital,,,,,28.6462502,77.377579,,Indirapuram,OpenStreetMap (Overpass API),way/1548186958,2026-12-03T19:40:04Z,OSM_unverified_official

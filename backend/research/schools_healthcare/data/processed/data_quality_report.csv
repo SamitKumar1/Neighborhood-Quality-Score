@@ -1,0 +1,15 @@
+dataset,metric,value
+schools.csv,raw_osm_elements_across_buffers,358
+schools.csv,buffer_overlap_duplicates_removed,172
+schools.csv,invalid_coordinates_removed,0
+schools.csv,unique_facilities_retained,186
+schools.csv,missing_facility_name,39
+schools.csv,missing_ownership,153
+schools.csv,missing_education_level,174
+healthcare_facilities.csv,raw_osm_elements_across_buffers,568
+healthcare_facilities.csv,buffer_overlap_duplicates_removed,294
+healthcare_facilities.csv,invalid_coordinates_removed,0
+healthcare_facilities.csv,unique_facilities_retained,274
+healthcare_facilities.csv,missing_facility_name,14
+healthcare_facilities.csv,missing_ownership,260
+healthcare_facilities.csv,missing_capacity_beds,272

@@ -1,0 +1,1 @@
+locality,locality_latitude,locality_longitude,locality_coordinate_confidence,facility_category,radius_km,facility_count,nearest_distance_km,nearest_facility_name,measurement_type,source,recalc_count,recalc_nearest_km,recalc_nearest_name,count_diff,nearest_km_diff,name_match

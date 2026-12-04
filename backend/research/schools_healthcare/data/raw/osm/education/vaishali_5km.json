@@ -1,0 +1,2113 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T19:41:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 714377672,
+      "lat": 28.6300443,
+      "lon": 77.3720823,
+      "tags": {
+        "amenity": "college",
+        "check_date": "2026-10-29",
+        "name": "Jaypee Institute of Information Technology, Noida",
+        "website": "https://www.jiit.ac.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 714378268,
+      "lat": 28.6291951,
+      "lon": 77.371384,
+      "tags": {
+        "amenity": "college",
+        "name": "Jaypee Business School, Noida"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153089458,
+      "lat": 28.644749,
+      "lon": 77.3756077,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2026-01-27",
+        "name": "Ralli International"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153089833,
+      "lat": 28.6459659,
+      "lon": 77.3800361,
+      "tags": {
+        "amenity": "school",
+        "name": "DPS Indirapuram"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153090437,
+      "lat": 28.6475454,
+      "lon": 77.3764446,
+      "tags": {
+        "amenity": "school",
+        "name": "DPS Indirapuram"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1666759204,
+      "lat": 28.6591012,
+      "lon": 77.3399845,
+      "tags": {
+        "amenity": "college",
+        "name": "Indraprastha Engineering College"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1827530967,
+      "lat": 28.6138206,
+      "lon": 77.366548,
+      "tags": {
+        "amenity": "school",
+        "name": "Mohan International School",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4946563059,
+      "lat": 28.6475289,
+      "lon": 77.3460134,
+      "tags": {
+        "amenity": "kindergarten",
+        "name": "Kids and Kids"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5122054863,
+      "lat": 28.6489732,
+      "lon": 77.3007936,
+      "tags": {
+        "amenity": "school",
+        "name": "Scottish Early Years"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5513273925,
+      "lat": 28.6720027,
+      "lon": 77.3305192,
+      "tags": {
+        "amenity": "school",
+        "name": "Jindal Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5534195673,
+      "lat": 28.659489,
+      "lon": 77.32234,
+      "tags": {
+        "amenity": "school",
+        "name": "Fulwari Play School",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6395753670,
+      "lat": 28.6138254,
+      "lon": 77.3185994,
+      "tags": {
+        "addr:place": "Kondli",
+        "amenity": "school",
+        "contact:phone": "+91-11-2277-0246",
+        "name": "Rajkiya Sarvodaya Bal Vidyalaya",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8929322159,
+      "lat": 28.631544,
+      "lon": 77.3118241,
+      "tags": {
+        "amenity": "school",
+        "name": "National Victor Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8929322160,
+      "lat": 28.6307892,
+      "lon": 77.3121384,
+      "tags": {
+        "amenity": "school",
+        "name": "DBSE"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8929322161,
+      "lat": 28.6319004,
+      "lon": 77.3140766,
+      "tags": {
+        "amenity": "school",
+        "name": "Vivekanand International School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9085975699,
+      "lat": 28.6807221,
+      "lon": 77.3126495,
+      "tags": {
+        "addr:city": "Dilshad Garden, Delhi",
+        "addr:postcode": "110095",
+        "addr:street": "C Block",
+        "amenity": "school",
+        "name": "Sarvodaya Kanya Vidyalaya",
+        "phone": "01122578191"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9085977835,
+      "lat": 28.6816308,
+      "lon": 77.3148395,
+      "tags": {
+        "addr:city": "Dilshad Garden, Delhi",
+        "addr:postcode": "110095",
+        "addr:street": "Pocket B",
+        "amenity": "school",
+        "grades": "1-8",
+        "name": "Bloomfield Public School",
+        "phone": "01143745552",
+        "website": "https://bloomfieldpublicschool.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9085982626,
+      "lat": 28.6787962,
+      "lon": 77.3088704,
+      "tags": {
+        "addr:city": "Dilshad Garden, Delhi",
+        "addr:postcode": "110095",
+        "addr:street": "C Block",
+        "amenity": "school",
+        "name": "East Delhi M.C Primary School",
+        "operator": "MCD",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9086006380,
+      "lat": 28.6807704,
+      "lon": 77.3127674,
+      "tags": {
+        "addr:city": "Dilshad Garden, Delhi",
+        "addr:postcode": "110095",
+        "addr:street": "C Block",
+        "amenity": "school",
+        "name": "Govt Boys Senior Secondary School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9086025777,
+      "lat": 28.6803238,
+      "lon": 77.3122724,
+      "tags": {
+        "addr:city": "Dilshad Garden, Delhi",
+        "addr:postcode": "110095",
+        "addr:street": "Block A",
+        "amenity": "kindergarten",
+        "name": "Mother Pixies Kids School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9086030845,
+      "lat": 28.6822842,
+      "lon": 77.315704,
+      "tags": {
+        "addr:city": "Dilshad Garden, Delhi",
+        "addr:postcode": "110095",
+        "addr:street": "Pocket A",
+        "amenity": "school",
+        "description": "Senior Secondary School. CBSE",
+        "name": "Greenway Modern School",
+        "phone": "+911122587395",
+        "website": "http://www.greenwayschool.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9093894587,
+      "lat": 28.6333424,
+      "lon": 77.3069961,
+      "tags": {
+        "amenity": "kindergarten",
+        "contact:email": "funvalley07@hotmail.com",
+        "contact:phone": "+91-11-2224-4519;+91-85276-72277",
+        "contact:website": "https://funvalleyschool.com",
+        "name": "Fun Valley",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9104141335,
+      "lat": 28.6351719,
+      "lon": 77.3155184,
+      "tags": {
+        "amenity": "school",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9107468200,
+      "lat": 28.6147038,
+      "lon": 77.3194623,
+      "tags": {
+        "addr:place": "Kondli",
+        "amenity": "school",
+        "check_date": "2026-03-01",
+        "contact:phone": "+91-11-2277-8735",
+        "name": "Rajkiya Sarvodaya Kanya Vidyalaya (Jeeja Bai)",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9180386814,
+      "lat": 28.6815139,
+      "lon": 77.3179445,
+      "tags": {
+        "amenity": "school",
+        "name": "Hans Raj Smarak SR Sec School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9221656000,
+      "lat": 28.6224543,
+      "lon": 77.3112651,
+      "tags": {
+        "amenity": "school",
+        "name": "Vaidic Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10989820647,
+      "lat": 28.6771507,
+      "lon": 77.3558578,
+      "tags": {
+        "addr:street": "A-2 Ram Krishna Vihar, GT Road, Sahibabad, Near Major Mohit Sharma Rajendra Nagar Metro Station, Pillar no. 217",
+        "amenity": "college",
+        "name": "Aspiring wings infotech"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11412068421,
+      "lat": 28.6224206,
+      "lon": 77.2948755,
+      "tags": {
+        "addr:block": "E",
+        "addr:city": "Delhi",
+        "addr:full": "E-17, 1st Floor Shanti Marg, West Vinod Nagar, Delhi-92",
+        "addr:housenumber": "17",
+        "addr:postcode": "110092",
+        "addr:street": "Shanti Marg",
+        "addr:suburb": "West Vinod Nagar",
+        "amenity": "kindergarten",
+        "contact:mobile": "+91-99581-56780;+91-98719-36532",
+        "level": "1",
+        "name": "Kiddos Family Play School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11575886676,
+      "lat": 28.6373691,
+      "lon": 77.3039432,
+      "tags": {
+        "addr:block": "F",
+        "addr:city": "New Delhi",
+        "addr:housenumber": "8",
+        "addr:neighbourhood": "Madhu Vihar",
+        "addr:postcode": "110092",
+        "addr:suburb": "IP Extension",
+        "amenity": "kindergarten",
+        "contact:mobile": "+91-99103-03918",
+        "contact:phone": "+91-11-4302-1759",
+        "level": "0",
+        "name": "Blossom Smart Kids",
+        "operator:type": "private",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11851030948,
+      "lat": 28.6743573,
+      "lon": 77.3690972,
+      "tags": {
+        "amenity": "school",
+        "name": "B. R. Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982171909,
+      "lat": 28.6696109,
+      "lon": 77.3073786,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "name": "G.G.S.S.S. VIVEK VIHAR PHASE 2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982171911,
+      "lat": 28.6696109,
+      "lon": 77.3073786,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "name": "Avinash Chandra Chadha Central Savoday Bal School",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982173114,
+      "lat": 28.6757063,
+      "lon": 77.3090644,
+      "tags": {
+        "amenity": "college",
+        "check_date": "2024-06-15",
+        "name": "Delhi Technological University"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982181380,
+      "lat": 28.6657347,
+      "lon": 77.3025984,
+      "tags": {
+        "amenity": "university",
+        "check_date": "2024-06-15",
+        "name": "Guru Govind Singh Indraprastha University"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982182430,
+      "lat": 28.6698721,
+      "lon": 77.3094983,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/GOVT._BOYS_SECONDARY_SCHOOL.jpg",
+        "name": "Govt. Boys Secondary School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982187193,
+      "lat": 28.6699213,
+      "lon": 77.3090614,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "name": "Greenway Modern School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982197671,
+      "lat": 28.6660091,
+      "lon": 77.3087445,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "name": "RAJKIYA PRATIBHA VIKAS VIDYALAYA"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11982197672,
+      "lat": 28.6658495,
+      "lon": 77.309429,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "name": "DR. B.R. AMBEDKAR SCHOOL OF DPECIALISED EXCELLENCE"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12032854870,
+      "lat": 28.6419638,
+      "lon": 77.2963033,
+      "tags": {
+        "amenity": "school",
+        "level": "3",
+        "name": "Arena Animation",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12032869073,
+      "lat": 28.6425568,
+      "lon": 77.2970774,
+      "tags": {
+        "amenity": "kindergarten",
+        "level": "2",
+        "name": "Teeny Town",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12222312994,
+      "lat": 28.626934,
+      "lon": 77.2939379,
+      "tags": {
+        "amenity": "school",
+        "name": "Lakhi Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12704710070,
+      "lat": 28.6187992,
+      "lon": 77.3025948,
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:district": "East Delhi",
+        "addr:postcode": "110091",
+        "addr:street": "Sh.G.C. Lagan Marg",
+        "amenity": "school",
+        "name": "Bal Bhavan Public School",
+        "website": "https://www.bbpsmv.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12713991910,
+      "lat": 28.6239305,
+      "lon": 77.2911697,
+      "tags": {
+        "addr:block": "B",
+        "addr:city": "Delhi",
+        "addr:housenumber": "149",
+        "addr:postcode": "110092",
+        "addr:street": "Street Number 8",
+        "addr:suburb": "Mandawali Fazalpur",
+        "alt_name": "Smart Learning Academy",
+        "amenity": "school",
+        "name": "Madrassa Jamia Islamia Latifia",
+        "operator:type": "religious",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12997284965,
+      "lat": 28.6449294,
+      "lon": 77.3386733,
+      "tags": {
+        "addr:housename": "Nipun Plaza",
+        "addr:housenumber": "108",
+        "amenity": "school",
+        "level": "1",
+        "name": "M.S. Tutorial",
+        "panoramax": "65e650ee-b9f4-4f4a-a51f-30cf6a54fcab",
+        "school:gender": "mixed"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13072249774,
+      "lat": 28.631551,
+      "lon": 77.3141765,
+      "tags": {
+        "amenity": "school",
+        "name": "Dr B.R. Ambedkar School of Specialised Excellence (ASOSE), IP Extension"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13072249775,
+      "lat": 28.6315581,
+      "lon": 77.3144956,
+      "tags": {
+        "amenity": "school",
+        "name": "Rajkiya Pratibha Vikas Vidyalaya ,I.P. Extension"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13082006017,
+      "lat": 28.6175093,
+      "lon": 77.3033963,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Sarvodaya Bal Vidyalaya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13082006018,
+      "lat": 28.6173633,
+      "lon": 77.3035273,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Sarvodaya Kanya Vidyalaya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13366317301,
+      "lat": 28.6347567,
+      "lon": 77.2976485,
+      "tags": {
+        "amenity": "school",
+        "name": "Mac Marvels Montessori"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71621578,
+      "center": {
+        "lat": 28.6043674,
+        "lon": 77.3444521
+      },
+      "tags": {
+        "amenity": "school",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71847437,
+      "center": {
+        "lat": 28.6300649,
+        "lon": 77.3699951
+      },
+      "tags": {
+        "addr:city": "Noida",
+        "addr:postcode": "201010",
+        "amenity": "college",
+        "check_date": "2026-10-25",
+        "internet_access": "wlan",
+        "internet_access:fee": "customers",
+        "name": "MGMCoET",
+        "website": "https://mgmnoida.org",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71956310,
+      "center": {
+        "lat": 28.6472526,
+        "lon": 77.3646474
+      },
+      "tags": {
+        "addr:postcode": "201014",
+        "addr:street": "Suchitrakriplani Marg",
+        "amenity": "school",
+        "name": "Cambridge School",
+        "name:en": "Cambridge School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76582938,
+      "center": {
+        "lat": 28.6611136,
+        "lon": 77.3776115
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76593292,
+      "center": {
+        "lat": 28.6577156,
+        "lon": 77.3707014
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "Sector 9, Vasundhara",
+        "addr:postcode": "201012",
+        "addr:street": "Sector 9, Vasundhara",
+        "amenity": "school",
+        "name": "\u0926\u093f\u0932\u094d\u0932\u0940 \u092a\u092c\u094d\u0932\u093f\u0915 \u0938\u094d\u0915\u0942\u0932 \u0917\u093e\u091c\u093f\u092f\u093e\u092c\u093e\u0926 \u0935\u0938\u0941\u0902\u0927\u0930\u093e"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76593303,
+      "center": {
+        "lat": 28.6551227,
+        "lon": 77.3644473
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76734524,
+      "center": {
+        "lat": 28.6312165,
+        "lon": 77.2973919
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Sarvodaya Kanya Vidyalaya"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76849246,
+      "center": {
+        "lat": 28.6185682,
+        "lon": 77.3027362
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76849392,
+      "center": {
+        "lat": 28.6173882,
+        "lon": 77.3033654
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76849406,
+      "center": {
+        "lat": 28.6093408,
+        "lon": 77.3116044
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76965008,
+      "center": {
+        "lat": 28.6180931,
+        "lon": 77.3149253
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76965009,
+      "center": {
+        "lat": 28.617946,
+        "lon": 77.3086562
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government primary school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76965030,
+      "center": {
+        "lat": 28.6146387,
+        "lon": 77.3134856
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76965083,
+      "center": {
+        "lat": 28.6153272,
+        "lon": 77.3157891
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76977269,
+      "center": {
+        "lat": 28.6228233,
+        "lon": 77.3075816
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76977318,
+      "center": {
+        "lat": 28.6191174,
+        "lon": 77.3185833
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76977577,
+      "center": {
+        "lat": 28.6246317,
+        "lon": 77.3171186
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76977620,
+      "center": {
+        "lat": 28.6217877,
+        "lon": 77.3175462
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 76995143,
+      "center": {
+        "lat": 28.6081156,
+        "lon": 77.3138149
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 175800209,
+      "center": {
+        "lat": 28.6516888,
+        "lon": 77.2959305
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Kendriya Vidyalaya AGCR"
+      }
+    },
+    {
+      "type": "way",
+      "id": 255352551,
+      "center": {
+        "lat": 28.6045491,
+        "lon": 77.3350645
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Vanasthali Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265987033,
+      "center": {
+        "lat": 28.6839355,
+        "lon": 77.36241
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 265997177,
+      "center": {
+        "lat": 28.6849112,
+        "lon": 77.350833
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "DAV Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 266003977,
+      "center": {
+        "lat": 28.6879973,
+        "lon": 77.3498222
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "DLF Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277886180,
+      "center": {
+        "lat": 28.6693552,
+        "lon": 77.3347037
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Bal Bharti Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277886184,
+      "center": {
+        "lat": 28.6628424,
+        "lon": 77.3264339
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "DAV Centenary School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277886186,
+      "center": {
+        "lat": 28.6704934,
+        "lon": 77.3379262
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "DAV Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277886188,
+      "center": {
+        "lat": 28.6569569,
+        "lon": 77.3216292
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Deep Memorial Public School",
+        "wikidata": "Q5250239"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277886191,
+      "center": {
+        "lat": 28.6610571,
+        "lon": 77.3211502
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Deep Memorial Public School Junior"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277886266,
+      "center": {
+        "lat": 28.6635077,
+        "lon": 77.3291929
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Greenfield Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277887005,
+      "center": {
+        "lat": 28.6670149,
+        "lon": 77.3261555
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Vidya Bharti Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277905474,
+      "center": {
+        "lat": 28.6089818,
+        "lon": 77.3297113
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:postcode": "110096",
+        "addr:street": "Gharoli Road, Mayur Vihar Phase - 3",
+        "amenity": "school",
+        "name": "Govt School",
+        "operator": "Government"
+      }
+    },
+    {
+      "type": "way",
+      "id": 277905479,
+      "center": {
+        "lat": 28.6085539,
+        "lon": 77.330156
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:postcode": "110096",
+        "addr:street": "Gharoli Road, Mayur Vihar Phase - 3",
+        "amenity": "school",
+        "name": "Vidya Bal Bhavan Sr Secondary School",
+        "operator": "Private",
+        "website": "http://www.vidyabalbhawan.com/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283722678,
+      "center": {
+        "lat": 28.6038435,
+        "lon": 77.3332369
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283749167,
+      "center": {
+        "lat": 28.6060857,
+        "lon": 77.3324745
+      },
+      "tags": {
+        "addr:postcode": "110096",
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Bharti Public School",
+        "operator": "Private",
+        "phone": "+91 11 2262 4256",
+        "website": "https://www.bps.edu.in/mv.php"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283761048,
+      "center": {
+        "lat": 28.6067139,
+        "lon": 77.3321416
+      },
+      "tags": {
+        "addr:postcode": "110096",
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Govt School",
+        "operator": "Govt Aided"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283761049,
+      "center": {
+        "lat": 28.6102872,
+        "lon": 77.3398498
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Salwan Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283761746,
+      "center": {
+        "lat": 28.6139975,
+        "lon": 77.3363159
+      },
+      "tags": {
+        "addr:postcode": "110096",
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Ryan International School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283761748,
+      "center": {
+        "lat": 28.6106632,
+        "lon": 77.3379465
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Saint Mary's Senior Secondary School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283762593,
+      "center": {
+        "lat": 28.615348,
+        "lon": 77.3406432
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "check_date": "2024-12-13",
+        "name": "Kerela Education Society Senior Secondary School",
+        "operator": "Kerela Education Society",
+        "operator:type": "private",
+        "short_name": "Kerala School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283762596,
+      "center": {
+        "lat": 28.611836,
+        "lon": 77.3384144
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283762598,
+      "center": {
+        "lat": 28.6147292,
+        "lon": 77.3403625
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283919119,
+      "center": {
+        "lat": 28.6036283,
+        "lon": 77.3216964
+      },
+      "tags": {
+        "addr:country": "IN",
+        "addr:housename": "Maharaja Agrasen College",
+        "addr:place": "Vasundhara Enclave",
+        "addr:postcode": "110096",
+        "addr:state": "DL",
+        "amenity": "college",
+        "email": "principal@mac.du.ac.in",
+        "isced:level": "6",
+        "name": "Maharaja Agrasen College",
+        "name:etymology:wikidata": "Q2721961",
+        "nohousenumber": "yes",
+        "opening_hours": "08:30-17:00",
+        "operator": "Delhi University",
+        "operator:type": "public",
+        "operator:wikidata": "Q665105",
+        "phone": "+91 11 2261 0563",
+        "school:gender": "mixed",
+        "website": "https://mac.du.ac.in",
+        "wheelchair": "yes",
+        "wikidata": "Q6733214",
+        "wikipedia": "en:Maharaja Agrasen College"
+      }
+    },
+    {
+      "type": "way",
+      "id": 283923848,
+      "center": {
+        "lat": 28.6086384,
+        "lon": 77.3210617
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 287080571,
+      "center": {
+        "lat": 28.649727,
+        "lon": 77.301837
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 287500319,
+      "center": {
+        "lat": 28.6671009,
+        "lon": 77.2902887
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Babu Ram Sr Sec School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 287500326,
+      "center": {
+        "lat": 28.666273,
+        "lon": 77.288798
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 297550330,
+      "center": {
+        "lat": 28.6572091,
+        "lon": 77.3081434
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Bharat National Vidya Mandir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302532267,
+      "center": {
+        "lat": 28.634039,
+        "lon": 77.2851883
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "RSBV No. 2",
+        "name:en": "RSKV NO.2"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302534553,
+      "center": {
+        "lat": 28.6329994,
+        "lon": 77.2895172
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Universal Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302534579,
+      "center": {
+        "lat": 28.6366573,
+        "lon": 77.2919897
+      },
+      "tags": {
+        "amenity": "school",
+        "fixme": "The Name of the School has changed to Mother's Global after the lawsuit. It also requested for any alumni, current student or employee of the school to edit the map further to make it more accurate.",
+        "name": "Mother's Global School",
+        "name:etymology:wikidata": "Q30547"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351087944,
+      "center": {
+        "lat": 28.6685182,
+        "lon": 77.3766225
+      },
+      "tags": {
+        "addr:city": "Ghazaibad",
+        "addr:housename": "Mewar Institute of Management",
+        "addr:housenumber": "Sector - 4C, Vasundhara, Delhi-Gzb",
+        "addr:postcode": "201012",
+        "amenity": "college",
+        "building": "yes",
+        "name": "Mewar Institute of Management"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351311860,
+      "center": {
+        "lat": 28.6332525,
+        "lon": 77.3034795
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Dawn Bonito Nursery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351409706,
+      "center": {
+        "lat": 28.6403035,
+        "lon": 77.2992839
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "education": "school",
+        "grades": "5-10",
+        "name": "Vanasthali Public School",
+        "religion": "none"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351576589,
+      "center": {
+        "lat": 28.6554128,
+        "lon": 77.3682051
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Vidya Bal Bhawan Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351638360,
+      "center": {
+        "lat": 28.6652259,
+        "lon": 77.3753204
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "Sector 6, Vasundhara",
+        "addr:postcode": "201012",
+        "amenity": "school",
+        "building": "school",
+        "name": "Amity International School",
+        "wikidata": "Q4746968",
+        "wikipedia": "en:Amity International School Vasundhara"
+      }
+    },
+    {
+      "type": "way",
+      "id": 352199817,
+      "center": {
+        "lat": 28.6698219,
+        "lon": 77.3203094
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "education": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 363863268,
+      "center": {
+        "lat": 28.6188837,
+        "lon": 77.3621745
+      },
+      "tags": {
+        "addr:city": "Noida",
+        "addr:housename": "CDAC",
+        "addr:housenumber": "B 30",
+        "addr:postcode": "201307",
+        "addr:street": "Sector 62",
+        "amenity": "college",
+        "building": "school",
+        "name": "CDAC"
+      }
+    },
+    {
+      "type": "way",
+      "id": 376211471,
+      "center": {
+        "lat": 28.6489828,
+        "lon": 77.3676308
+      },
+      "tags": {
+        "addr:city": "Indirapuram",
+        "addr:postcode": "201014",
+        "amenity": "school",
+        "name": "G D Goenka school ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 376511239,
+      "center": {
+        "lat": 28.6229871,
+        "lon": 77.3572527
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "IIM Lucknow Noida Campus"
+      }
+    },
+    {
+      "type": "way",
+      "id": 447017217,
+      "center": {
+        "lat": 28.6216915,
+        "lon": 77.2970835
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:postcode": "110092",
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Government Model Girls School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 479651145,
+      "center": {
+        "lat": 28.6358011,
+        "lon": 77.2942388
+      },
+      "tags": {
+        "amenity": "school",
+        "check_date": "2026-03-20",
+        "name": "viaan international school ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 479651146,
+      "center": {
+        "lat": 28.6366475,
+        "lon": 77.293469
+      },
+      "tags": {
+        "addr:block": "B",
+        "addr:city": "Delhi",
+        "addr:postcode": "110092",
+        "addr:suburb": "Preet Vihar",
+        "amenity": "school",
+        "name": "Viaan International School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 668944951,
+      "center": {
+        "lat": 28.6713464,
+        "lon": 77.3146732
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "ITI Vivek Vihar"
+      }
+    },
+    {
+      "type": "way",
+      "id": 773753780,
+      "center": {
+        "lat": 28.6226908,
+        "lon": 77.2925113
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Government Coeducational Senior Secondary School",
+        "operator:type": "public",
+        "school:gender": "mixed"
+      }
+    },
+    {
+      "type": "way",
+      "id": 773753781,
+      "center": {
+        "lat": 28.6228028,
+        "lon": 77.2915684
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Mayur Public School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 785020114,
+      "center": {
+        "lat": 28.6232385,
+        "lon": 77.292768
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "female": "yes",
+        "name": "Delhi Municipal Corporation Model Boys/Girls School",
+        "name:hi": "\u0926\u093f\u0932\u094d\u0932\u0940 \u0928\u0917\u0930 \u0928\u093f\u0917\u092e \u092a\u094d\u0930\u0924\u093f\u092d\u093e \u092c\u093e\u0932/\u092c\u093e\u0932\u093f\u0915\u093e \u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "way",
+      "id": 825370789,
+      "center": {
+        "lat": 28.648738,
+        "lon": 77.2994881
+      },
+      "tags": {
+        "addr:street": "Hargobind Enclave",
+        "amenity": "school",
+        "name": "Guru Harkrishan Public School",
+        "name:etymology:wikidata": "Q467662"
+      }
+    },
+    {
+      "type": "way",
+      "id": 825393427,
+      "center": {
+        "lat": 28.661345,
+        "lon": 77.3172102
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Saint Joseph's Academy"
+      }
+    },
+    {
+      "type": "way",
+      "id": 924893064,
+      "center": {
+        "lat": 28.6443015,
+        "lon": 77.3515177
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Saint Thomas School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 948264867,
+      "center": {
+        "lat": 28.6577694,
+        "lon": 77.3086593
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 979783602,
+      "center": {
+        "lat": 28.6442963,
+        "lon": 77.2901399
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:postcode": "110051",
+        "addr:street": "Mausam Vihar",
+        "amenity": "school",
+        "name": "D.A.V PUBLIC SCHOOL"
+      }
+    },
+    {
+      "type": "way",
+      "id": 983528878,
+      "center": {
+        "lat": 28.6416811,
+        "lon": 77.2924819
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Bal Mandir Sr. Sec. School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 983528880,
+      "center": {
+        "lat": 28.6434774,
+        "lon": 77.2950915
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "SNEH International School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 984708512,
+      "center": {
+        "lat": 28.6337909,
+        "lon": 77.3596137
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Vivekanand Global School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 999345675,
+      "center": {
+        "lat": 28.6198874,
+        "lon": 77.3139487
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "East Delhi Municipal Corporation Primary School",
+        "name:hi": "\u092a\u0942\u0930\u094d\u0935\u0940 \u0926\u093f\u0932\u094d\u0932\u0940 \u0928\u0917\u0930 \u0928\u093f\u0917\u092e \u092a\u094d\u0930\u093e\u0925\u092e\u093f\u0915 \u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1000909099,
+      "center": {
+        "lat": 28.6205776,
+        "lon": 77.3129897
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1065558130,
+      "center": {
+        "lat": 28.6202795,
+        "lon": 77.3033489
+      },
+      "tags": {
+        "amenity": "university",
+        "name": "Shobhit University"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1083840655,
+      "center": {
+        "lat": 28.6302501,
+        "lon": 77.3041577
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "The Baptist Convent Senior Secondary School",
+        "operator:type": "religious"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1162537994,
+      "center": {
+        "lat": 28.6302301,
+        "lon": 77.3611491
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Indian Academy of Highway Engineers"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1193571517,
+      "center": {
+        "lat": 28.6353602,
+        "lon": 77.3058311
+      },
+      "tags": {
+        "amenity": "school",
+        "contact:mobile": "+91-95997-49999;+91-95997-89999",
+        "name": "Holy Trinity School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1195536863,
+      "center": {
+        "lat": 28.6363791,
+        "lon": 77.2945605
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:postcode": "110092",
+        "addr:suburb": "Preet Vihar",
+        "amenity": "school",
+        "barrier": "wall",
+        "contact:phone": "+91-11-2246-8149",
+        "name": "Government Coeducational Senior Secondary School",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1230503927,
+      "center": {
+        "lat": 28.6473026,
+        "lon": 77.3063485
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "GD Goenka School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1239819924,
+      "center": {
+        "lat": 28.6790189,
+        "lon": 77.3157781
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "Arwachin International School",
+        "operator:type": "private",
+        "wikimedia_commons": "File:Arwachin_International_School_main_building.jpg"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1256644347,
+      "center": {
+        "lat": 28.6420032,
+        "lon": 77.2998303
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:housenumber": "G Block",
+        "addr:place": "Preet Vihar",
+        "addr:postcode": "110092",
+        "amenity": "school",
+        "email": "hillwoodsgeneral@gmail.com",
+        "gender": "mixed",
+        "grades": "Nur-12",
+        "isced:level": "0;1;2;3;4",
+        "name": "Hillwoods Academy",
+        "operator:type": "private",
+        "religion": "multifaith",
+        "website": "https://www.hillwoodsacademy.in/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1257912352,
+      "center": {
+        "lat": 28.6348082,
+        "lon": 77.3598223
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Vivekanand Global School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1287282319,
+      "center": {
+        "lat": 28.6269576,
+        "lon": 77.3052671
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "full_name": "Adarsh Vidya Bhawan Public School",
+        "name": "AVB Public School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1287923418,
+      "center": {
+        "lat": 28.6209688,
+        "lon": 77.3060029
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Rajkiya Sarvodaya Kanya/Bal Vidyalaya",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1291787161,
+      "center": {
+        "lat": 28.6689103,
+        "lon": 77.3054117
+      },
+      "tags": {
+        "amenity": "school",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/GOVT._GIRLS_SENIOR_SECONDARY_SCHOOL.jpg",
+        "name": "Govt. Girls Senior Secondary School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1291813328,
+      "center": {
+        "lat": 28.6655773,
+        "lon": 77.3079938
+      },
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-06-15",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/PM_SHRI_KENDRIYA_VIDYALAYA.jpg",
+        "name": "PM Shri Central School",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1293698262,
+      "center": {
+        "lat": 28.6689051,
+        "lon": 77.3039056
+      },
+      "tags": {
+        "amenity": "college",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/DELHI_TECHNOLOGICAL_UNIVERSITY%2C_%28East_Delhi_Campus%29.jpg",
+        "name": "DELHI TECHNOLOGICAL UNIVERSITY, (East Delhi Campus)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1293698982,
+      "center": {
+        "lat": 28.6666944,
+        "lon": 77.3137514
+      },
+      "tags": {
+        "addr:housename": "Vivekananda College",
+        "addr:place": "Vivek Vihar",
+        "addr:postcode": "110095",
+        "addr:state": "DL",
+        "amenity": "college",
+        "email": "vivac2008@vivekanand.du.ac.in",
+        "isced:level": "6;7",
+        "mobile": "+91 11 6136 7216",
+        "name": "Vivekananda College",
+        "nohousenumber": "yes",
+        "opening_hours": "08:00-18:00",
+        "operator": "Delhi University",
+        "operator:type": "public",
+        "operator:wikidata": "Q665105",
+        "school:gender": "female",
+        "start_date": "1976",
+        "website": "https://www.vivekanandacollege.edu.in",
+        "wheelchair": "yes",
+        "wikimedia_commons": "File:VIVEKANANDA COLLEGE (DELHI UNIVERSITY).jpg"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1302884211,
+      "center": {
+        "lat": 28.6340711,
+        "lon": 77.2862925
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Lovely Vista School",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1316624674,
+      "center": {
+        "lat": 28.6271036,
+        "lon": 77.2947587
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Shankar Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1316624679,
+      "center": {
+        "lat": 28.6275894,
+        "lon": 77.295242
+      },
+      "tags": {
+        "amenity": "school",
+        "barrier": "wall",
+        "name": "MCD Model School",
+        "name:hi": "\u0926\u093f\u0932\u094d\u0932\u0940 \u0928\u0917\u0930 \u0928\u093f\u0917\u092e \u092a\u094d\u0930\u0924\u093f\u092d\u093e \u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f",
+        "operator:type": "public",
+        "ref": "1051085"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1360711040,
+      "center": {
+        "lat": 28.6395209,
+        "lon": 77.2879483
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Bharti Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1382098181,
+      "center": {
+        "lat": 28.630955,
+        "lon": 77.2950455
+      },
+      "tags": {
+        "amenity": "school",
+        "operator:type": "public"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1408622786,
+      "center": {
+        "lat": 28.688,
+        "lon": 77.3497719
+      },
+      "tags": {
+        "amenity": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1408778624,
+      "center": {
+        "lat": 28.6478165,
+        "lon": 77.377615
+      },
+      "tags": {
+        "amenity": "college"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1409465696,
+      "center": {
+        "lat": 28.6868628,
+        "lon": 77.3450088
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Holy Angels School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1409467383,
+      "center": {
+        "lat": 28.684883,
+        "lon": 77.3419449
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Everest Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1409481664,
+      "center": {
+        "lat": 28.6874253,
+        "lon": 77.3365643
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Konark Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1413004773,
+      "center": {
+        "lat": 28.6453092,
+        "lon": 77.3417109
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Aryan Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1443208778,
+      "center": {
+        "lat": 28.6470699,
+        "lon": 77.3047694
+      },
+      "tags": {
+        "addr:city": "Delhi",
+        "addr:district": "East",
+        "addr:postcode": "110092",
+        "addr:street": "Dayanand Vihar",
+        "amenity": "school",
+        "isced:level": "2;3;4",
+        "name": "Shaheed Rajpal DAV Public School",
+        "operator": "DAV",
+        "operator:type": "private",
+        "wheelchair": "designated"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1474745559,
+      "center": {
+        "lat": 28.6406389,
+        "lon": 77.3469914
+      },
+      "tags": {
+        "addr:city": "Indirapuram",
+        "addr:postcode": "201014",
+        "addr:street": "Hindon Elevated Road",
+        "amenity": "school",
+        "name": "Saint Francis School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1490915285,
+      "center": {
+        "lat": 28.6360189,
+        "lon": 77.2940034
+      },
+      "tags": {
+        "addr:city": "New Delhi",
+        "addr:district": "East Delhi",
+        "addr:postcode": "110092",
+        "addr:street": "B-Block Preet VIhar",
+        "amenity": "school",
+        "name": "Viaan International School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1531893998,
+      "center": {
+        "lat": 28.6455967,
+        "lon": 77.2836132
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "Sarvodaya Bal Vidyala Radhaya Shyam Park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1545686207,
+      "center": {
+        "lat": 28.6454177,
+        "lon": 77.2993872
+      },
+      "tags": {
+        "addr:district": "East",
+        "addr:housenumber": "1A",
+        "addr:postcode": "110091",
+        "addr:street": "Vikas Marg",
+        "amenity": "school",
+        "education": "school",
+        "name": "Arunodaya Public School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1548186959,
+      "center": {
+        "lat": 28.6479108,
+        "lon": 77.3763943
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "DPS Indirapuram"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1549995589,
+      "center": {
+        "lat": 28.6199467,
+        "lon": 77.3541087
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1549995590,
+      "center": {
+        "lat": 28.6183594,
+        "lon": 77.3540476
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school"
+      }
+    }
+  ]
+}

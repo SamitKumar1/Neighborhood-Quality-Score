@@ -1,0 +1,5 @@
+check_id,dataset,status,total_records,metric_detail
+CHECK_1_SAMAGRA_UDISE,samagra_shiksha_ghaziabad_schools.json,PASS WITH CAVEAT,752,"valid_11_digit=748, 10_digit_leading_zero_stripped=0, other_invalid=4, unique_udise=527, duplicate_udise_rows=448, missing_names=0, blocks=5 (district-wide, non-geocoded)"
+CHECK_2_OSM_UNIQUENESS,schools & healthcare CSV/GeoJSON,PASS,460,"edu=186 (unique=186), hc=274 (unique=274), combined=460 (unique=460)"
+CHECK_2_COORDINATE_VALIDITY,"schools, healthcare, localities",PASS,465,"invalid_wgs84=0, outside_ghaziabad_ncr_bbox=0"
+CHECK_5_ACCESSIBILITY_RECALC,facility_accessibility_sample.csv,PASS,60,"rows_compared=60, discrepancies=0, max_nearest_km_diff=0.0000 (geopy.geodesic vs pyproj.Geod)"

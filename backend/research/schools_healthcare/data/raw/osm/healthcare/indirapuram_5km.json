@@ -1,0 +1,1536 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T19:43:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 571595057,
+      "lat": 28.6342666,
+      "lon": 77.3698195,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1153085078,
+      "lat": 28.6418773,
+      "lon": 77.3790623,
+      "tags": {
+        "amenity": "doctors",
+        "name": "Shanti Gopal Hospital",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1355998753,
+      "lat": 28.6450931,
+      "lon": 77.3287535,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "H-1, Kaushambi, Near Anand Vihar ISBT",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "email": "admin.yhk@yashodahospital.org",
+        "emergency": "yes",
+        "name": "Yashoda Super Speciality Hospital, Anand Vihar",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.yashodahospital.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1355999060,
+      "lat": 28.6408743,
+      "lon": 77.3204776,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Vikas Mediacl Store"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1738096147,
+      "lat": 28.6418223,
+      "lon": 77.3792669,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Plot No NH -01 Ahinsakhand -II, Indirapuram",
+        "addr:postcode": "201014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Shanti Gopal Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1743184050,
+      "lat": 28.6417646,
+      "lon": 77.3794073,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Neelkanth",
+        "source": "Bing",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2084273405,
+      "lat": 28.5954714,
+      "lon": 77.3623628,
+      "tags": {
+        "amenity": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2084278124,
+      "lat": 28.5953984,
+      "lon": 77.3625881,
+      "tags": {
+        "amenity": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3316266551,
+      "lat": 28.639222,
+      "lon": 77.3620199,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Apollo Pharmacy",
+        "brand:wikidata": "Q62562612",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy",
+        "operator": "Apollo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3527396166,
+      "lat": 28.6526314,
+      "lon": 77.3713857,
+      "tags": {
+        "amenity": "hospital",
+        "name": "awasthi hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3813078061,
+      "lat": 28.6393915,
+      "lon": 77.3607146,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3824723605,
+      "lat": 28.6393065,
+      "lon": 77.3605586,
+      "tags": {
+        "addr:city": "Indirapuram",
+        "addr:housenumber": "A-102, Ahinsa Khand-1",
+        "addr:postcode": "201014",
+        "addr:street": "Dr. Sushila Naiyar Marg",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Shweta Nihalani ( Dentist in Indirapuram)",
+        "opening_hours": "18:00-20:00",
+        "phone": "9811397879",
+        "website": "http://dentistinindirapuram.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4258202994,
+      "lat": 28.6395242,
+      "lon": 77.373357,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:district": "Indirapuram",
+        "addr:housename": "Shipra Vista Plaza",
+        "addr:postcode": "201014",
+        "addr:street": "Doctor Sushila Naiyar Marg",
+        "addr:subdistrict": "Ahinsa Khand 1",
+        "addr:unit": "19",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "level": "1",
+        "name": "Eye7 Chaudhary Eye Centre",
+        "phone": "+91-97178-96108",
+        "website": "https://www.eye7.in/network-hospitals/eye7-chaudhary-eye-centre-indirapuram/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5200574281,
+      "lat": 28.6360093,
+      "lon": 77.3756869,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "gynaecology;paediatrics",
+        "name": "Aradhya Clinic",
+        "operator": "Dr. Rajiv Singh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5455135434,
+      "lat": 28.6371339,
+      "lon": 77.3760252,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Apollo Pharmacy",
+        "brand:wikidata": "Q62562612",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5531799828,
+      "lat": 28.667554,
+      "lon": 77.330627,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Doctor Chander Lata",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5534307413,
+      "lat": 28.6645034,
+      "lon": 77.323046,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Om Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6352740524,
+      "lat": 28.6383442,
+      "lon": 77.3689305,
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Apollo Pharmacy",
+        "brand:wikidata": "Q62562612",
+        "healthcare": "pharmacy",
+        "name": "Apollo Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7009263589,
+      "lat": 28.6471512,
+      "lon": 77.3412971,
+      "tags": {
+        "addr:district": "Mahendragarh",
+        "addr:full": "Railway Road, Nizampur, Mandi",
+        "addr:postcode": "123001",
+        "addr:state": "Haryana",
+        "amenity": "hospital",
+        "name": "Dr Fateh Singh Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018070850,
+      "lat": 28.6520842,
+      "lon": 77.3603535,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Near Atal Chowk Vasundhara",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Shree Krishna Hospital, Ghaziabad",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018342587,
+      "lat": 28.6574453,
+      "lon": 77.3587207,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "481,Friends Society Sector-12 Vasundhara",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Param Jyoti Eye Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018562712,
+      "lat": 28.6371608,
+      "lon": 77.3356269,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "D -3, 1st Flr, Sec 4,Vaishali",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr. Ranjan's Gynae and Eye Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7018939993,
+      "lat": 28.6455529,
+      "lon": 77.3717563,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "137 Niti Khand-2 Opposite Ghaziabad, Indirapuram",
+        "addr:postcode": "201014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Avantika Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021030803,
+      "lat": 28.6600937,
+      "lon": 77.367961,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "10D-180, Vasundra",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Prem Dharam Hospital and Diagnostics",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7021248743,
+      "lat": 28.661683,
+      "lon": 77.360141,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "14A/636, Vasundhara, Ghaziabad,Opposite Sahibabad Sabzi Mandi",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Jain Hospital and Research Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7022535115,
+      "lat": 28.6537077,
+      "lon": 77.411115,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "G-34, Sec-11, Pratap Vihar",
+        "addr:postcode": "201009",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Krishna Family Hospital and Infertility Center",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7024843272,
+      "lat": 28.6141769,
+      "lon": 77.3522092,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "anil Vihar, Khor Colony",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "R.N. Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7024852288,
+      "lat": 28.6661429,
+      "lon": 77.3310229,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "A-12, Chander Nagar",
+        "addr:postcode": "201011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "contact:phone": "2622923",
+        "healthcare": "hospital",
+        "name": "S.S. Medicare Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7024933937,
+      "lat": 28.6374372,
+      "lon": 77.3532185,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "1/465 Nyay Khand-Ist Indirapuram",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Kalawati Memorial Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025113021,
+      "lat": 28.6481363,
+      "lon": 77.3516937,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "NH-1, Sctor-6, Vaishali",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Aarogya Hospital, Ghaziabad",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025113030,
+      "lat": 28.6756803,
+      "lon": 77.3698917,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "236,Main Shaym Park,Near Ramlila Maidan Sahibabad",
+        "addr:postcode": "201005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Sanjivani Maternity and Nursing Home Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025481517,
+      "lat": 28.6267789,
+      "lon": 77.3483944,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "B-198, Main Road, Himalayan Enclave , Nurani Masjid Road, Khora Colony",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "R K Medicare",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025501342,
+      "lat": 28.5935471,
+      "lon": 77.3701425,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "E-1, Sector 61, Noida",
+        "addr:postcode": "201307",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Life Care Hospital, Gautam Buddha Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025643254,
+      "lat": 28.6142729,
+      "lon": 77.3522647,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Main Road Anil Vihar, Hkora Colony",
+        "addr:postcode": "201005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Om Arpan Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7025849063,
+      "lat": 28.642142,
+      "lon": 77.3257148,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "B-13 Kaushambi",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Meenakshi Hospital, Ghaziabad",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7026264222,
+      "lat": 28.6013748,
+      "lon": 77.3783062,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "M-15, Sector,66 Noida",
+        "addr:postcode": "201305",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Family Medicare",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7026434076,
+      "lat": 28.6783954,
+      "lon": 77.3657387,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "2 A, Shyam Bagh Extn, Sahibabad",
+        "addr:postcode": "201005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Sahibabad Medicare Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027531400,
+      "lat": 28.6441329,
+      "lon": 77.3418112,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Plot No-119, Sector Iv, Vaishali (Between Shoprix Mall & Paras Hospital)",
+        "addr:postcode": "201001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Drishti Eye Care",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027606290,
+      "lat": 28.6463402,
+      "lon": 77.3470599,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Sector - 5/699 , Vaishali",
+        "addr:postcode": "201001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Tewari Eye Centre, Vaishali",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027783655,
+      "lat": 28.6362843,
+      "lon": 77.3607058,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Aditya Gold Trust, 101, 102, 103, 1st Floor, Plot C/GH3, Vaibhav Khand",
+        "addr:postcode": "201014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Sharp Sight Centre, Indirapuram",
+        "operator:type": "private",
+        "source": "OpenGovernmentData",
+        "website": "https://www.sharpsight.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027903595,
+      "lat": 28.644829,
+      "lon": 77.4092596,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "K- 112, Sec.12",
+        "addr:postcode": "201009",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Saras Health Care Pvt Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027932255,
+      "lat": 28.6449508,
+      "lon": 77.3391154,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "# 342, Sector-4, Vaishali",
+        "addr:postcode": "201001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Sarvodaya Hospital and Trauma Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7027933698,
+      "lat": 28.6098891,
+      "lon": 77.3467249,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "Raghuvanshi road, Khora Colony OppositeIndian Oil Building,block-A, Sector-62, Noida",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Shivam Hospital, Gautam Buddha Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028298210,
+      "lat": 28.6501229,
+      "lon": 77.364914,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Shakti Khand- Iii, Plot No.-54, Indirapuram",
+        "addr:postcode": "201001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Sparsh Medicare and Trauma Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028455910,
+      "lat": 28.6395126,
+      "lon": 77.345653,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "364, Ak- 3, Near St.Fracis School, Indirapuram",
+        "addr:postcode": "201014",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Nidaan Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7028806719,
+      "lat": 28.6767929,
+      "lon": 77.3727977,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "A-111/1& 2 Shyam Park Ext. Opposite Hanuman Mandir Sahibabad",
+        "addr:postcode": "201005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "doctors",
+        "name": "Dr. Bharat S. Rastogi",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7029056021,
+      "lat": 28.5989733,
+      "lon": 77.3497608,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "G-29, Sector-22, Noida",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "doctors",
+        "name": "Dr. P.S. Butola",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7030999391,
+      "lat": 28.6827315,
+      "lon": 77.3670463,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Fa-221, Sector-4, Lajpat Nagar, Sahibabad",
+        "addr:postcode": "201005",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Gupta Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7031006667,
+      "lat": 28.6469801,
+      "lon": 77.4124877,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "R-71, Pratap Nagar, Secto-12, OppositeTaposthali School",
+        "addr:postcode": "201001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "check_date": "2026-10-25",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Jeevan Jyoti Hospital and Diagnostic Centre",
+        "source": "OpenGovernmentData",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7031530453,
+      "lat": 28.6488083,
+      "lon": 77.4085039,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "1, Ambedkar Road",
+        "addr:postcode": "201001",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Santosh Medical and Dental College Hospitals",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7034910550,
+      "lat": 28.5994808,
+      "lon": 77.3491793,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "H- 15, Set 22, Noida",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Meera Medi Care",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7034914349,
+      "lat": 28.6405677,
+      "lon": 77.3412821,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Iii-A/311, (80 Feet Road), Near Dnb, Vaishali",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Pulse Medicare",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035025470,
+      "lat": 28.6519941,
+      "lon": 77.4105571,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "J-2, Sec-12, Near Electrity House, Partap Vihar",
+        "addr:postcode": "201009",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Dr. Mala Sharma",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035230160,
+      "lat": 28.6054251,
+      "lon": 77.3796433,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "sector 63 road, mamura",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Om Hospital, Gautam Buddha Nagar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035396480,
+      "lat": 28.6415217,
+      "lon": 77.3622827,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "914, Niti Khand-1 Indirapuram",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Eternity Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035409533,
+      "lat": 28.603251,
+      "lon": 77.3429956,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "E4/20 1st Flr. Sec 56",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "dentist",
+        "name": "Dr. Malhotra's Dental Care",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035500016,
+      "lat": 28.6137067,
+      "lon": 77.3519213,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "Rc-12 Anil Viar , Khoda Colony, Near Sahil Public School Noida",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Mata Kaushalya Clinic and Physiotherapy Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7035875614,
+      "lat": 28.6022938,
+      "lon": 77.342435,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "C-1Sect-56, Noida",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "doctors",
+        "name": "Dr.S.Kumar",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7036238981,
+      "lat": 28.6705931,
+      "lon": 77.3800188,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "324, Sector 2B, Vasundhara",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "name": "Aakash Medicare",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7037813514,
+      "lat": 28.6376181,
+      "lon": 77.3385546,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Sector-11, B/125, Vaishali",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Vaishali Health Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7038580344,
+      "lat": 28.6701437,
+      "lon": 77.3316841,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "A-5, Hig Duplex, Brij Vihar, Post Chandernagar",
+        "addr:postcode": "201011",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "contact:mobile": "9811944525",
+        "healthcare": "clinic",
+        "name": "Kaushik Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7038608967,
+      "lat": 28.6446849,
+      "lon": 77.3253943,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "Ka-Block, Near Metro Station Kaushambi",
+        "addr:postcode": "201010",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "hospital",
+        "name": "Kamal Hospital, Ghaziabad",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7039972813,
+      "lat": 28.599407,
+      "lon": 77.3488334,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "G-10 Sec 22 Noida-201301",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "amenity": "clinic",
+        "contact:phone": "2412999",
+        "name": "Sanskriti Clinic",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534290,
+      "lat": 28.6308574,
+      "lon": 77.3197627,
+      "tags": {
+        "addr:district": "East",
+        "addr:full": "C-19, Mcd Primary School, Ghazipur",
+        "addr:postcode": "110096",
+        "addr:state": "Delhi",
+        "amenity": "clinic",
+        "description": "Dispensaries",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "SPUHC, Ghazipur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534363,
+      "lat": 28.6138358,
+      "lon": 77.3233982,
+      "tags": {
+        "addr:district": "East",
+        "addr:full": "MAIN MARKET, KONDLI, Mayur Vihar Phase -iii",
+        "addr:postcode": "110096",
+        "addr:state": "Delhi",
+        "amenity": "hospital",
+        "description": "<100 Bedded Hospital",
+        "name": "Raj Rani Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534388,
+      "lat": 28.6094473,
+      "lon": 77.3343703,
+      "tags": {
+        "addr:district": "East",
+        "addr:full": "B 1297-98 GHAROLI DAIRY COLONY, Mayur Vihar Phase -iii",
+        "addr:postcode": "110096",
+        "addr:state": "Delhi",
+        "amenity": "hospital",
+        "description": "<100 Bedded Hospital",
+        "name": "Malik Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7138534434,
+      "lat": 28.6151295,
+      "lon": 77.3237989,
+      "tags": {
+        "addr:district": "East",
+        "addr:full": "D-134, KONDALI, near kondli bridge, Mayur Vihar Phase -iii",
+        "addr:postcode": "110096",
+        "addr:state": "Delhi",
+        "amenity": "hospital",
+        "description": "<100 Bedded Hospital",
+        "name": "Sankhwar Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7151275052,
+      "lat": 28.6012158,
+      "lon": 77.3739616,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Bharat Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7167993732,
+      "lat": 28.6709579,
+      "lon": 77.3730344,
+      "tags": {
+        "addr:district": "Ghaziabad",
+        "addr:full": "H.No.-70, Saraswati Colony, Ward-36, Opp. Bharat Battery, Sahibabad, Ghaziabad",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "UPHC Sarswati Colony, Sahibabad",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7170123355,
+      "lat": 28.6719828,
+      "lon": 77.3728895,
+      "tags": {
+        "addr:block": "Loni",
+        "addr:district": "Ghaziabad",
+        "addr:full": "H. No.-6, Mohalla- Tilakram Colony, Ward-15, Behind Kavita Cinema, Loni, Ghaziabad",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "UHC Tilak Ram Colony Loni",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7234588285,
+      "lat": 28.6580831,
+      "lon": 77.3610787,
+      "tags": {
+        "amenity": "doctors"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7863674823,
+      "lat": 28.625962,
+      "lon": 77.4101994,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "Tigri",
+        "addr:postcode": "201009",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Tigri",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7864268485,
+      "lat": 28.5960337,
+      "lon": 77.3512803,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "Chouda Raghunathpur",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "description": "Urban Health Centre",
+        "healthcare": "centre",
+        "name": "Urban Health Centre, Chouda Raghunathpur",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7944515382,
+      "lat": 28.6360396,
+      "lon": 77.3756924,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Anita's clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7983486743,
+      "lat": 28.6068851,
+      "lon": 77.3770483,
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "Mamura",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "description": "SubCentre",
+        "healthcare": "centre",
+        "name": "SubCentre, Mamura",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8266759426,
+      "lat": 28.6362159,
+      "lon": 77.3604566,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "2nd Floor",
+        "addr:postcode": "201014",
+        "addr:street": "Gc 204, Aditya Gold Crest , Above Nathu Sweets, Vaibhav Khand, Indirapuram",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "orthopaedics",
+        "name": "Platinum Orthopedic & Diagnostic Center",
+        "website": "https://www.drvishalortho.com/drvishalortho"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8266858285,
+      "lat": 28.6347048,
+      "lon": 77.3641493,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "LG 05",
+        "addr:postcode": "201014",
+        "addr:street": "Amrapali Greens Market, Vaibhav Khand 1, Indrapuram",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "orthopaedics",
+        "name": "Aditya Orthopaedics Clinic",
+        "website": "https://www.drnitinsrivastavaorthosurgeon.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8266909244,
+      "lat": 28.6346135,
+      "lon": 77.3330229,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "W-3",
+        "addr:postcode": "201012",
+        "addr:street": "Near Radisson Blu Hotel, Sector 1, Vaishali",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "SR._CONSULTANT_ORTHOPAEDICS;JOINT_REPLACEMENTS_AND_ARTHROSCOPY_SURGEON",
+        "name": "Max Superspeciality Hospital",
+        "website": "https://www.jointsurgerydelhi.com/dr-nikunj-agrawal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9103840592,
+      "lat": 28.6373924,
+      "lon": 77.3694578,
+      "tags": {
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Santoshi Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9104120006,
+      "lat": 28.6317452,
+      "lon": 77.3498755,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Om Prem Charitable Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9653198725,
+      "lat": 28.6396489,
+      "lon": 77.3607776,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:postcode": "201014",
+        "addr:street": "The Surgicare, 109A, 1st floor Rajhans Plaza, Kala pathar road Opposite Aditya mega mall, Ahinsa Khand 1, Indirapuram, Uttar Pradesh, India",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "rheumatology",
+        "name": "Rheuma Clinic",
+        "opening_hours": "Mo,We,Fr 18:00-20:00",
+        "operator": "Novosalus",
+        "operator:type": "private",
+        "website": "https://www.drsauvikdasgupta.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9787375559,
+      "lat": 28.6476839,
+      "lon": 77.3786785,
+      "tags": {
+        "amenity": "hospital",
+        "description": "Eye hospital",
+        "healthcare": "hospital",
+        "name": "Centre for Sight",
+        "phone": "+9101142504250",
+        "website": "https://www.centreforsight.com/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10956661880,
+      "lat": 28.6479681,
+      "lon": 77.3684336,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "Dr B K Jain, 343",
+        "addr:postcode": "201014",
+        "addr:street": "Padmana Naidu Marg,Shakti Khand III, Indirapuram",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Arihant Ortho & Truma Center",
+        "operator": "Novosolus",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10956709241,
+      "lat": 28.6393999,
+      "lon": 77.3602066,
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:housenumber": "A 211 2nd floor",
+        "addr:postcode": "201014",
+        "addr:street": "Rajhans plaza Near aditya mall, Indirapuram",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Dr Sanyam Jain's Spine Cure Clinic",
+        "operator": "Novosalus",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11576809450,
+      "lat": 28.6141064,
+      "lon": 77.3455651,
+      "tags": {
+        "addr:city": "noida",
+        "addr:housenumber": "334, Thapar Rd, near Electricity Transfermer, near Kallu cement agency, Shiv Vihar, Shital Vihar, Khora Colony, Sector 62, Noida, Uttar Pradesh 201309",
+        "addr:postcode": "201309",
+        "addr:street": "Thapar road",
+        "amenity": "pharmacy",
+        "description": "medicine, cosmetics, ayurvedic, generic medicine, factory price medcine",
+        "dispensing": "yes",
+        "drive_through": "yes",
+        "email": "davaindia3760@gmail.com",
+        "healthcare": "pharmacy",
+        "image": "https://davaindia.xyz",
+        "name": "Davaindia generic pharmacy",
+        "opening_hours": "24/7",
+        "operator": "manish",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "phone": "+919716092777",
+        "source": "survey;gps;streetlevel imagery",
+        "website": "https://davaindia.xyz"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11850272201,
+      "lat": 28.6483093,
+      "lon": 77.3152306,
+      "tags": {
+        "amenity": "pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11932509027,
+      "lat": 28.6417153,
+      "lon": 77.3720645,
+      "tags": {
+        "addr:city": "Indirapuram",
+        "addr:district": "Ghaziabad",
+        "addr:housenumber": "Plot no 477",
+        "addr:postcode": "201014",
+        "addr:street": "Ground Floor, near Patanjali store, opposite to SHIPRA SRISHTI, Niti Khand 2",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "orthodontics;physiotherapy;dermatology;neurology;paediatrics;gynaecology",
+        "name": "Medical Mantra Multispeciality Clinic & Diagnostic centre",
+        "operator": "Novosalus Technology",
+        "operator:type": "private"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12985396101,
+      "lat": 28.6460547,
+      "lon": 77.340079,
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Chandralakshmi Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12986009477,
+      "lat": 28.6471942,
+      "lon": 77.3446415,
+      "tags": {
+        "addr:city": "Vaishali",
+        "addr:district": "Ghaziabad",
+        "addr:housenumber": "130",
+        "addr:street": "Sector 4",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Paras Hospital"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12997288857,
+      "lat": 28.6449103,
+      "lon": 77.3387218,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Family Care Medicos",
+        "opening_hours": "PH open",
+        "panoramax": "1f46d4ad-3b44-44d6-87ca-56d4ed7c09c8",
+        "phone": "+91 98718 78651",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12997313163,
+      "lat": 28.6446764,
+      "lon": 77.3388901,
+      "tags": {
+        "amenity": "doctors",
+        "healthcare:speciality": "Child specialist, Homeopathic specialist",
+        "name": "Doctor Bhargava Clinic",
+        "nohousenumber": "yes",
+        "panoramax": "608b41a2-f8b0-497b-9203-f1ad5e6721e1",
+        "phone": "+91 88003 40247"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12997331780,
+      "lat": 28.644621,
+      "lon": 77.3388292,
+      "tags": {
+        "amenity": "pharmacy",
+        "name": "Good Will Medicos"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13202970130,
+      "lat": 28.6048094,
+      "lon": 77.3323874,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Aam Aadmi Mohallah Clinic"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13503029401,
+      "lat": 28.6464452,
+      "lon": 77.3784936,
+      "tags": {
+        "addr:postcode": "201014",
+        "addr:street": "Shaheed captain Manoj Pandey Marg",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "Yashodha Medicity",
+        "opening_hours": "24/7",
+        "phone": "+919266610101",
+        "website": "https://www.yashodahospital.org/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14330392279,
+      "lat": 28.6536919,
+      "lon": 77.4092108,
+      "tags": {
+        "amenity": "doctors",
+        "check_date": "2026-10-29",
+        "healthcare": "doctor",
+        "name": "Dr D.D Sharma Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 71656934,
+      "center": {
+        "lat": 28.6187342,
+        "lon": 77.3726265
+      },
+      "tags": {
+        "addr:district": "Gautam Buddha Nagar",
+        "addr:full": "B-22, Sector - 62 Noida",
+        "addr:postcode": "201301",
+        "addr:state": "Uttar Pradesh",
+        "addr:street": "Sector 62, Noida",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Fortis Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 345715171,
+      "center": {
+        "lat": 28.6098281,
+        "lon": 77.3377451
+      },
+      "tags": {
+        "amenity": "hospital",
+        "name": "Government Dispensary"
+      }
+    },
+    {
+      "type": "way",
+      "id": 351576781,
+      "center": {
+        "lat": 28.654815,
+        "lon": 77.3590343
+      },
+      "tags": {
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Dr. Rajiv Saxena"
+      }
+    },
+    {
+      "type": "way",
+      "id": 352936603,
+      "center": {
+        "lat": 28.6132251,
+        "lon": 77.3232862
+      },
+      "tags": {
+        "addr:city": "delhi",
+        "addr:district": "east delhi",
+        "addr:housenumber": "D-8",
+        "addr:postcode": "110096",
+        "addr:street": "main market , opposite of state bank of india  ,old kondli",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "sai nursing home"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1153428592,
+      "center": {
+        "lat": 28.6346631,
+        "lon": 77.3329568
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1257921916,
+      "center": {
+        "lat": 28.6354868,
+        "lon": 77.3611181
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Apollo Clinic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1364317029,
+      "center": {
+        "lat": 28.6470297,
+        "lon": 77.3472115
+      },
+      "tags": {
+        "amenity": "dentist",
+        "building": "yes",
+        "healthcare": "dentist",
+        "name": "PANT DENSTIST"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1421146889,
+      "center": {
+        "lat": 28.6002135,
+        "lon": 77.3759255
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Kailash Hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1548186958,
+      "center": {
+        "lat": 28.6462502,
+        "lon": 77.377579
+      },
+      "tags": {
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Yashoda Medicity"
+      }
+    }
+  ]
+}
