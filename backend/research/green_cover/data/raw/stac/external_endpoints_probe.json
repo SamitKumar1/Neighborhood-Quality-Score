@@ -1,0 +1,12 @@
+{
+  "copernicus_cdse_stac": {
+    "url": "https://catalogue.dataspace.copernicus.eu/stac/search",
+    "status": 200,
+    "len": 214565
+  },
+  "bhuvan_lulc_portal": {
+    "url": "https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php",
+    "status": 200,
+    "len": 14500
+  }
+}

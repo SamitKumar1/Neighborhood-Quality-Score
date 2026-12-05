@@ -1,0 +1,61 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T18:39:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 4009531294,
+      "lat": 28.6444638,
+      "lon": 77.4097432,
+      "tags": {
+        "name": "Pratap Vihar",
+        "place": "locality"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10811272468,
+      "lat": 28.6619725,
+      "lon": 77.3732972,
+      "tags": {
+        "name": "Vasundhara",
+        "name:hi": "\u0935\u0938\u0941\u0902\u0927\u0930\u093e",
+        "place": "suburb",
+        "wikidata": "Q7917040",
+        "wikipedia": "en:Vasundhra"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10811714127,
+      "lat": 28.6471629,
+      "lon": 77.3346949,
+      "tags": {
+        "name": "Vaishali",
+        "name:hi": "\u0935\u0948\u0936\u093e\u0932\u0940",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "way",
+      "id": 513482517,
+      "center": {
+        "lat": 28.6604831,
+        "lon": 77.3749169
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:country": "IN",
+        "addr:postcode": "201012",
+        "addr:state": "Uttar Pradesh",
+        "landuse": "residential",
+        "name": "Vasundhara",
+        "residential": "urban"
+      }
+    }
+  ]
+}

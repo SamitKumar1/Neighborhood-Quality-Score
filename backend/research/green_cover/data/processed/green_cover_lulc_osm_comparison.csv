@@ -1,0 +1,6 @@
+locality,coordinate_confidence,tree_cover_pct,shrubland_pct,grassland_pct,cropland_pct,built_up_pct,bare_sparse_pct,water_pct,osm_parks_in_buffer,osm_park_area_pct,osm_all_green_in_buffer,osm_all_green_area_pct
+Vasundhara,High,11.24,0.2,2.37,4.48,77.84,2.67,1.19,86,2.82,90,5.22
+Vaishali,Medium,16.19,0.03,1.13,3.04,78.72,0.51,0.38,39,3.56,39,3.56
+Indirapuram,Medium,11.02,0.03,3.03,3.9,80.91,0.72,0.39,42,6.07,50,6.67
+Pratap Vihar,Medium,3.67,0.43,8.12,13.72,67.83,6.18,0.04,9,0.32,12,2.23
+Mohan Nagar,Low,11.69,0.19,3.61,7.94,74.14,1.86,0.56,70,2.23,82,4.57

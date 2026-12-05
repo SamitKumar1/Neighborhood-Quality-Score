@@ -1,0 +1,8 @@
+category,source_key,url,http_status,content_type,bytes,relevant_links_count,pdf_links_count,data_file_links_count
+water,gnn_main,https://onlinegnn.com,200,text/html,3516,3,3,0
+water,gnn_jalkal,https://jalkal.onlinegnn.com,200,text/html; charset=utf-8,8006,10,3,0
+water,india_wris,https://indiawris.gov.in/wris/,200,text/html,8834,0,0,0
+power,pvvnl_home,https://www.pvvnl.org,200,text/html; charset=utf-8,185167,7,6,0
+power,uperc_home,https://www.uperc.org,200,text/html,2002,0,0,0
+power,vidyut_pravah,https://vidyutpravah.in,200,text/html; charset=utf-8,239460,0,0,0
+power,npp_home,https://npp.gov.in,200,text/html;charset=UTF-8,92926,2,1,0
