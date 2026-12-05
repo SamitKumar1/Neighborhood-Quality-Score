@@ -1,0 +1,39 @@
+osm_id,station_name,mode,network,line,latitude,longitude
+node/663759851,Jhilmil,Metro,Delhi Metro,,28.6757197,77.3123949
+node/2833531907,Trilokpuri Sanjay Lake,Metro,Delhi Metro,,28.613453,77.3088549
+node/2833971686,Anand Vihar (Blue Line),Metro,Delhi Metro,,28.6468336,77.3158749
+node/2833971689,Karkarduma (Pink Line),Metro,Delhi Metro,,28.6493434,77.3060686
+node/4676900918,IP Extension,Metro,Delhi Metro,,28.6319032,77.310718
+node/4676900919,Karkarduma Court,Metro,Delhi Metro,,28.6536001,77.2957877
+node/4676900933,East Vinod Nagar - Mayur Vihar - II,Metro,Delhi Metro,,28.6200437,77.3054069
+node/4676901224,Mandawali - West Vinod Nagar,Metro,Delhi Metro,,28.624979,77.3044525
+node/4951104873,Hindon River,Metro,Delhi Metro,,28.6734288,77.4065374
+node/6049373292,Johri Enclave,Metro,Delhi Metro,,28.7128806,77.2901293
+node/6049373298,Krishna Nagar,Metro,Delhi Metro,,28.6578127,77.2901199
+node/6196100478,Mayur Vihar - I (Pink Line),Metro,Delhi Metro,,28.6036425,77.2909319
+node/6196100479,Shree Ram Mandir Mayur Vihar,Metro,Delhi Metro,,28.6058619,77.2987023
+node/6397652315,Arthala,Metro,Delhi Metro,,28.676999,77.3918919
+node/6397652316,Shaheed Nagar,Metro,Delhi Metro,,28.6766619,77.3339154
+node/6397652318,Mohan Nagar,Metro,Delhi Metro,,28.6785372,77.3840026
+node/6397652319,Shyam Park,Metro,Delhi Metro,,28.6782281,77.3706454
+node/6397652320,Rajendra Nagar,Metro,Delhi Metro,,28.6776112,77.3581426
+node/6397652321,Raj Bagh,Metro,Delhi Metro,,28.6770876,77.3468279
+node/6454015469,Anand Vihar (Pink Line),Metro,Delhi Metro,,28.6466157,77.3155317
+node/6458130120,Karkarduma (Blue Line),Metro,Delhi Metro,,28.6483176,77.3055178
+node/6539894863,Noida Sector 62,Metro,Delhi Metro,,28.6169861,77.3735885
+node/6539894864,Noida Sector 59,Metro,Delhi Metro,,28.6065279,77.3726828
+node/6539894865,Noida Sector 61,Metro,Delhi Metro,,28.5975854,77.3722663
+node/6539894868,Noida Electronic City,Metro,Delhi Metro,,28.6282627,77.3750033
+node/9144051094,Shaheed Sthal,Metro,Delhi Metro,,28.6706449,77.4154736
+node/9415047899,Preet Vihar,Metro,Delhi Metro,,28.6414176,77.2952819
+node/10314380322,Vaishali,Metro,Delhi Metro,,28.6496701,77.339575
+node/10314380323,Kaushambi,Metro,Delhi Metro,,28.6452857,77.3243429
+node/10700089589,Anand Vihar,RRTS,RapidX,,28.6474707,77.3167989
+node/10922685709,Mansarovar Park,Metro,Delhi Metro,,28.675385,77.3008678
+node/11293189742,Ghaziabad,RRTS,RapidX,,28.6725546,77.4137315
+node/11294005967,Guldhar,RRTS,RapidX,,28.6995434,77.4457502
+node/12478188647,New Ashok Nagar,RRTS,RapidX,,28.5913212,77.3025205
+node/13450364921,Noida Sector 70,Metro,Aqua Line,,28.6007345,77.3832359
+way/696181173,Mayur Vihar Extension,Metro,Delhi Metro,,28.5941915,77.2946235
+way/701576004,Dilshad Garden,Metro,Delhi Metro,,28.6758661,77.3214466
+way/1144312132,Sahibabad,RRTS,RapidX,,28.6676391,77.3681322

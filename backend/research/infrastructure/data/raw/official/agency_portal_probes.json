@@ -1,0 +1,26 @@
+{
+  "ncrtc": {
+    "url": "https://ncrtc.in",
+    "status_code": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 525700
+  },
+  "dmrc": {
+    "url": "https://delhimetrorail.com/",
+    "status_code": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 5750
+  },
+  "gda": {
+    "url": "https://gdaghaziabad.com",
+    "status_code": 200,
+    "content_type": "text/html",
+    "bytes": 114
+  },
+  "nhai": {
+    "url": "https://nhai.gov.in",
+    "status_code": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 4530
+  }
+}

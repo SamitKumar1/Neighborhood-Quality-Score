@@ -1,0 +1,1844 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T19:28:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 252584508,
+      "lat": 28.6498106,
+      "lon": 77.3144992,
+      "tags": {
+        "internet_access": "no",
+        "name": "Anand Vihar",
+        "name:ur": "\u0622\u0646\u0646\u062f \u0648\u06c1\u0627\u0631",
+        "network": "Indian Railways",
+        "operator": "Northern Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ANVR",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 457278181,
+      "lat": 28.6692272,
+      "lon": 77.4157976,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Ghaziabad Bus Stand",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 457278272,
+      "lat": 28.6704008,
+      "lon": 77.4163644,
+      "tags": {
+        "level": "0",
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 571763990,
+      "lat": 28.6743756,
+      "lon": 77.4377864,
+      "tags": {
+        "internet_access": "no",
+        "name": "Naya Ghaziabad",
+        "name:hi": "\u0928\u092f\u093e \u0917\u093e\u091c\u093c\u093f\u092f\u093e\u092c\u093e\u0926",
+        "name:ur": "\u0646\u06cc\u0627 \u063a\u0627\u0632\u06cc \u0622\u0628\u0627\u062f",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GZN",
+        "train": "yes",
+        "wikidata": "Q12435051",
+        "wikipedia": "en:New Ghaziabad railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 663759047,
+      "lat": 28.6734557,
+      "lon": 77.2922087,
+      "tags": {
+        "internet_access": "no",
+        "name": "Delhi Shahdara Junction",
+        "name:ur": "\u062f\u06c1\u0644\u06cc \u0634\u0627\u06c1\u062f\u0631\u06c1 \u062c\u0646\u06a9\u0634\u0646",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DSA",
+        "train": "yes",
+        "wikidata": "Q24948309"
+      }
+    },
+    {
+      "type": "node",
+      "id": 663759851,
+      "lat": 28.6757197,
+      "lon": 77.3123949,
+      "tags": {
+        "name": "Jhilmil",
+        "name:fa": "\u062c\u06be\u0644 \u0645\u0644",
+        "name:hi": "\u091d\u093f\u0932\u092e\u093f\u0932",
+        "name:ru": "\u0414\u0436\u0438\u043b\u043c\u0438\u043b",
+        "name:ur": "\u062c\u06be\u0644 \u0645\u0644",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q6191072",
+        "wikipedia": "en:Jhilmil metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 663760328,
+      "lat": 28.6731908,
+      "lon": 77.3182947,
+      "tags": {
+        "internet_access": "no",
+        "name": "Vivek Vihar",
+        "name:hi": "\u0935\u093f\u0935\u0947\u0915 \u0935\u093f\u0939\u093e\u0930",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VVB",
+        "train": "yes",
+        "wikidata": "Q63369404"
+      }
+    },
+    {
+      "type": "node",
+      "id": 902351341,
+      "lat": 28.6742784,
+      "lon": 77.3644349,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sahibabad Junction",
+        "name:hi": "\u0938\u093e\u0939\u093f\u092c\u093e\u092c\u093e\u0926 \u091c\u0902\u0915\u094d\u0936\u0928",
+        "name:ur": "\u0635\u0627\u062d\u0628 \u0622\u0628\u0627\u062f \u062c\u0646\u06a9\u0634\u0646",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SBB",
+        "train": "yes",
+        "wikidata": "Q12456764"
+      }
+    },
+    {
+      "type": "node",
+      "id": 944845341,
+      "lat": 28.6488509,
+      "lon": 77.3155003,
+      "tags": {
+        "internet_access": "no",
+        "name": "Anand Vihar Terminal",
+        "network": "Indian Railways",
+        "operator": "Northern Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ANVT",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q4751289",
+        "wikipedia": "en:Anand Vihar Terminal railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1988693379,
+      "lat": 28.6631056,
+      "lon": 77.331206,
+      "tags": {
+        "internet_access": "no",
+        "name": "Chandra Nagar Halt",
+        "name:en": "Chandra Nagar Halt",
+        "name:hi": "\u091a\u0902\u0926\u094d\u0930 \u0928\u0917\u0930 \u0939\u0949\u0932\u094d\u091f",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "CNJ",
+        "train": "yes",
+        "wikidata": "Q63370766"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2833531907,
+      "lat": 28.613453,
+      "lon": 77.3088549,
+      "tags": {
+        "name": "Trilokpuri Sanjay Lake",
+        "name:fa": "\u062f\u0631\u06cc\u0627\u0686\u0647 \u0633\u0646\u062c\u06cc\u060c \u062a\u0631\u06cc\u0644\u0648\u06a9\u067e\u0648\u0631\u06cc",
+        "name:hi": "\u0924\u094d\u0930\u093f\u0932\u094b\u0915\u092a\u0941\u0930\u0940 \u0938\u0902\u091c\u092f \u091d\u0940\u0932",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "opening_hours": "Mo-Su 05:30-23:30",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TKPR",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q28172740",
+        "wikipedia": "en:Trilokpuri Sanjay Lake metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2833971686,
+      "lat": 28.6468336,
+      "lon": 77.3158749,
+      "tags": {
+        "name": "Anand Vihar (Blue Line)",
+        "name:fa": "\u0622\u0646\u0646\u062f \u0648\u06cc\u0647\u0627\u0631 (\u062e\u0637 \u0622\u0628\u06cc)",
+        "name:hi": "\u0906\u0928\u0902\u0926 \u0935\u093f\u0939\u093e\u0930",
+        "name:kn": "\u0c86\u0ca8\u0c82\u0ca6\u0ccd \u0cb5\u0cbf\u0cb9\u0cbe\u0cb0\u0ccd",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "ref": "ANVR",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q4751288",
+        "wikipedia": "en:Anand Vihar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2833971689,
+      "lat": 28.6493434,
+      "lon": 77.3060686,
+      "tags": {
+        "name": "Karkarduma (Pink Line)",
+        "name:fa": "\u06a9\u0631\u06a9\u0631\u062f\u0648\u0645\u0627 (\u062e\u0637 \u0635\u0648\u0631\u062a\u06cc)",
+        "name:hi": "\u0915\u0921\u093c\u0915\u0921\u093c\u0921\u0942\u092e\u093e",
+        "name:kn": "\u0c95\u0cb0\u0ccd\u0c95\u0cb0\u0ccd\u0ca6\u0cc1\u0cae",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KKDA",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q6371278",
+        "wikipedia": "en:Karkarduma metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4676900918,
+      "lat": 28.6319032,
+      "lon": 77.310718,
+      "tags": {
+        "name": "IP Extension",
+        "name:fa": "\u067e\u0633\u0648\u0646\u062f \u0622\u06cc\u200c\u067e\u06cc",
+        "name:hi": "\u0906\u0908\u092a\u0940 \u090f\u0915\u094d\u0938\u091f\u0947\u0902\u0936\u0928",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "IPE",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q55421833",
+        "wikipedia": "en:IP Extension metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4676900919,
+      "lat": 28.6536001,
+      "lon": 77.2957877,
+      "tags": {
+        "name": "Karkarduma Court",
+        "name:fa": "\u062f\u0627\u062f\u06af\u0627\u0647 \u06a9\u0631\u06a9\u0631\u062f\u0648\u0645\u0627",
+        "name:hi": "\u0915\u0921\u093c\u0915\u0921\u093c\u0921\u0942\u092e\u093e \u0915\u094b\u0930\u094d\u091f",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KKDC",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q28172856",
+        "wikipedia": "en:Karkarduma Court metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4676900933,
+      "lat": 28.6200437,
+      "lon": 77.3054069,
+      "tags": {
+        "description": "metro station",
+        "name": "East Vinod Nagar - Mayur Vihar - II",
+        "name:fa": "\u0648\u06cc\u0646\u0648\u062f \u0646\u06af\u0631 \u0634\u0631\u0642\u06cc - \u0645\u0627\u06cc\u0648\u0631 \u0648\u06cc\u0647\u0627\u0631 \u06f2",
+        "name:hi": "\u092a\u0942\u0930\u094d\u0935\u0940 \u0935\u093f\u0928\u094b\u0926 \u0928\u0917\u0930 - \u092e\u092f\u0942\u0930 \u0935\u093f\u0939\u093e\u0930 - II",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VENT",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q30646922",
+        "wikipedia": "en:East Vinod Nagar - Mayur Vihar-II metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4676901224,
+      "lat": 28.624979,
+      "lon": 77.3044525,
+      "tags": {
+        "name": "Mandawali - West Vinod Nagar",
+        "name:fa": "\u0645\u0646\u062f\u0627\u0648\u0644\u06cc - \u0648\u06cc\u0646\u0648\u062f \u0646\u06af\u0631 \u063a\u0631\u0628\u06cc",
+        "name:hi": "\u092e\u0902\u0921\u093e\u0935\u0932\u0940- \u0935\u0947\u0938\u094d\u091f \u0935\u093f\u0928\u094b\u0926 \u0928\u0917\u0930",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VNNR",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q55421849",
+        "wikipedia": "en:Mandawali - West Vinod Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4951104873,
+      "lat": 28.6734288,
+      "lon": 77.4065374,
+      "tags": {
+        "name": "Hindon River",
+        "name:fa": "\u0631\u0648\u062f\u062e\u0627\u0646\u0647 \u0647\u0646\u062f\u0646",
+        "name:hi": "\u0939\u093f\u0902\u0921\u0928 \u0930\u093f\u0935\u0930",
+        "name:ru": "\u0420\u0435\u043a\u0430 \u0425\u0438\u043d\u0434\u043e\u043d",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29467145",
+        "wikipedia": "en:Hindon River metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5049369446,
+      "lat": 28.7037921,
+      "lon": 77.4555218,
+      "tags": {
+        "internet_access": "no",
+        "name": "Guldhar",
+        "name:hi": "\u0917\u0941\u0932\u0927\u0930",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GUH",
+        "train": "yes",
+        "wikidata": "Q31295726"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5818161570,
+      "lat": 28.6471102,
+      "lon": 77.3162221,
+      "tags": {
+        "name": "Anand Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6049373292,
+      "lat": 28.7128806,
+      "lon": 77.2901293,
+      "tags": {
+        "name": "Johri Enclave",
+        "name:fa": "\u062c\u0648\u0647\u0631\u06cc \u0627\u0646\u06a9\u0644\u0627\u0648",
+        "name:hi": "\u091c\u094c\u0939\u0930\u0940 \u090f\u0928\u0915\u094d\u0932\u0947\u0935",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JIEE",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q28172729",
+        "wikipedia": "en:Johri Enclave metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6049373298,
+      "lat": 28.6578127,
+      "lon": 77.2901199,
+      "tags": {
+        "name": "Krishna Nagar",
+        "name:fa": "\u06a9\u0631\u06cc\u0634\u0646\u0627 \u0646\u06af\u0631",
+        "name:hi": "\u0915\u0943\u0937\u094d\u0923\u093e \u0928\u0917\u0930",
+        "name:ur": "\u06a9\u0631\u0634\u0646\u0627 \u0646\u06af\u0631",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KHNA",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q28178869",
+        "wikipedia": "en:Krishna Nagar metro station (Delhi)"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6196100478,
+      "lat": 28.6036425,
+      "lon": 77.2909319,
+      "tags": {
+        "name": "Mayur Vihar - I (Pink Line)",
+        "name:fa": "\u0645\u0627\u06cc\u0648\u0631 \u0648\u06cc\u0647\u0627\u0631 \u06f1 \u200b\u200b(\u062e\u0637 \u0635\u0648\u0631\u062a\u06cc)",
+        "name:hi": "\u092e\u092f\u0942\u0930 \u0935\u093f\u0939\u093e\u0930-\u0967",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "opening_hours": "Mo-Su 05:30-23:30",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MVP1",
+        "station": "subway",
+        "subway": "yes",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes",
+        "wikidata": "Q6798106",
+        "wikipedia": "en:Mayur Vihar-I metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6196100479,
+      "lat": 28.6058619,
+      "lon": 77.2987023,
+      "tags": {
+        "name": "Shree Ram Mandir Mayur Vihar",
+        "name:fa": "\u0645\u0627\u06cc\u0648\u0631 \u0648\u06cc\u0647\u0627\u0631\u060c \u067e\u0627\u06a9\u062a \u06f1",
+        "name:hi": "\u0936\u094d\u0930\u0940 \u0930\u093e\u092e \u092e\u0902\u0926\u093f\u0930 \u092e\u092f\u0942\u0930 \u0935\u093f\u0939\u093e\u0930",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "RMAR",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354435917,
+      "lat": 28.6054841,
+      "lon": 77.2980247,
+      "tags": {
+        "name": "Shree Ram Mandir Mayur Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354435922,
+      "lat": 28.6057071,
+      "lon": 77.2977308,
+      "tags": {
+        "name": "Shree Ram Mandir Mayur Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354716753,
+      "lat": 28.6528563,
+      "lon": 77.4282442,
+      "tags": {
+        "image": "https://img.freepik.com/free-photo/people-watching-as-train-approaches_1353-227.jpg",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Ghaziabad Junction",
+        "name:hi": "\u0917\u093c\u093e\u091c\u093c\u093f\u092f\u093e\u092c\u093e\u0926 \u091c\u0902\u0915\u094d\u0936\u0928",
+        "name:ja": "\u30ac\u30fc\u30ba\u30a3\u30e4\u30fc\u30d0\u30fc\u30c9",
+        "name:ur": "\u063a\u0627\u0632\u06cc \u0622\u0628\u0627\u062f \u062c\u0646\u06a9\u0634\u0646",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GZB",
+        "train": "yes",
+        "wikidata": "Q12423514",
+        "wikipedia": "en:Ghaziabad Junction railway station",
+        "wikipedia:ur": "\u063a\u0627\u0632\u06cc \u0622\u0628\u0627\u062f \u0631\u06cc\u0644\u0648\u06d2 \u0627\u0633\u0679\u06cc\u0634\u0646"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6358659745,
+      "lat": 28.7036208,
+      "lon": 77.3018128,
+      "tags": {
+        "internet_access": "no",
+        "name": "Gokulpur Saboli",
+        "network": "IR",
+        "operator": "NR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "GPSL",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652315,
+      "lat": 28.676999,
+      "lon": 77.3918919,
+      "tags": {
+        "name": "Arthala",
+        "name:fa": "\u0622\u0631\u062a\u0627\u0644\u0627",
+        "name:hi": "\u0905\u0930\u094d\u0925\u0932\u093e",
+        "name:ru": "\u0410\u0440\u0442\u0430\u043b\u0430",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ATHA",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29467143",
+        "wikipedia": "en:Arthala metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652316,
+      "lat": 28.6766619,
+      "lon": 77.3339154,
+      "tags": {
+        "name": "Shaheed Nagar",
+        "name:fa": "\u0634\u0647\u06cc\u062f \u0646\u06af\u0631",
+        "name:hi": "\u0936\u0939\u0940\u0926 \u0928\u0917\u0930",
+        "name:ru": "\u0428\u0430\u0445\u0438\u0434-\u041d\u0430\u0433\u0430\u0440",
+        "name:ur": "\u0634\u06c1\u06cc\u062f \u0646\u06af\u0631",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29025782",
+        "wikipedia": "en:Shahid Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652318,
+      "lat": 28.6785372,
+      "lon": 77.3840026,
+      "tags": {
+        "name": "Mohan Nagar",
+        "name:fa": "\u0645\u0648\u0647\u0646 \u0646\u06af\u0631",
+        "name:hi": "\u092e\u094b\u0939\u0928 \u0928\u0917\u0930",
+        "name:ru": "\u041c\u043e\u0445\u0430\u043d-\u041d\u0430\u0433\u0430\u0440",
+        "name:ur": "\u0645\u0648\u06c1\u0646 \u0646\u06af\u0631",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q29025805",
+        "wikipedia": "en:Mohan Nagar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652319,
+      "lat": 28.6782281,
+      "lon": 77.3706454,
+      "tags": {
+        "name": "Shyam Park",
+        "name:fa": "\u0634\u06cc\u0627\u0645 \u067e\u0627\u0631\u06a9",
+        "name:hi": "\u0936\u094d\u092f\u093e\u092e \u092a\u093e\u0930\u094d\u0915",
+        "name:ru": "\u0428\u044c\u044f\u043c \u041f\u0430\u0440\u043a",
+        "name:ur": "\u0634\u06cc\u0627\u0645 \u067e\u0627\u0631\u06a9",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29025803",
+        "wikipedia": "en:Shyam Park metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652320,
+      "lat": 28.6776112,
+      "lon": 77.3581426,
+      "tags": {
+        "name": "Rajendra Nagar",
+        "name:fa": "\u0633\u0631\u06af\u0631\u062f \u0645\u0648\u0647\u06cc\u062a \u0634\u0627\u0631\u0645\u0627 \u0631\u0627\u062c\u0646\u062f\u0631\u0627 \u0646\u06af\u0631",
+        "name:hi": "\u0930\u093e\u091c\u0947\u0902\u0926\u094d\u0930 \u0928\u0917\u0930",
+        "name:ru": "\u041c\u0430\u0439\u043e\u0440 \u041c\u043e\u0445\u0438\u0442 \u0428\u0430\u0440\u043c\u0430 \u0420\u0430\u0434\u0436\u0435\u043d\u0434\u0440\u0430 \u041d\u0430\u0433\u0430\u0440",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "official_name": "Major Mohit Sharma Rajendra Nagar",
+        "official_name:hi": "\u092e\u0947\u091c\u0930 \u092e\u094b\u0939\u093f\u0924 \u0936\u0930\u094d\u092e\u093e \u0930\u093e\u091c\u0947\u0902\u0926\u094d\u0930 \u0928\u0917\u0930",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397652321,
+      "lat": 28.6770876,
+      "lon": 77.3468279,
+      "tags": {
+        "name": "Raj Bagh",
+        "name:fa": "\u0631\u0627\u062c \u0628\u0627\u063a",
+        "name:hi": "\u0930\u093e\u091c \u092c\u093e\u0917",
+        "name:ru": "\u0420\u0430\u0434\u0436 \u0411\u0430\u0433",
+        "name:ur": "\u0631\u0627\u062c \u0628\u0627\u063a",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29025799",
+        "wikipedia": "en:Raj Bagh metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6454015469,
+      "lat": 28.6466157,
+      "lon": 77.3155317,
+      "tags": {
+        "name": "Anand Vihar (Pink Line)",
+        "name:fa": "\u0622\u0646\u0646\u062f \u0648\u06cc\u0647\u0627\u0631 (\u062e\u0637 \u0635\u0648\u0631\u062a\u06cc)",
+        "name:hi": "\u0906\u0928\u0902\u0926 \u0935\u093f\u0939\u093e\u0930",
+        "name:kn": "\u0c86\u0ca8\u0c82\u0ca6\u0ccd \u0cb5\u0cbf\u0cb9\u0cbe\u0cb0\u0ccd",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ANVR",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q4751288",
+        "wikipedia": "en:Anand Vihar metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6458130120,
+      "lat": 28.6483176,
+      "lon": 77.3055178,
+      "tags": {
+        "name": "Karkarduma (Blue Line)",
+        "name:fa": "\u06a9\u0631\u06a9\u0631\u062f\u0648\u0645\u0627 (\u062e\u0637 \u0622\u0628\u06cc)",
+        "name:hi": "\u0915\u0921\u093c\u0915\u0921\u093c\u0921\u0942\u092e\u093e",
+        "name:kn": "\u0c95\u0cb0\u0ccd\u0c95\u0cb0\u0ccd\u0ca6\u0cc1\u0cae",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KKDA",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q6371278",
+        "wikipedia": "en:Karkarduma metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6539894863,
+      "lat": 28.6169861,
+      "lon": 77.3735885,
+      "tags": {
+        "name": "Noida Sector 62",
+        "name:fa": "\u0646\u0648\u06cc\u062f\u0627 - \u0628\u062e\u0634 \u06f6\u06f2",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SSTN",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q55625349",
+        "wikipedia": "en:Noida Sector 62 metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6539894864,
+      "lat": 28.6065279,
+      "lon": 77.3726828,
+      "tags": {
+        "name": "Noida Sector 59",
+        "name:fa": "\u0646\u0648\u06cc\u062f\u0627 - \u0628\u062e\u0634 \u06f5\u06f9",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6539894865,
+      "lat": 28.5975854,
+      "lon": 77.3722663,
+      "tags": {
+        "name": "Noida Sector 61",
+        "name:fa": "\u0646\u0648\u06cc\u062f\u0627 - \u0628\u062e\u0634 \u06f6\u06f1",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q28169401",
+        "wikipedia": "en:Noida Sector 61 metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6539894868,
+      "lat": 28.6282627,
+      "lon": 77.3750033,
+      "tags": {
+        "name": "Noida Electronic City",
+        "name:fa": "\u0634\u0647\u0631 \u0627\u0644\u06a9\u062a\u0631\u0648\u0646\u06cc\u06a9\u06cc \u0646\u0648\u06cc\u062f\u0627",
+        "name:hi": "\u0928\u094b\u090f\u0921\u093e \u0907\u0932\u0947\u0915\u094d\u091f\u094d\u0930\u0949\u0928\u093f\u0915 \u0938\u093f\u091f\u0940",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NECC",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q39049185",
+        "wikipedia": "en:Noida Electronic City metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6699181081,
+      "lat": 28.6055975,
+      "lon": 77.2975219,
+      "tags": {
+        "name": "Shree Ram Mandir Mayur Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6869949766,
+      "lat": 28.6472176,
+      "lon": 77.3157947,
+      "tags": {
+        "name": "Anand Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "3",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6869949778,
+      "lat": 28.6465697,
+      "lon": 77.3153908,
+      "tags": {
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6870050009,
+      "lat": 28.6130174,
+      "lon": 77.3089237,
+      "tags": {
+        "name": "Trilokpuri Sanjay Lake",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6884961739,
+      "lat": 28.6198149,
+      "lon": 77.3054388,
+      "tags": {
+        "name": "East Vinod Nagar-Mayur Vihar 2 Gate No.1",
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7151095177,
+      "lat": 28.6272389,
+      "lon": 77.3742378,
+      "tags": {
+        "name": "Noida Electronic City",
+        "railway": "subway_entrance",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7151095178,
+      "lat": 28.6275537,
+      "lon": 77.3745959,
+      "tags": {
+        "name": "Noida Electronic City",
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9034688597,
+      "lat": 28.6051292,
+      "lon": 77.3058652,
+      "tags": {
+        "bus": "yes",
+        "name": "Trilokpuri 27 Block",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9093635358,
+      "lat": 28.641018,
+      "lon": 77.2949144,
+      "tags": {
+        "barrier": "gate",
+        "material": "metal",
+        "name": "Preet Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "subway": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9107546083,
+      "lat": 28.6203813,
+      "lon": 77.3047111,
+      "tags": {
+        "name": "East Vinod Nagar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9144051094,
+      "lat": 28.6706449,
+      "lon": 77.4154736,
+      "tags": {
+        "alt_name": "New Bus Adda metro station",
+        "name": "Shaheed Sthal",
+        "name:fa": "\u0634\u0647\u06cc\u062f \u0633\u062a\u0627\u0644",
+        "name:hi": "\u0936\u0939\u0940\u0926 \u0938\u094d\u0925\u0932 \u0928\u094d\u092f\u0942 \u092c\u0938 \u0905\u0921\u094d\u0921\u093e",
+        "name:ru": "\u0428\u0430\u0445\u0438\u0434 \u0421\u0442\u0430\u043b",
+        "name:ur": "\u0634\u06c1\u06cc\u062f \u0633\u062a\u06be\u0644",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q29467146",
+        "wikipedia": "en:Shaheed Sthal metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9279862910,
+      "lat": 28.6416722,
+      "lon": 77.2952206,
+      "tags": {
+        "barrier": "gate",
+        "material": "metal",
+        "name": "Preet Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "opening_hours:covid19": "closed",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "3",
+        "subway": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9415047899,
+      "lat": 28.6414176,
+      "lon": 77.2952819,
+      "tags": {
+        "name": "Preet Vihar",
+        "name:fa": "\u067e\u0631\u06cc\u062a \u0648\u06cc\u0647\u0627\u0631",
+        "name:hi": "\u092a\u094d\u0930\u0940\u0924 \u0935\u093f\u0939\u093e\u0930",
+        "name:ur": "\u067e\u0631\u06cc\u062a \u0648\u06c1\u0627\u0631",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PTVR",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q7239761"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10314380322,
+      "lat": 28.6496701,
+      "lon": 77.339575,
+      "tags": {
+        "alt_name": "Dainik Jagran Vaishali",
+        "name": "Vaishali",
+        "name:fa": "\u0648\u06cc\u0634\u0627\u0644\u06cc",
+        "name:hi": "\u0935\u0948\u0936\u093e\u0932\u0940",
+        "name:kn": "\u0c9c\u0cbe\u0c97\u0ccd\u0cb0\u0cbe\u0ca3 \u0cb5\u0cc8\u0cb6\u0cbe\u0cb2\u0cbf",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "ref": "VASI",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q12523622",
+        "wikipedia": "en:Vaishali metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10314380323,
+      "lat": 28.6452857,
+      "lon": 77.3243429,
+      "tags": {
+        "name": "Kaushambi",
+        "name:fa": "\u06a9\u0648\u0634\u0627\u0645\u0628\u06cc",
+        "name:hi": "\u0915\u094c\u0936\u093e\u092e\u094d\u092c\u0940",
+        "name:kn": "\u0c95\u0ccc\u0cb6\u0c82\u0cac\u0cbf",
+        "name:ur": "\u06a9\u0648\u0634\u0627\u0645\u0628\u06cc",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "public_transport:version": "2",
+        "railway": "station",
+        "ref": "KSHI",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q6378945",
+        "wikipedia": "en:Kaushambi metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10700089589,
+      "lat": 28.6474707,
+      "lon": 77.3167989,
+      "tags": {
+        "name": "Anand Vihar",
+        "name:hi": "\u0906\u0928\u0902\u0926 \u0935\u093f\u0939\u093e\u0930",
+        "name:ur": "\u0622\u0646\u0646\u062f \u0648\u06c1\u0627\u0631",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A02",
+        "train": "yes",
+        "wikidata": "Q118124969",
+        "wikipedia": "en:Anand Vihar RRTS station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10914196824,
+      "lat": 28.6412242,
+      "lon": 77.2947144,
+      "tags": {
+        "barrier": "gate",
+        "material": "metal",
+        "name": "Preet Vihar",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10922685709,
+      "lat": 28.675385,
+      "lon": 77.3008678,
+      "tags": {
+        "name": "Mansarovar Park",
+        "name:fa": "\u067e\u0627\u0631\u06a9 \u0645\u0627\u0646\u0633\u0627\u0631\u0648\u0627\u0631",
+        "name:hi": "\u092e\u093e\u0928\u0938\u0930\u094b\u0935\u0930 \u092a\u093e\u0930\u094d\u0915",
+        "name:ru": "\u041f\u0430\u0440\u043a \u041c\u0430\u043d\u0441\u0430\u0440\u043e\u0432\u0430\u0440",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MPK",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q6751563",
+        "wikipedia": "en:Mansarovar Park metro station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11278972692,
+      "lat": 28.6673495,
+      "lon": 77.3668311,
+      "tags": {
+        "name": "Gate No. 1",
+        "network": "RapidX",
+        "operator": "National Capital Region Transport Corporation",
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11278972696,
+      "lat": 28.6664511,
+      "lon": 77.3673601,
+      "tags": {
+        "name": "Gate No. 3",
+        "network": "RapidX",
+        "operator": "National Capital Region Transport Corporation",
+        "railway": "subway_entrance",
+        "ref": "3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11279794814,
+      "lat": 28.6683922,
+      "lon": 77.3685073,
+      "tags": {
+        "name": "Gate No. 2",
+        "network": "RapidX",
+        "operator": "National Capital Region Transport Corporation",
+        "railway": "subway_entrance",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11279874650,
+      "lat": 28.6990625,
+      "lon": 77.4458363,
+      "tags": {
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11279874655,
+      "lat": 28.7003584,
+      "lon": 77.4460289,
+      "tags": {
+        "railway": "subway_entrance",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11293189742,
+      "lat": 28.6725546,
+      "lon": 77.4137315,
+      "tags": {
+        "internet_access": "wlan",
+        "layer": "2",
+        "name": "Ghaziabad",
+        "name:hi": "\u0917\u093c\u093e\u091c\u093c\u093f\u092f\u093e\u092c\u093e\u0926",
+        "name:ru": "\u0413\u0430\u0437\u0438\u0430\u0431\u0430\u0434",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A04",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q118125061",
+        "wikipedia": "en:Ghaziabad RRTS station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11294005967,
+      "lat": 28.6995434,
+      "lon": 77.4457502,
+      "tags": {
+        "internet_access": "wlan",
+        "name": "Guldhar",
+        "name:hi": "\u0917\u0941\u0932\u0927\u0930",
+        "name:ru": "\u0413\u0443\u043b\u0434\u0445\u0430\u0440",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A05",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11389593064,
+      "lat": 28.6247682,
+      "lon": 77.3045993,
+      "tags": {
+        "barrier": "gate",
+        "name": "Mandawali - West Vinod Nagar",
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11452098414,
+      "lat": 28.6701633,
+      "lon": 77.4163074,
+      "tags": {
+        "access": "yes",
+        "entrance": "staircase",
+        "level": "0",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11518618228,
+      "lat": 28.675827,
+      "lon": 77.3123952,
+      "tags": {
+        "name": "Jhilmil",
+        "railway": "subway_entrance",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11518618235,
+      "lat": 28.6756002,
+      "lon": 77.3123981,
+      "tags": {
+        "name": "Jhilmil",
+        "railway": "subway_entrance",
+        "ref": "1"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11581298916,
+      "lat": 28.631501,
+      "lon": 77.3106445,
+      "tags": {
+        "name": "IP Extension",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11581298925,
+      "lat": 28.6321952,
+      "lon": 77.3110947,
+      "tags": {
+        "name": "IP Extension",
+        "railway": "subway_entrance",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11581298930,
+      "lat": 28.6324753,
+      "lon": 77.3109763,
+      "tags": {
+        "name": "IP Extension",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11581298940,
+      "lat": 28.6318149,
+      "lon": 77.3105223,
+      "tags": {
+        "name": "IP Extension",
+        "railway": "subway_entrance",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11594571152,
+      "lat": 28.6411954,
+      "lon": 77.2951013,
+      "tags": {
+        "name": "Preet Vihar",
+        "railway": "subway_entrance",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12478188647,
+      "lat": 28.5913212,
+      "lon": 77.3025205,
+      "tags": {
+        "name": "New Ashok Nagar",
+        "name:fa": "\u0928\u092f\u093e \u0905\u0936\u094b\u0915 \u0928\u0917\u0930",
+        "name:hi": "\u0928\u094d\u092f\u0942 \u0905\u0936\u094b\u0915 \u0928\u0917\u0930",
+        "name:ur": "\u0646\u06cc\u0648 \u0627\u0634\u0648\u06a9 \u0646\u06af\u0631",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A01",
+        "train": "yes",
+        "wikidata": "Q131675691",
+        "wikipedia": "en:New Ashok Nagar RRTS station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12593961705,
+      "lat": 28.6140388,
+      "lon": 77.3373832,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Mayur Vihar Phase - 3, Bus Stand",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12845381186,
+      "lat": 28.6473874,
+      "lon": 77.3154487,
+      "tags": {
+        "name": "Gate No.3",
+        "railway": "subway_entrance",
+        "ref": "3",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12845777716,
+      "lat": 28.6463319,
+      "lon": 77.3162725,
+      "tags": {
+        "name": "Gate No.1",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12997324584,
+      "lat": 28.6496706,
+      "lon": 77.339685,
+      "tags": {
+        "railway": "subway_entrance",
+        "ref": "2"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13450364921,
+      "lat": 28.6007345,
+      "lon": 77.3832359,
+      "tags": {
+        "name": "Noida Sector 70",
+        "network": "Aqua Line",
+        "operator": "NMRC",
+        "proposed:railway": "station",
+        "public_transport": "station",
+        "railway": "proposed",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13450364928,
+      "lat": 28.5975718,
+      "lon": 77.3724805,
+      "tags": {
+        "name": "Noida Sector 61",
+        "network": "Aqua Line",
+        "operator": "NMRC",
+        "proposed:railway": "station",
+        "public_transport": "station",
+        "railway": "proposed",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13626290454,
+      "lat": 28.6031626,
+      "lon": 77.2901539,
+      "tags": {
+        "level": "0",
+        "name": "Mayur Vihar - 1 Metro Station Gate Number 3",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "3",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13626290455,
+      "lat": 28.6038004,
+      "lon": 77.2918901,
+      "tags": {
+        "level": "0",
+        "name": "Mayur Vihar - 1 Metro Station Gate Number 4",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "4",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13626290457,
+      "lat": 28.6036816,
+      "lon": 77.291564,
+      "tags": {
+        "highway": "elevator",
+        "level": "0",
+        "name": "Mayur Vihar - 1 Metro Station Lift Number 4A",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "4A",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13626290458,
+      "lat": 28.6032444,
+      "lon": 77.2901796,
+      "tags": {
+        "highway": "elevator",
+        "level": "0",
+        "name": "Mayur Vihar - 1 Metro Station Lift Number 6A",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "6A",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13644854431,
+      "lat": 28.6177438,
+      "lon": 77.3733558,
+      "tags": {
+        "level": "0",
+        "name": "Noida Sector 62 Metro Station Gate Number 1",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "1",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13644854452,
+      "lat": 28.616959,
+      "lon": 77.3740016,
+      "tags": {
+        "level": "0",
+        "name": "Noida Sector 62 Metro Station Gate Number 2",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "2",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13644854457,
+      "lat": 28.6172593,
+      "lon": 77.3739864,
+      "tags": {
+        "highway": "elevator",
+        "level": "0",
+        "name": "Noida Sector 62 Metro Station Lift Number 4",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "4",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13644854467,
+      "lat": 28.6171383,
+      "lon": 77.3733377,
+      "tags": {
+        "highway": "elevator",
+        "level": "0",
+        "name": "Noida Sector 62 Metro Station Lift Number 3",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/23)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "railway": "subway_entrance",
+        "ref": "3",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 52081141,
+      "center": {
+        "lat": 28.6467569,
+        "lon": 77.3150497
+      },
+      "tags": {
+        "bus": "yes",
+        "name": "Anand Vihar Interstate Bus Terminal",
+        "official_name": "Swami Vivekanand Interstate Bus Terminus",
+        "public_transport": "station",
+        "short_name": "Anand Vihar ISBT",
+        "short_name:hi": "\u0906\u0928\u0902\u0926 \u0935\u093f\u0939\u093e\u0930 \u0906\u0908.\u090f\u0938.\u092c\u0940.\u091f\u0940."
+      }
+    },
+    {
+      "type": "way",
+      "id": 196483129,
+      "center": {
+        "lat": 28.6464711,
+        "lon": 77.3184508
+      },
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kaushambi Bus Stand",
+        "name:hi": "\u0915\u094c\u0936\u093e\u092e\u094d\u092c\u0940 \u092c\u0938 \u0938\u094d\u091f\u0948\u0902\u0921",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 296654190,
+      "center": {
+        "lat": 28.6682488,
+        "lon": 77.4151514
+      },
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Bus Depot",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 696181173,
+      "center": {
+        "lat": 28.5941915,
+        "lon": 77.2946235
+      },
+      "tags": {
+        "building": "roof",
+        "name": "Mayur Vihar Extension",
+        "name:fa": "\u0627\u0641\u0632\u0648\u0646\u0647 \u0645\u0627\u06cc\u0648\u0631 \u0648\u06cc\u0647\u0627\u0631",
+        "name:hi": "\u092e\u092f\u0942\u0930 \u0935\u093f\u0939\u093e\u0930 \u090f\u0915\u094d\u0938\u091f\u0947\u0902\u0936\u0928",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MVE",
+        "station": "subway",
+        "subway": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q6798108",
+        "wikipedia": "en:Mayur Vihar Extension metro station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 701576004,
+      "center": {
+        "lat": 28.6758661,
+        "lon": 77.3214466
+      },
+      "tags": {
+        "building": "yes",
+        "name": "Dilshad Garden",
+        "name:fa": "\u0628\u0627\u063a \u062f\u0644\u0634\u0627\u062f",
+        "name:hi": "\u0926\u093f\u0932\u0936\u093e\u0926 \u0917\u093e\u0930\u094d\u0921\u0928",
+        "name:ru": "\u0421\u0430\u0434 \u0414\u0438\u043b\u0448\u0430\u0434",
+        "network": "Delhi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22)",
+        "operator": "Delhi Metro Rail Corporation Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DSG",
+        "station": "subway",
+        "subway": "yes",
+        "wikidata": "Q4207341",
+        "wikipedia": "en:Dilshad Garden metro station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 858515316,
+      "center": {
+        "lat": 28.6035065,
+        "lon": 77.2907175
+      },
+      "tags": {
+        "building": "transportation",
+        "layer": "1",
+        "name": "Mayur Vihar - I (Pink Line)",
+        "network": "Pink Line",
+        "operator": "DMRC",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1036372975,
+      "center": {
+        "lat": 28.6719668,
+        "lon": 77.4139802
+      },
+      "tags": {
+        "name": "Ghaziabad RRTS",
+        "opening_date": "2024-01-01",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A04",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1144312132,
+      "center": {
+        "lat": 28.6676391,
+        "lon": 77.3681322
+      },
+      "tags": {
+        "building": "train_station",
+        "internet_access": "wlan",
+        "layer": "2",
+        "name": "Sahibabad",
+        "name:hi": "\u0938\u093e\u0939\u093f\u092c\u093e\u092c\u093e\u0926",
+        "network": "RapidX",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2024/05/18)",
+        "operator": "National Capital Region Transport Corporation",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "A03",
+        "station": "subway",
+        "subway": "yes",
+        "train": "yes",
+        "wikidata": "Q118121120",
+        "wikipedia": "en:Sahibabad RRTS station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1234027259,
+      "center": {
+        "lat": 28.6702687,
+        "lon": 77.4162418
+      },
+      "tags": {
+        "name": "Shaheed Sthal (New Bus Adda)",
+        "operator": "DMRC",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1344750203,
+      "center": {
+        "lat": 28.6697991,
+        "lon": 77.4313816
+      },
+      "tags": {
+        "addr:city": "Ghaziabad",
+        "addr:district": "uttar pradesh",
+        "addr:postcode": "201001",
+        "addr:street": "Hapur Road Flyover",
+        "amenity": "bus_station",
+        "building": "no",
+        "bus": "yes",
+        "internet_access": "no",
+        "name": "purana bus adda / old bus station",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1360692396,
+      "center": {
+        "lat": 28.6772906,
+        "lon": 77.3464276
+      },
+      "tags": {
+        "name": "Raj Bagh",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1428331642,
+      "center": {
+        "lat": 28.6461569,
+        "lon": 77.379941
+      },
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464113778,
+      "center": {
+        "lat": 28.6133793,
+        "lon": 77.3088106
+      },
+      "tags": {
+        "building": "transportation",
+        "building:levels": "2",
+        "layer": "1",
+        "name": "Trilokpuri Sanjay Lake",
+        "network": "Pink Line",
+        "operator": "DMRC",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1464114861,
+      "center": {
+        "lat": 28.6057727,
+        "lon": 77.2984915
+      },
+      "tags": {
+        "building": "transportation",
+        "building:levels": "2",
+        "layer": "1",
+        "name": "Shree Ram Mandir Mayur Vihar",
+        "network": "Pink Line",
+        "operator": "DMRC",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1465614783,
+      "center": {
+        "lat": 28.6498044,
+        "lon": 77.3396109
+      },
+      "tags": {
+        "building": "yes",
+        "layer": "2",
+        "name": "Vaishali",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 20060486,
+      "center": {
+        "lat": 28.5911909,
+        "lon": 77.3023924
+      },
+      "tags": {
+        "building": "yes",
+        "layer": "2",
+        "network": "Delhi-Meerut RRTS",
+        "opening_date": "2025-01-05",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes",
+        "type": "multipolygon"
+      }
+    }
+  ]
+}

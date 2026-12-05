@@ -1,0 +1,6 @@
+locality,coordinate_confidence,nearest_metro_station,nearest_metro_km,metro_within_3km,metro_within_5km,nearest_rrts_station,nearest_rrts_km,dme_ne3_nearest_km,hindon_elevated_nearest_km
+Vasundhara,High,Shyam Park,1.772,4,10,Sahibabad,0.91,3.398,0.22
+Vaishali,Medium,Vaishali,0.552,7,21,Anand Vihar,1.75,1.624,1.21
+Indirapuram,Medium,Noida Electronic City,1.499,3,13,Sahibabad,3.3,0.634,1.371
+Pratap Vihar,Medium,Shaheed Sthal,2.955,1,6,Ghaziabad,3.138,0.399,2.663
+Mohan Nagar,Low,Mohan Nagar,0.0,5,8,Sahibabad,1.966,4.782,1.688

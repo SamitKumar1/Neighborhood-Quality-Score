@@ -1,0 +1,46 @@
+project_id,project_name,project_status,score_bucket,actual_completion_date,locality,reference_feature,straight_line_km,eligible_for_current_score
+INFRA-01,DMRC Blue Line (Yamuna Bank - Vaishali Branch),Operational,Current,2011-07-14,Vasundhara,Nearest project station: Vaishali,3.825,True
+INFRA-01,DMRC Blue Line (Yamuna Bank - Vaishali Branch),Operational,Current,2011-07-14,Vaishali,Nearest project station: Vaishali,0.552,True
+INFRA-01,DMRC Blue Line (Yamuna Bank - Vaishali Branch),Operational,Current,2011-07-14,Indirapuram,Nearest project station: Vaishali,2.749,True
+INFRA-01,DMRC Blue Line (Yamuna Bank - Vaishali Branch),Operational,Current,2011-07-14,Pratap Vihar,Nearest project station: Vaishali,6.884,True
+INFRA-01,DMRC Blue Line (Yamuna Bank - Vaishali Branch),Operational,Current,2011-07-14,Mohan Nagar,Nearest project station: Vaishali,5.394,True
+INFRA-02,DMRC Red Line Extension (Dilshad Garden - Shaheed Sthal),Operational,Current,2019-03-08,Vasundhara,Nearest project station: Shyam Park,1.772,True
+INFRA-02,DMRC Red Line Extension (Dilshad Garden - Shaheed Sthal),Operational,Current,2019-03-08,Vaishali,Nearest project station: Shaheed Nagar,3.27,True
+INFRA-02,DMRC Red Line Extension (Dilshad Garden - Shaheed Sthal),Operational,Current,2019-03-08,Indirapuram,Nearest project station: Rajendra Nagar,4.428,True
+INFRA-02,DMRC Red Line Extension (Dilshad Garden - Shaheed Sthal),Operational,Current,2019-03-08,Pratap Vihar,Nearest project station: Shaheed Sthal,2.955,True
+INFRA-02,DMRC Red Line Extension (Dilshad Garden - Shaheed Sthal),Operational,Current,2019-03-08,Mohan Nagar,Nearest project station: Mohan Nagar,0.0,True
+INFRA-03,DMRC Blue Line Extension (Noida City Centre - Electronic City),Operational,Current,2019-03-09,Vasundhara,Nearest project station: Noida Electronic City,3.837,True
+INFRA-03,DMRC Blue Line Extension (Noida City Centre - Electronic City),Operational,Current,2019-03-09,Vaishali,Nearest project station: Noida Electronic City,4.463,True
+INFRA-03,DMRC Blue Line Extension (Noida City Centre - Electronic City),Operational,Current,2019-03-09,Indirapuram,Nearest project station: Noida Electronic City,1.499,True
+INFRA-03,DMRC Blue Line Extension (Noida City Centre - Electronic City),Operational,Current,2019-03-09,Pratap Vihar,Nearest project station: Noida Electronic City,3.842,True
+INFRA-03,DMRC Blue Line Extension (Noida City Centre - Electronic City),Operational,Current,2019-03-09,Mohan Nagar,Nearest project station: Noida Electronic City,5.641,True
+INFRA-04,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Priority Section: Sahibabad - Duhai),Operational,Current,2023-10-20,Vasundhara,Nearest project station: Sahibabad,0.91,True
+INFRA-04,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Priority Section: Sahibabad - Duhai),Operational,Current,2023-10-20,Vaishali,Nearest project station: Sahibabad,3.979,True
+INFRA-04,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Priority Section: Sahibabad - Duhai),Operational,Current,2023-10-20,Indirapuram,Nearest project station: Sahibabad,3.3,True
+INFRA-04,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Priority Section: Sahibabad - Duhai),Operational,Current,2023-10-20,Pratap Vihar,Nearest project station: Ghaziabad,3.138,True
+INFRA-04,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Priority Section: Sahibabad - Duhai),Operational,Current,2023-10-20,Mohan Nagar,Nearest project station: Sahibabad,1.966,True
+INFRA-05,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Full 82.15 km Corridor),Operational,Current,2026-02-22,Vasundhara,Nearest project station: Sahibabad,0.91,True
+INFRA-05,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Full 82.15 km Corridor),Operational,Current,2026-02-22,Vaishali,Nearest project station: Sahibabad,3.979,True
+INFRA-05,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Full 82.15 km Corridor),Operational,Current,2026-02-22,Indirapuram,Nearest project station: Sahibabad,3.3,True
+INFRA-05,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Full 82.15 km Corridor),Operational,Current,2026-02-22,Pratap Vihar,Nearest project station: Ghaziabad,3.138,True
+INFRA-05,Delhi-Ghaziabad-Meerut Namo Bharat RRTS (Full 82.15 km Corridor),Operational,Current,2026-02-22,Mohan Nagar,Nearest project station: Sahibabad,1.966,True
+INFRA-06,Hindon Elevated Road (UP Gate - Raj Nagar Extension),Completed,Current,2018-03-30,Vasundhara,Hindon Elevated Road alignment,0.22,True
+INFRA-06,Hindon Elevated Road (UP Gate - Raj Nagar Extension),Completed,Current,2018-03-30,Vaishali,Hindon Elevated Road alignment,1.21,True
+INFRA-06,Hindon Elevated Road (UP Gate - Raj Nagar Extension),Completed,Current,2018-03-30,Indirapuram,Hindon Elevated Road alignment,1.371,True
+INFRA-06,Hindon Elevated Road (UP Gate - Raj Nagar Extension),Completed,Current,2018-03-30,Pratap Vihar,Hindon Elevated Road alignment,2.663,True
+INFRA-06,Hindon Elevated Road (UP Gate - Raj Nagar Extension),Completed,Current,2018-03-30,Mohan Nagar,Hindon Elevated Road alignment,1.688,True
+INFRA-07,Delhi-Meerut Expressway (NH-9 / DME Full Corridor),Completed,Current,2021-04-01,Vasundhara,Delhi-Meerut Expressway (NE3) alignment,3.398,True
+INFRA-07,Delhi-Meerut Expressway (NH-9 / DME Full Corridor),Completed,Current,2021-04-01,Vaishali,Delhi-Meerut Expressway (NE3) alignment,1.624,True
+INFRA-07,Delhi-Meerut Expressway (NH-9 / DME Full Corridor),Completed,Current,2021-04-01,Indirapuram,Delhi-Meerut Expressway (NE3) alignment,0.634,True
+INFRA-07,Delhi-Meerut Expressway (NH-9 / DME Full Corridor),Completed,Current,2021-04-01,Pratap Vihar,Delhi-Meerut Expressway (NE3) alignment,0.399,True
+INFRA-07,Delhi-Meerut Expressway (NH-9 / DME Full Corridor),Completed,Current,2021-04-01,Mohan Nagar,Delhi-Meerut Expressway (NE3) alignment,4.782,True
+INFRA-08,Ghaziabad Metro Extension (Noida Electronic City - Sahibabad via Indirapuram),Proposed,Future,Pending sanction,Vasundhara,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-08,Ghaziabad Metro Extension (Noida Electronic City - Sahibabad via Indirapuram),Proposed,Future,Pending sanction,Vaishali,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-08,Ghaziabad Metro Extension (Noida Electronic City - Sahibabad via Indirapuram),Proposed,Future,Pending sanction,Indirapuram,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-08,Ghaziabad Metro Extension (Noida Electronic City - Sahibabad via Indirapuram),Proposed,Future,Pending sanction,Pratap Vihar,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-08,Ghaziabad Metro Extension (Noida Electronic City - Sahibabad via Indirapuram),Proposed,Future,Pending sanction,Mohan Nagar,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-09,Ghaziabad Metro Extension (Vaishali - Mohan Nagar / Gokulpuri),Proposed,Future,Pending sanction,Vasundhara,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-09,Ghaziabad Metro Extension (Vaishali - Mohan Nagar / Gokulpuri),Proposed,Future,Pending sanction,Vaishali,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-09,Ghaziabad Metro Extension (Vaishali - Mohan Nagar / Gokulpuri),Proposed,Future,Pending sanction,Indirapuram,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-09,Ghaziabad Metro Extension (Vaishali - Mohan Nagar / Gokulpuri),Proposed,Future,Pending sanction,Pratap Vihar,Proposed corridor — alignment/DPR pending sanction,,False
+INFRA-09,Ghaziabad Metro Extension (Vaishali - Mohan Nagar / Gokulpuri),Proposed,Future,Pending sanction,Mohan Nagar,Proposed corridor — alignment/DPR pending sanction,,False
