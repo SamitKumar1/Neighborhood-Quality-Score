@@ -1,0 +1,10 @@
+source_group,target_key,url,retrieved_at_utc,http_status,content_type,bytes,pdf_links,data_file_links,technical_flags
+99acres,99acres_indirapuram_trends,https://www.99acres.com/property-rates-and-price-trends-in-indirapuram-ghaziabad-prffid,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+99acres,99acres_vasundhara_trends,https://www.99acres.com/property-rates-and-price-trends-in-vasundhara-ghaziabad-prffid,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+magicbricks,mb_indirapuram,https://www.magicbricks.com/Property-Rates-Trends/ALL-RESIDENTIAL-rates-in-Indirapuram-Ghaziabad,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+magicbricks,mb_propindex,https://property.magicbricks.com/microsite/research-insights/,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+housing_com,housing_indirapuram,https://housing.com/price-trends/property-rates-for-buy-in-indirapuram_ghaziabad-P2k9i1n5l2z2k8x6,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+up_circle_rates,ghaziabad_nic_circle_rate,https://ghaziabad.nic.in/circle-rate/,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+up_circle_rates,igrsup_home,https://igrsup.gov.in/,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+nhb_residex,nhb_residex_home,https://residex.nhbonline.org.in/,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError
+rbi_hpi,rbi_dbie_home,https://data.rbi.org.in/DBIE/,2026-12-06T10:02:54Z,,,0,0,0,error:ConnectionError

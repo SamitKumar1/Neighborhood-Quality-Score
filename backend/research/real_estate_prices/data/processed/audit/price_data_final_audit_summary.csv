@@ -1,0 +1,6 @@
+audit_category,status,record_count,issue_count,evidence
+AUDIT_A_LOCALITY_INTEGRITY,PASS,167,0,"raw_extracts=167, sample=167, extended=167, dup_combos=0, invalid_q=0, non_pos_price=0, non_asking_price=0, localities=['Indirapuram', 'Mohan Nagar', 'Pratap Vihar', 'Vaishali', 'Vasundhara']"
+AUDIT_B_TEMPORAL_COVERAGE,PASS WITH CAVEAT,200,42,"expected_cells=200 (5x2x20), observed_full=158, partial=9 (all 2026-Q4 Till Nov 2026), missing=33"
+AUDIT_C_BENCHMARKS,PASS WITH CAVEAT,118,0,"nhb_assess=31 (2018-Q2..2025-Q4), nhb_market=26 (2018-Q2..2024-Q3), rbi_delhi=61 (2010-Q2..2025-Q1), rbi_mismatches=0, nhb_4q_mismatches=0"
+AUDIT_D_CIRCLE_RATES_OCR,PASS WITH CAVEAT,0,3,pdfs_present=3 (scanned image PDFs); tesseract hin+eng installed but date/digit OCR noisy (e.g. 11.09.2024 read as 44.09.2024); circle_rate_series.csv kept header-only (0 rows)
+AUDIT_E_ML_FEASIBILITY,EXPERIMENTAL_PIPELINE_ONLY,167,0,17-20 quarters x 5 localities (94 Flat + 73 Builder Floor asking prices) is too small/short for a production predictive model; suitable for baseline/experimental pipeline prototyping only

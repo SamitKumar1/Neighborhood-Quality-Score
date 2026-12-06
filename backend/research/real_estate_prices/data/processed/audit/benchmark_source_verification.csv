@@ -1,0 +1,4 @@
+series_id,geography,base_year,rows_in_processed,expected_rows,xls_4q_mismatches,duplicates,verification_status,note
+nhb_residex_ghaziabad_hpi_assessment,Ghaziabad,2017-18=100,31,31,0,0,PASS WITH CAVEAT,4Q avg verified 100% vs .xls; current-quarter composite_index verified from NHB View Table DOM (not in .xls export)
+nhb_residex_ghaziabad_hpi_market,Ghaziabad,2017-18=100,26,26,0,0,PASS WITH CAVEAT,Stops at 2024-Q3 (Sep 2024); Dec 2024-Dec 2025 N/A upstream
+rbi_hpi_delhi_2010_11,Delhi,2010-11=100,61,61,0,1,PASS,100% match vs rbi_hpi_2010_11.csv (2010-Q2..2025-Q1); Ghaziabad rows in 2010-11 series=0

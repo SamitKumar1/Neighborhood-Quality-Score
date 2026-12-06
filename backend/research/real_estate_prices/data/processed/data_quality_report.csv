@@ -1,0 +1,5 @@
+dataset,rows,columns,invalid_quarters,invalid_price_types,status
+locality_price_sample.csv,167,6,0,0,PASS
+locality_price_extended.csv,167,17,0,0,PASS
+market_benchmark_series.csv,118,9,0,0,PASS
+circle_rate_series.csv,0,10,0,0,HEADER_ONLY_PENDING_MANUAL_EXPORT
