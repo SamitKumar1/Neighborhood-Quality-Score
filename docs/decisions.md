@@ -524,3 +524,29 @@ Pending Developer 1 and Developer 2 final Phase 5 sign-off.
 
 **Date:**
 2026-12-10
+
+---
+
+## Phase 6 — Task 6.1: Data Readiness, Licensing & Publication Track Decision
+
+### Gate 1 Decision: Track A (Public Product) + Track B (Internal Research) Separation
+
+**Status:**
+Decided (`Gate 1` satisfied; Pending Developer 1 & Developer 2 Joint Sign-Off)
+
+**Decision:**
+The project adopts **Track A — Public Product Track** for all public-facing APIs and frontend views, paired with **Track B — Internal Research Track** for restricted `99acres` analysis:
+1. **Public Product (Track A):** Public pages and APIs may expose **only** licensed or publicly eligible city-level market benchmarks (`nhb_residex_ghaziabad_v1` and `rbi_hpi_delhi_v1`) with explicit city-level geographic labels (`Ghaziabad` and `Delhi`, never locality-level) and attribution. `PublicationPolicy` (`publication_eligibility IN ('public', 'public_with_attribution')`) and `public_property_price_observations` continue to block `99acres_asking_prices_v1` (`gated_pending_licensing`) from public APIs and UI.
+2. **Internal Research (Track B):** `99acres_asking_prices_v1`-based historical asking-price analysis, the Phase 6 historical infrastructure backtest, and any experimental growth-outlook baselines or models remain strictly inside internal research scripts/notebooks/reports (`backend/research/`). No restricted observations, derived locality aggregates, or model predictions may be published via public APIs or UI unless written commercial/licensing clearance is obtained.
+3. **Price-Layer & Phase 5 Independence:** Asking prices (`99acres`), transaction benchmarks (`RBI HPI`, `UP Govt 1Y` snapshot), and valuation/market HPI (`NHB RESIDEX`) remain strictly separated. Phase 5 Current Neighbourhood Quality Scores, domain scores, weights, and Future Infrastructure assessments must never be used as Phase 6 model inputs, and Phase 6 outputs must never modify Phase 5 scores or weights.
+4. **Initial ML Feasibility:** With `5` localities, `19` complete quarters (`2022-Q1`–`2026-Q3`, excluding `9` partial `2026-Q4` rows), `Flat/Apartment` yields `65` overlapping `4Q` forward pairs (`~16.2` effective independent observations) and `Builder Floor` yields `48` (`~12.0` effective independent observations, with `Mohan Nagar` at `2/20`). Complex ML (XGBoost) deferral is expected unless pre-committed Task 6.3 thresholds are satisfied.
+
+**Reference:**
+- [Phase 6 Data Readiness Audit](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase6_data_readiness.md)
+- [Phase 6 Data Readiness Config](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/config/phase6_data_readiness_v1.json)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10

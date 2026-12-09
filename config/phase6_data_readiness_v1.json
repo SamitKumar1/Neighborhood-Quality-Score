@@ -1,0 +1,64 @@
+{
+  "phase": "Phase 6",
+  "task": "6.1",
+  "version": "1.0",
+  "audit_date": "2026-12-10",
+  "gate_1_status": "DECIDED",
+  "selected_publication_track": {
+    "public_product": "Track A",
+    "internal_research": "Track B",
+    "summary": "Public APIs and UI expose only licensed/publicly eligible city-level benchmarks (NHB RESIDEX Ghaziabad, RBI HPI Delhi) with city-level labels and attribution. All 99acres locality asking-price observations, historical backtests, and experimental ML outputs remain strictly internal research only."
+  },
+  "phase5_independence": {
+    "phase5_scores_as_ml_inputs": false,
+    "phase6_modifies_phase5": false
+  },
+  "datasets": {
+    "99acres_asking_prices_v1": {
+      "classification": "Locality-level asking-price observations",
+      "secondary_classification": "Internal research-only dataset",
+      "publication_eligibility": "gated_pending_licensing",
+      "public_api_allowed": false,
+      "internal_research_allowed": true,
+      "db_rows": 167,
+      "complete_quarters_count": 19,
+      "partial_quarters": ["2026-Q4"]
+    },
+    "nhb_residex_ghaziabad_v1": {
+      "classification": "City-level market benchmark",
+      "publication_eligibility": "public_with_attribution",
+      "public_api_allowed": true,
+      "internal_research_allowed": true,
+      "db_rows": 57,
+      "geographic_label_required": "Ghaziabad (city-level)"
+    },
+    "rbi_hpi_delhi_v1": {
+      "classification": "City-level market benchmark",
+      "publication_eligibility": "public_with_attribution",
+      "public_api_allowed": true,
+      "internal_research_allowed": true,
+      "db_rows": 60,
+      "geographic_label_required": "Delhi (city-level)"
+    },
+    "up_circle_rates_ghaziabad_v1": {
+      "classification": "Ineligible or unavailable dataset",
+      "publication_eligibility": "internal_only",
+      "public_api_allowed": false,
+      "internal_research_allowed": false,
+      "db_rows": 0
+    },
+    "official_infra_register_v1": {
+      "classification": "Infrastructure evidence",
+      "publication_eligibility": "public_with_attribution",
+      "public_api_allowed": true,
+      "internal_research_allowed": true,
+      "db_rows": 9
+    },
+    "infra_project_impact_sample_v1": {
+      "classification": "Infrastructure evidence",
+      "publication_eligibility": "public_with_attribution",
+      "public_api_allowed": true,
+      "internal_research_allowed": true
+    }
+  }
+}
