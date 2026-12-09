@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import type { LocalityOverviewResponse } from '../../types/api';
+import { apiClient } from '../../services/api';
+import { useApiQuery } from '../../hooks/useApiQuery';
 import { Card } from '../../components/cards/Card';
 import { DisclosureBanner } from '../../components/cards/DisclosureBanner';
 import { Badge } from '../../components/common/Badge';
@@ -43,6 +45,11 @@ export const LocalityOverviewDashboard: React.FC<LocalityOverviewDashboardProps>
   const pharm = healthcare_accessibility.category_summary.pharmacy;
   const latestCrime = crime_context.sample[0];
 
+  const { data: scoreData } = useApiQuery(
+    (signal) => apiClient.getLocalityCurrentScore(locality.locality_code, signal),
+    [locality.locality_code],
+  );
+
   const stnDist = aqi_context.nearest_station?.distance_km ?? 0;
   const aqiWeak = stnDist > 5.0;
 
@@ -53,6 +60,56 @@ export const LocalityOverviewDashboard: React.FC<LocalityOverviewDashboardProps>
         items={disclosures}
         tone="info"
       />
+
+      {scoreData && (
+        <Card
+          title={scoreData.display_label}
+          subtitle={`${scoreData.weight_label} • Methodology ${scoreData.methodology_version} • score_as_of_date ${scoreData.score_as_of_date}`}
+          action={
+            <Badge tone={scoreData.publication_state === 'SCORE_AVAILABLE' ? 'high' : 'medium'}>
+              {scoreData.publication_state}
+            </Badge>
+          }
+        >
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 items-center text-xs">
+            <div className="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                Reference Score
+              </p>
+              <p className="text-3xl font-bold text-slate-900 tabular-nums mt-0.5">
+                {scoreData.central_score ?? 'Suppressed'}
+                {scoreData.central_score !== null && (
+                  <span className="text-sm font-normal text-slate-500"> / 100</span>
+                )}
+              </p>
+              <p className="text-xs font-semibold text-slate-700 mt-1">
+                Sensitivity range: {scoreData.sensitivity_min}–{scoreData.sensitivity_max} ({scoreData.score_tier})
+              </p>
+              <p className="text-[11px] text-slate-500 mt-0.5">
+                Scenario range (not a statistical CI)
+              </p>
+            </div>
+
+            <div className="md:col-span-2 space-y-2">
+              <p className="text-xs text-slate-700 leading-relaxed">
+                {scoreData.explanation.summary}
+              </p>
+              <p className="text-[11px] text-amber-800 bg-amber-50 border border-amber-200 rounded px-2.5 py-1.5">
+                {scoreData.explanation.mandatory_scope_disclosure}
+              </p>
+            </div>
+
+            <div className="space-y-2 text-right md:text-left">
+              <p className="text-[11px] text-slate-600">
+                Coverage: <b>{scoreData.coverage.available_domain_count}/{scoreData.coverage.total_v1_domains}</b> domains ({scoreData.coverage.domain_coverage_pct}%)
+              </p>
+              <Button size="sm" variant="primary" onClick={() => onSelectTab('quality-score')}>
+                Inspect Score Breakdown →
+              </Button>
+            </div>
+          </div>
+        </Card>
+      )}
 
       {/* A. Locality Header, Coverage & Freshness Summary */}
       <Card

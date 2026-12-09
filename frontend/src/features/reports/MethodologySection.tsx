@@ -1,4 +1,6 @@
 import React from 'react';
+import { apiClient } from '../../services/api';
+import { useApiQuery } from '../../hooks/useApiQuery';
 import { Card } from '../../components/cards/Card';
 import { DisclosureBanner } from '../../components/cards/DisclosureBanner';
 import { Badge } from '../../components/common/Badge';
@@ -89,33 +91,69 @@ const TOPICS: MethodologyTopic[] = [
   },
 ];
 
-export const MethodologySection: React.FC = () => (
-  <div className="space-y-6">
-    <DisclosureBanner
-      title="Implemented Evidence Methods (Phase 3–4) vs. Deferred Scoring & ML (Phase 5–6)"
-      tone="info"
-      items={[
-        'Current Phase 4 implementation delivers audited raw evidence, PostGIS proximity, and explicit provenance without composite Quality Score weights or winners.',
-        'Phase 5 will formalize weighted scoring & normalization methodologies; Phase 6 will implement XGBoost + SHAP real-estate appreciation modeling separately.',
-      ]}
-    />
+export const MethodologySection: React.FC = () => {
+  const { data: spec } = useApiQuery(
+    (signal) => apiClient.getScoringMethodology(signal),
+    [],
+  );
 
-    <ConfidenceTaxonomyCard />
+  return (
+    <div className="space-y-6">
+      <DisclosureBanner
+        title="Frozen V0.1 Scoring Methodology & Evidence Transparency"
+        tone="info"
+        items={[
+          spec
+            ? `${spec.assessments.current_quality.display_label} • ${spec.weight_label} (${spec.methodology_version}, score_as_of_date ${spec.score_as_of_date}).`
+            : 'V0.1 scoring methodology integrates audited evidence with literature-informed weights and scenario sensitivity ranges.',
+          spec
+            ? spec.assessments.current_quality.required_scope_disclosure
+            : 'Water availability and power reliability are not included in the V1 score because validated locality-level data and methodology are not yet available.',
+        ]}
+      />
 
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-      {TOPICS.map((t) => (
+      {spec && (
         <Card
-          key={t.title}
-          title={t.title}
-          action={<Badge tone="neutral">{t.badge}</Badge>}
+          title="Approved V0.1 Domain Weights & Normalization Summary"
+          subtitle={`${spec.weight_label} • Minimum ${spec.missingness_and_coverage_policy.minimum_domain_coverage_count}/${spec.missingness_and_coverage_policy.total_v1_domains} domains (${spec.missingness_and_coverage_policy.minimum_domain_coverage_pct}%)`}
+          action={<Badge tone="high">{spec.methodology_version}</Badge>}
         >
-          <ul className="list-disc list-inside space-y-1.5 text-xs text-slate-700 leading-relaxed">
-            {t.points.map((p, idx) => (
-              <li key={idx}>{p}</li>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+            {spec.hierarchy_and_weights.domains.map((dom) => (
+              <div
+                key={dom.domain_id}
+                className="p-3 rounded-lg bg-slate-50 border border-slate-200 space-y-1"
+              >
+                <p className="font-semibold text-slate-900">{dom.name}</p>
+                <p className="text-lg font-bold text-[#1e3a5f] tabular-nums">
+                  {Math.round(dom.weight * 100)}%
+                </p>
+                <p className="text-[11px] text-slate-500">
+                  {dom.indicators.map((i) => i.indicator_id).join(', ')}
+                </p>
+              </div>
             ))}
-          </ul>
+          </div>
         </Card>
-      ))}
+      )}
+
+      <ConfidenceTaxonomyCard />
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {TOPICS.map((t) => (
+          <Card
+            key={t.title}
+            title={t.title}
+            action={<Badge tone="neutral">{t.badge}</Badge>}
+          >
+            <ul className="list-disc list-inside space-y-1.5 text-xs text-slate-700 leading-relaxed">
+              {t.points.map((p, idx) => (
+                <li key={idx}>{p}</li>
+              ))}
+            </ul>
+          </Card>
+        ))}
+      </div>
     </div>
-  </div>
-);
+  );
+};

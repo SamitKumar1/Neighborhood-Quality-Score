@@ -24,9 +24,11 @@ import { PowerReliabilityCard } from '../power';
 import { RealEstateDashboard } from '../real-estate';
 import { ConfidenceTaxonomyCard } from '../../components/indicators/ConfidenceTaxonomyCard';
 import { EvidenceDetailTrigger } from '../../components/indicators/EvidenceDetailTrigger';
+import { ScoreExplainabilityPanel } from '../scoring';
 
 const PROFILE_TABS: TabItem[] = [
   { id: 'overview', label: 'Overview' },
+  { id: 'quality-score', label: 'Quality Score', badge: 'V0.1' },
   { id: 'aqi', label: 'AQI' },
   { id: 'schools', label: 'Schools' },
   { id: 'healthcare', label: 'Healthcare' },
@@ -151,6 +153,10 @@ export const LocalityProfilePage: React.FC = () => {
           />
           <ConfidenceTaxonomyCard />
         </div>
+      )}
+
+      {activeTab === 'quality-score' && (
+        <ScoreExplainabilityPanel localityCode={loc.locality_code} />
       )}
 
       {activeTab === 'aqi' && <AqiDashboard localityCode={loc.locality_code} />}

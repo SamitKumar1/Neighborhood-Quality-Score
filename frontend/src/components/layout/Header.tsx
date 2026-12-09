@@ -5,6 +5,7 @@ import { LocalitySearch } from '../../features/locality/LocalitySearch';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Dashboard', end: true },
+  { to: '/scoring', label: 'Quality Score', end: false },
   { to: '/map', label: 'Map', end: false },
   { to: '/future-infrastructure', label: 'Future Infra', end: false },
   { to: '/real-estate', label: 'Real Estate', end: false },

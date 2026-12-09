@@ -1,8 +1,10 @@
 import type {
   AqiResponse,
   CrimeResponse,
+  FutureInfrastructureLocalityEndpointResponse,
   FutureInfrastructureRegistryResponse,
   FutureInfrastructureResponse,
+  GeographicUncertaintySummary,
   GreenCoverResponse,
   HealthResponse,
   HealthcareResponse,
@@ -10,8 +12,11 @@ import type {
   LocalityDetailResponse,
   LocalityListResponse,
   LocalityOverviewResponse,
+  LocalityScoreResult,
   PropertyPricesResponse,
   SchoolsResponse,
+  ScoringMethodologyResponse,
+  SensitivitySuiteReport,
   SourcesResponse,
   TransitResponse,
 } from '../types/api';
@@ -280,6 +285,32 @@ export const apiClient = {
 
   getSources: (signal?: AbortSignal) =>
     request<SourcesResponse>('/sources', { signal }),
+
+  getAllCurrentScores: (signal?: AbortSignal) =>
+    request<LocalityScoreResult[]>('/scores/current', { signal }),
+
+  getLocalityCurrentScore: (id: string, signal?: AbortSignal) =>
+    request<LocalityScoreResult>(
+      `/scores/current-quality/${encodeURIComponent(id)}`,
+      { signal },
+    ),
+
+  getFutureInfrastructureAssessment: (id: string, signal?: AbortSignal) =>
+    request<FutureInfrastructureLocalityEndpointResponse>(
+      `/scores/future-infrastructure/${encodeURIComponent(id)}`,
+      { signal },
+    ),
+
+  getScoringMethodology: (signal?: AbortSignal) =>
+    request<ScoringMethodologyResponse>('/scoring/methodology', { signal }),
+
+  getSensitivityAnalysis: (signal?: AbortSignal) =>
+    request<SensitivitySuiteReport>('/scores/sensitivity', { signal }),
+
+  getGeographicUncertainty: (signal?: AbortSignal) =>
+    request<GeographicUncertaintySummary[]>('/scores/geographic-uncertainty', {
+      signal,
+    }),
 };
 
 export const apiService = apiClient;

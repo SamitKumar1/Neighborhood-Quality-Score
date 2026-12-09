@@ -1,0 +1,478 @@
+{
+  "methodology_version": "v1.0-draft",
+  "phase": "5.1",
+  "score_as_of_date": "2026-12-01",
+  "assessments": {
+    "current_quality": {
+      "independent_from": ["future_infrastructure", "real_estate_outlook"],
+      "covered_domains": [
+        "Air Quality",
+        "Education Accessibility",
+        "Healthcare Accessibility",
+        "Green Environment",
+        "Operational Transit"
+      ],
+      "excluded_unavailable_domains": [
+        "Water Availability",
+        "Power Reliability"
+      ],
+      "prohibited_inputs": [
+        "property_prices",
+        "asking_prices",
+        "hpi",
+        "circle_rates",
+        "proposed_infrastructure"
+      ]
+    },
+    "future_infrastructure": {
+      "independent_from": ["current_quality", "real_estate_outlook"],
+      "v1_numerical_score_status": "SUPPRESSED_INSUFFICIENT_GEOMETRY",
+      "reason": "INFRA-08 and INFRA-09 remain Proposed without DPR sanction, verified corridor GIS geometry, or locality distances."
+    }
+  },
+  "missingness_taxonomy": [
+    "NO_OBSERVATIONS",
+    "SOURCE_UNAVAILABLE",
+    "INSUFFICIENT_COVERAGE",
+    "UNCERTAIN_GEOGRAPHIC_REFERENCE",
+    "NOT_YET_COLLECTED",
+    "NOT_APPLICABLE",
+    "RESTRICTED_PUBLICATION",
+    "INVALID_OBSERVATION"
+  ],
+  "eligibility_classes": [
+    "Eligible for V1 scoring",
+    "Eligible with documented limitations",
+    "Contextual only",
+    "Not currently eligible",
+    "Planned but unavailable"
+  ],
+  "indicators": [
+    {
+      "indicator_id": "IND-AQI-01",
+      "name": "CPCB 5-Pollutant Daily AQI",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Eligible with documented limitations",
+      "desirable_direction": "lower_is_better",
+      "included_pollutants": ["PM2.5", "PM10", "NO2", "SO2", "NH3"],
+      "excluded_pollutants": ["CO", "O3", "PB"],
+      "normalization_anchor": {
+        "type": "cpcb_naqi_piecewise_inverted",
+        "scale": "0-500_to_100-0",
+        "breakpoints": [
+          {"aqi": 0, "score": 100},
+          {"aqi": 50, "score": 85},
+          {"aqi": 100, "score": 70},
+          {"aqi": 200, "score": 45},
+          {"aqi": 300, "score": 20},
+          {"aqi": 400, "score": 5},
+          {"aqi": 500, "score": 0}
+        ],
+        "severe_cap": 500
+      },
+      "temporal_aggregation": {
+        "method": "equal_4_season_mean",
+        "window_start": "2025-12-01",
+        "window_end": "2026-11-30",
+        "seasons": {
+          "winter": [12, 1, 2],
+          "pre_monsoon": [3, 4, 5],
+          "monsoon": [6, 7, 8, 9],
+          "post_monsoon": [10, 11]
+        },
+        "min_seasonal_coverage_pct": 75.0,
+        "min_pollutants_per_day": 3,
+        "requires_particulate": true
+      },
+      "staleness": {
+        "max_age_days_eligible": 90,
+        "max_age_days_conditional": 180
+      }
+    },
+    {
+      "indicator_id": "IND-AQI-PM25",
+      "name": "PM2.5 (24H mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Contextual only",
+      "reason": "Constituent sub-index input to IND-AQI-01; excluded from standalone weight to prevent double-counting."
+    },
+    {
+      "indicator_id": "IND-AQI-PM10",
+      "name": "PM10 (24H mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Contextual only",
+      "reason": "Constituent sub-index input to IND-AQI-01; excluded from standalone weight to prevent double-counting."
+    },
+    {
+      "indicator_id": "IND-AQI-NO2",
+      "name": "NO2 (24H mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Contextual only",
+      "reason": "Constituent sub-index input to IND-AQI-01."
+    },
+    {
+      "indicator_id": "IND-AQI-SO2",
+      "name": "SO2 (24H mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Contextual only",
+      "reason": "Constituent sub-index input to IND-AQI-01."
+    },
+    {
+      "indicator_id": "IND-AQI-NH3",
+      "name": "NH3 (24H mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Contextual only",
+      "reason": "Constituent sub-index input to IND-AQI-01."
+    },
+    {
+      "indicator_id": "IND-AQI-CO",
+      "name": "CO (24H daily mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "24H daily mean incompatible with official CPCB 8H rolling max breakpoint table."
+    },
+    {
+      "indicator_id": "IND-AQI-O3",
+      "name": "Ozone / O3 (24H daily mean)",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "24H daily mean incompatible with official CPCB 8H rolling max breakpoint table."
+    },
+    {
+      "indicator_id": "IND-AQI-PB",
+      "name": "Lead / Pb",
+      "domain": "Air Quality",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "eligibility": "Planned but unavailable",
+      "reason": "Not measured/exported in CPCB CAAQMS CSVs."
+    },
+    {
+      "indicator_id": "IND-AQI-RT",
+      "name": "Live Hourly AQI Snapshot",
+      "domain": "Air Quality",
+      "source_dataset_id": "datagovin_realtime_aqi_v1",
+      "eligibility": "Contextual only",
+      "reason": "Single hourly snapshot with no historical seasonal depth."
+    },
+    {
+      "indicator_id": "IND-EDU-01",
+      "name": "School Distance-Decay Accessibility",
+      "domain": "Education Accessibility",
+      "source_dataset_id": "osm_education_v1",
+      "facility_filter": {"facility_type": "school"},
+      "eligibility": "Eligible with documented limitations",
+      "desirable_direction": "higher_is_better",
+      "distance_decay": {
+        "formula": "sum(w * exp(-d / d0))",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 1.5,
+        "r_max_km": 5.0
+      },
+      "normalization_anchor": {
+        "type": "hyperbolic_half_saturation",
+        "formula": "100 * A / (A + A50)",
+        "A50": 5.0
+      },
+      "staleness": {
+        "max_age_months_eligible": 12,
+        "max_age_months_conditional": 24
+      }
+    },
+    {
+      "indicator_id": "IND-EDU-02",
+      "name": "College Accessibility",
+      "domain": "Education Accessibility",
+      "source_dataset_id": "osm_education_v1",
+      "eligibility": "Contextual only"
+    },
+    {
+      "indicator_id": "IND-EDU-03",
+      "name": "Kindergarten Accessibility",
+      "domain": "Education Accessibility",
+      "source_dataset_id": "osm_education_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "Severe OSM under-mapping (6 records total; 0 in Pratap Vihar & Mohan Nagar)."
+    },
+    {
+      "indicator_id": "IND-EDU-04",
+      "name": "University Accessibility",
+      "domain": "Education Accessibility",
+      "source_dataset_id": "osm_education_v1",
+      "eligibility": "Contextual only"
+    },
+    {
+      "indicator_id": "IND-EDU-05",
+      "name": "School Band Counts (1/3/5 km) & Nearest Distance",
+      "domain": "Education Accessibility",
+      "source_dataset_id": "osm_education_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "Correlated overlapping band metrics retired from scoring weights in favor of IND-EDU-01."
+    },
+    {
+      "indicator_id": "IND-EDU-06",
+      "name": "Samagra Shiksha UP & UDISE+ District Inventory",
+      "domain": "Education Accessibility",
+      "source_dataset_id": "osm_education_v1",
+      "eligibility": "Contextual only",
+      "reason": "Non-geocoded district/block inventory; 0 verified spatial matches with OSM."
+    },
+    {
+      "indicator_id": "IND-HC-01",
+      "name": "Hospital Distance-Decay Accessibility",
+      "domain": "Healthcare Accessibility",
+      "source_dataset_id": "osm_healthcare_v1",
+      "facility_filter": {"facility_category": "hospital"},
+      "eligibility": "Eligible with documented limitations",
+      "desirable_direction": "higher_is_better",
+      "distance_decay": {
+        "formula": "sum(w * exp(-d / d0))",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 2.5,
+        "r_max_km": 5.0
+      },
+      "normalization_anchor": {
+        "type": "hyperbolic_half_saturation",
+        "formula": "100 * A / (A + A50)",
+        "A50": 10.0
+      },
+      "staleness": {
+        "max_age_months_eligible": 12,
+        "max_age_months_conditional": 24
+      }
+    },
+    {
+      "indicator_id": "IND-HC-02",
+      "name": "Clinic Distance-Decay Accessibility",
+      "domain": "Healthcare Accessibility",
+      "source_dataset_id": "osm_healthcare_v1",
+      "facility_filter": {"facility_category": "clinic"},
+      "eligibility": "Eligible with documented limitations",
+      "desirable_direction": "higher_is_better",
+      "distance_decay": {
+        "formula": "sum(w * exp(-d / d0))",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 1.5,
+        "r_max_km": 5.0
+      },
+      "normalization_anchor": {
+        "type": "hyperbolic_half_saturation",
+        "formula": "100 * A / (A + A50)",
+        "A50": 3.0
+      },
+      "staleness": {
+        "max_age_months_eligible": 12,
+        "max_age_months_conditional": 24
+      }
+    },
+    {
+      "indicator_id": "IND-HC-03",
+      "name": "Pharmacy Accessibility",
+      "domain": "Healthcare Accessibility",
+      "source_dataset_id": "osm_healthcare_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "Severe OSM under-mapping (0 within 1 km in 3/5 localities)."
+    },
+    {
+      "indicator_id": "IND-HC-04",
+      "name": "Doctors, Health Centres, Dentists & Diagnostic Labs",
+      "domain": "Healthcare Accessibility",
+      "source_dataset_id": "osm_healthcare_v1",
+      "eligibility": "Contextual only"
+    },
+    {
+      "indicator_id": "IND-HC-05",
+      "name": "Healthcare Band Counts (1/3/5 km) & Nearest Distance",
+      "domain": "Healthcare Accessibility",
+      "source_dataset_id": "osm_healthcare_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "Correlated overlapping band metrics retired from scoring weights in favor of IND-HC-01 and IND-HC-02."
+    },
+    {
+      "indicator_id": "IND-HC-06",
+      "name": "Official Healthcare Directories (MoHFW, Ayushman PDF, NIC, ABDM)",
+      "domain": "Healthcare Accessibility",
+      "source_dataset_id": "osm_healthcare_v1",
+      "eligibility": "Contextual only"
+    },
+    {
+      "indicator_id": "IND-GRN-01",
+      "name": "Sentinel-2 Vegetated Cover Fraction (NDVI > 0.20)",
+      "domain": "Green Environment",
+      "source_dataset_id": "sentinel2_ndvi_v1",
+      "eligibility": "Eligible with documented limitations",
+      "desirable_direction": "higher_is_better",
+      "normalization_anchor": {
+        "type": "linear_capped_absolute",
+        "metric": "veg_pct_gt_0_20",
+        "min_pct": 0.0,
+        "max_pct": 60.0
+      },
+      "temporal_aggregation": {
+        "season_window": "post_monsoon_oct15_nov30",
+        "min_processing_baseline": "4.00",
+        "max_cloud_pct": 15.0,
+        "baseline_scene_date": "2026-11-29"
+      },
+      "staleness": {
+        "max_age_months_eligible": 14,
+        "max_age_months_conditional": 18
+      }
+    },
+    {
+      "indicator_id": "IND-GRN-02",
+      "name": "Sentinel-2 Mean/Median NDVI & Dense Vegetation (>0.30)",
+      "domain": "Green Environment",
+      "source_dataset_id": "sentinel2_ndvi_v1",
+      "eligibility": "Contextual only",
+      "reason": "Collinear with IND-GRN-01 (r = 0.993-0.995); excluded to avoid duplicate vegetation signal."
+    },
+    {
+      "indicator_id": "IND-GRN-03",
+      "name": "ESA WorldCover 10m Land-Cover Mix (2021)",
+      "domain": "Green Environment",
+      "source_dataset_id": "sentinel2_ndvi_v1",
+      "eligibility": "Contextual only",
+      "reason": "Static 2021 reference layer."
+    },
+    {
+      "indicator_id": "IND-GRN-04",
+      "name": "OSM Mapped Parks & Gardens",
+      "domain": "Green Environment",
+      "source_dataset_id": "osm_green_spaces_v1",
+      "eligibility": "Contextual only",
+      "reason": "green_spaces.area_sqm is 0/565 populated in DB and point counts reward pocket-park fragmentation; unlock after polygon area ingestion."
+    },
+    {
+      "indicator_id": "IND-TRN-01",
+      "name": "Operational Metro Station Accessibility",
+      "domain": "Operational Transit",
+      "source_dataset_id": "osm_transit_stations_v1",
+      "facility_filter": {"infra_type": "metro_station", "operational_status": ["operational", "completed"]},
+      "eligibility": "Eligible for V1 scoring",
+      "desirable_direction": "higher_is_better",
+      "distance_decay": {
+        "formula": "sum(w * exp(-d / d0))",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 1.5,
+        "r_max_km": 10.0
+      },
+      "normalization_anchor": {
+        "type": "hyperbolic_half_saturation",
+        "formula": "100 * A / (A + A50)",
+        "A50": 1.5
+      },
+      "staleness": {
+        "max_age_months_eligible": 12,
+        "max_age_months_conditional": 24
+      }
+    },
+    {
+      "indicator_id": "IND-TRN-02",
+      "name": "Operational RRTS (Namo Bharat) Station Accessibility",
+      "domain": "Operational Transit",
+      "source_dataset_id": "osm_transit_stations_v1",
+      "facility_filter": {"infra_type": "rrts_station", "operational_status": ["operational", "completed"]},
+      "eligibility": "Eligible for V1 scoring",
+      "desirable_direction": "higher_is_better",
+      "distance_decay": {
+        "formula": "sum(w * exp(-d / d0))",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 2.5,
+        "r_max_km": 10.0
+      },
+      "normalization_anchor": {
+        "type": "hyperbolic_half_saturation",
+        "formula": "100 * A / (A + A50)",
+        "A50": 0.5
+      },
+      "staleness": {
+        "max_age_months_eligible": 12,
+        "max_age_months_conditional": 24
+      }
+    },
+    {
+      "indicator_id": "IND-TRN-03",
+      "name": "Operational Expressway & Elevated Road Corridor Proximity",
+      "domain": "Operational Transit",
+      "source_dataset_id": "osm_road_corridors_v1",
+      "eligibility": "Contextual only",
+      "reason": "Centerline distance != ramp access; motorway/trunk semantic swap in DB; ambiguous externalities."
+    },
+    {
+      "indicator_id": "IND-TRN-04",
+      "name": "Transit Band Counts (3/5 km) & Nearest Distances",
+      "domain": "Operational Transit",
+      "source_dataset_id": "osm_transit_stations_v1",
+      "eligibility": "Not currently eligible",
+      "reason": "Correlated overlapping metrics retired from scoring weights in favor of IND-TRN-01 and IND-TRN-02."
+    },
+    {
+      "indicator_id": "IND-WAT-01",
+      "name": "Locality Water Supply Reliability",
+      "domain": "Water Availability",
+      "source_dataset_id": null,
+      "eligibility": "Planned but unavailable",
+      "missingness_state": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "indicator_id": "IND-PWR-01",
+      "name": "Locality Power Supply Reliability",
+      "domain": "Power Reliability",
+      "source_dataset_id": null,
+      "eligibility": "Planned but unavailable",
+      "missingness_state": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "indicator_id": "IND-CRM-01",
+      "name": "Ghaziabad District & Metro City Crime Statistics",
+      "domain": "Safety / Crime",
+      "source_dataset_id": "crime_ghaziabad_historical_v1",
+      "eligibility": "Contextual only"
+    },
+    {
+      "indicator_id": "IND-FUT-01",
+      "name": "Proposed Metro Extensions (INFRA-08, INFRA-09)",
+      "domain": "Future Infrastructure Potential",
+      "source_dataset_id": "official_infra_register_v1",
+      "eligibility": "Contextual only",
+      "current_quality_eligibility": "Not currently eligible",
+      "future_assessment_status": "SUPPRESSED_PENDING_DPR_GEOMETRY"
+    },
+    {
+      "indicator_id": "IND-PRC-01",
+      "name": "Locality Quarterly Asking Prices (99acres)",
+      "domain": "Real Estate",
+      "source_dataset_id": "99acres_asking_prices_v1",
+      "eligibility": "Not currently eligible",
+      "missingness_state": "RESTRICTED_PUBLICATION"
+    },
+    {
+      "indicator_id": "IND-PRC-02",
+      "name": "City Housing Price Indices (NHB RESIDEX, RBI HPI)",
+      "domain": "Real Estate",
+      "source_dataset_id": "nhb_residex_ghaziabad_v1",
+      "eligibility": "Contextual only"
+    },
+    {
+      "indicator_id": "IND-PRC-03",
+      "name": "Ghaziabad SRO Circle Rates",
+      "domain": "Real Estate",
+      "source_dataset_id": "up_circle_rates_ghaziabad_v1",
+      "eligibility": "Planned but unavailable",
+      "missingness_state": "NOT_YET_COLLECTED"
+    }
+  ]
+}

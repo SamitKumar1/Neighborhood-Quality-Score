@@ -426,3 +426,230 @@ export interface HealthResponse {
   status: string;
   service?: string;
 }
+
+export interface IndicatorCalculationResult {
+  indicator_id: string;
+  name: string;
+  domain_id: string;
+  available: boolean;
+  raw_measurement?: number | null;
+  unit: string;
+  observation_period: string;
+  source_dataset_id: string;
+  geographic_resolution: string;
+  normalized_value?: number | null;
+  base_weight: number;
+  effective_weight: number;
+  weighted_contribution?: number | null;
+  validation_status: 'valid' | 'valid_with_limitations' | 'suppressed' | 'unavailable';
+  missingness_status?: string | null;
+  confidence_tier: string;
+  limitations: string[];
+  intermediate_details: Record<string, unknown>;
+}
+
+export interface DomainScoreResult {
+  domain_id: string;
+  domain_name: string;
+  available: boolean;
+  is_mandatory: boolean;
+  raw_score?: number | null;
+  rounded_score?: number | null;
+  base_weight: number;
+  effective_weight: number;
+  weighted_contribution?: number | null;
+  renormalized: boolean;
+  validation_status: 'valid' | 'valid_with_limitations' | 'suppressed';
+  missingness_status?: string | null;
+  indicators: IndicatorCalculationResult[];
+  limitations: string[];
+}
+
+export interface CoverageEvaluation {
+  available_domain_count: number;
+  total_v1_domains: number;
+  domain_coverage_pct: number;
+  available_indicator_count: number;
+  total_v1_indicators: number;
+  indicator_coverage_pct: number;
+  mandatory_domains_passed: boolean;
+  missing_mandatory_domains: string[];
+  missing_non_mandatory_domains: string[];
+  renormalization_applied: boolean;
+  renormalization_note?: string | null;
+}
+
+export interface SuppressionDecision {
+  publication_state:
+    | 'SCORE_AVAILABLE'
+    | 'SCORE_AVAILABLE_WITH_LIMITATIONS'
+    | 'SCORE_SUPPRESSED'
+    | 'INSUFFICIENT_EVIDENCE';
+  score_suppressed: boolean;
+  band_only: boolean;
+  reasons: string[];
+  limitations: string[];
+}
+
+export interface ScenarioScoreResult {
+  scenario_id: string;
+  scenario_name: string;
+  overall_score?: number | null;
+  rounded_score?: number | null;
+  domain_scores: Record<string, number | null>;
+}
+
+export interface ScoringExplanation {
+  summary: string;
+  strongest_domain?: string | null;
+  weakest_domain?: string | null;
+  aqi_seasonal_profile?: Record<string, unknown> | null;
+  sensitivity_summary: string;
+  mandatory_scope_disclosure: string;
+  key_limitations: string[];
+  excluded_domains: Record<string, string>;
+}
+
+export interface LocalityScoreResult {
+  locality_code: string;
+  locality_name: string;
+  coordinate_confidence: string;
+  geographic_reference: Record<string, unknown>;
+  methodology_version: string;
+  weight_label: string;
+  display_label: string;
+  score_as_of_date: string;
+  calculated_at: string;
+  publication_state:
+    | 'SCORE_AVAILABLE'
+    | 'SCORE_AVAILABLE_WITH_LIMITATIONS'
+    | 'SCORE_SUPPRESSED'
+    | 'INSUFFICIENT_EVIDENCE';
+  central_score?: number | null;
+  central_score_exact?: number | null;
+  sensitivity_min?: number | null;
+  sensitivity_max?: number | null;
+  sensitivity_spread?: number | null;
+  sensitivity_range_label: string;
+  score_tier?: string | null;
+  band_only: boolean;
+  coverage: CoverageEvaluation;
+  suppression: SuppressionDecision;
+  domains: DomainScoreResult[];
+  scenarios: ScenarioScoreResult[];
+  explanation: ScoringExplanation;
+  excluded_domains_status: Record<string, Record<string, string>>;
+}
+
+export interface LocalitySensitivitySummary {
+  locality_code: string;
+  locality_name: string;
+  reference_score: number;
+  approved_s0_s4_min: number;
+  approved_s0_s4_max: number;
+  extended_min: number;
+  extended_max: number;
+  extended_spread: number;
+  rank_at_s0: number;
+  rank_min: number;
+  rank_max: number;
+  rank_frequencies: Record<string, number>;
+  renormalized_drop_scores: Record<string, number | null>;
+}
+
+export interface SensitivitySuiteReport {
+  methodology_version: string;
+  scenario_count: number;
+  scenarios_tested: Array<Record<string, unknown>>;
+  localities: LocalitySensitivitySummary[];
+  ranking_stability_notes: string[];
+  largest_weight_drivers: string[];
+}
+
+export interface GeographicUncertaintySummary {
+  locality_code: string;
+  locality_name: string;
+  coordinate_confidence: string;
+  uncertainty_radius_km: number;
+  radius_justification: string;
+  repetitions: number;
+  seed: number;
+  unperturbed_score_exact: number;
+  unperturbed_score_rounded: number;
+  score_min: number;
+  score_max: number;
+  score_median: number;
+  score_iqr: number;
+  score_spread: number;
+  indicator_distributions: Record<string, Record<string, number>>;
+  rank_frequencies: Record<string, number>;
+  publication_implication: string;
+}
+
+export interface FutureInfrastructureLocalityEndpointResponse {
+  locality_code: string;
+  locality_name: string;
+  coordinate_confidence: string;
+  methodology_version: string;
+  assessment_type: 'categorical' | 'numeric';
+  numerical_score?: number | null;
+  numerical_score_suppressed: boolean;
+  categorical_status: string;
+  secondary_categories: string[];
+  data_sufficiency_gate: {
+    min_unique_future_projects_required: number;
+    min_eligible_associations_per_locality_required: number;
+    gate_passed: boolean;
+    numerical_score_allowed: boolean;
+    assessment_mode: string;
+    failure_reasons: string[];
+  };
+  project_inventory_coverage: {
+    total_unique_future_projects: number;
+    operational_excluded_count: number;
+    proposed_projects: number;
+    approved_projects: number;
+    under_construction_projects: number;
+    valid_project_geometries: number;
+  };
+  locality_association_count: number;
+  eligible_distance_backed_count: number;
+  disclosures: string[];
+  reason: string;
+}
+
+export interface ScoringMethodologyResponse {
+  spec_version: string;
+  methodology_version: string;
+  status: string;
+  frozen_date: string;
+  score_as_of_date: string;
+  weight_label: string;
+  weight_basis: string;
+  assessments: {
+    current_quality: {
+      display_label: string;
+      required_scope_disclosure: string;
+      included_domains: string[];
+      excluded_unavailable_domains: string[];
+    };
+  };
+  hierarchy_and_weights: {
+    domains: Array<{
+      domain_id: string;
+      name: string;
+      weight: number;
+      indicators: Array<{
+        indicator_id: string;
+        intra_domain_weight: number;
+        effective_weight: number;
+      }>;
+    }>;
+  };
+  missingness_and_coverage_policy: {
+    mandatory_domains: string[];
+    minimum_domain_coverage_count: number;
+    total_v1_domains: number;
+    minimum_domain_coverage_pct: number;
+  };
+}

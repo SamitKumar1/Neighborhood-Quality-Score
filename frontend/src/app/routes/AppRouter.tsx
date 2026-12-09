@@ -49,6 +49,11 @@ const LocalityReportPage = lazy(() =>
     default: m.LocalityReportPage,
   })),
 );
+const ScoringDiagnosticsPage = lazy(() =>
+  import('../../features/scoring/ScoringDiagnosticsPage').then((m) => ({
+    default: m.ScoringDiagnosticsPage,
+  })),
+);
 
 export const AppRouter: React.FC = () => (
   <Suspense fallback={<LoadingState message="Loading module…" />}>
@@ -61,6 +66,7 @@ export const AppRouter: React.FC = () => (
         <Route path="future-infrastructure" element={<FutureInfrastructurePage />} />
         <Route path="real-estate" element={<RealEstatePage />} />
         <Route path="compare" element={<ComparisonPage />} />
+        <Route path="scoring" element={<ScoringDiagnosticsPage />} />
         <Route path="methodology" element={<MethodologyPage />} />
         <Route path="sources" element={<SourcesPage />} />
         <Route

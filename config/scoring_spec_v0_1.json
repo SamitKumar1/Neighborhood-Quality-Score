@@ -1,0 +1,439 @@
+{
+  "spec_version": "0.1.0",
+  "methodology_version": "v0.1-frozen",
+  "status": "FROZEN_FOR_V1_IMPLEMENTATION",
+  "frozen_date": "2026-12-10",
+  "score_as_of_date": "2026-12-01",
+  "weight_label": "V1 survey/literature-informed weights",
+  "weight_basis": "option_2_literature_informed_priors",
+  "prohibited_weight_labels": [
+    "expert_validated",
+    "statistically_representative",
+    "scientifically_proven",
+    "universally_applicable"
+  ],
+  "assessments": {
+    "current_quality": {
+      "display_label": "Current Neighbourhood Quality Score — V1: Air Quality, Green Environment, Education, Healthcare and Operational Transit",
+      "required_scope_disclosure": "Water availability and power reliability are not included in the V1 score because validated locality-level data and methodology are not yet available.",
+      "included_domains": ["air_quality", "operational_transit", "healthcare", "education", "green_environment"],
+      "excluded_unavailable_domains": ["water_availability", "power_reliability"],
+      "contextual_only_domains": ["crime", "market_benchmarks"],
+      "prohibited_inputs": ["property_prices", "asking_prices", "market_benchmarks", "circle_rates", "crime_district_aggregates", "proposed_infrastructure"]
+    },
+    "future_infrastructure": {
+      "display_label": "Future Infrastructure Potential — V1 Pipeline Context",
+      "independent_from_current_quality": true,
+      "numerical_score_status": "SUPPRESSED",
+      "suppression_reason": "INFRA-08 and INFRA-09 remain Proposed without DPR sanction, verified GIS corridor geometry, or locality distances."
+    }
+  },
+  "missingness_and_coverage_policy": {
+    "zero_imputation_prohibited": true,
+    "missingness_categories": [
+      "NO_OBSERVATIONS",
+      "SOURCE_UNAVAILABLE",
+      "INSUFFICIENT_COVERAGE",
+      "UNCERTAIN_GEOGRAPHIC_REFERENCE",
+      "NOT_YET_COLLECTED",
+      "NOT_APPLICABLE",
+      "RESTRICTED_PUBLICATION",
+      "INVALID_OBSERVATION"
+    ],
+    "mandatory_domains": ["air_quality", "green_environment"],
+    "minimum_domain_coverage_count": 4,
+    "total_v1_domains": 5,
+    "minimum_domain_coverage_pct": 80.0,
+    "minimum_indicator_coverage_count": 5,
+    "total_v1_indicators": 7,
+    "domain_rules": {
+      "air_quality": {
+        "mandatory_indicators": ["IND-AQI-01"],
+        "min_seasonal_days_pct": 75.0,
+        "required_seasons": ["DJF", "MAM", "JJAS", "ON"],
+        "max_station_distance_km_full": 5.0,
+        "max_station_distance_km_limited": 10.0,
+        "window_start": "2025-12-01",
+        "window_end": "2026-11-30"
+      },
+      "green_environment": {
+        "mandatory_indicators": ["IND-GRN-01"],
+        "min_valid_pixel_pct": 85.0,
+        "max_cloud_pct": 15.0,
+        "required_season_window": "post_monsoon_oct15_nov30",
+        "required_season_tags": ["latest_post_monsoon"],
+        "min_processing_baseline": 4.0
+      },
+      "education": {
+        "mandatory_indicators": ["IND-EDU-01"],
+        "requires_valid_locality_coordinate": true
+      },
+      "healthcare": {
+        "mandatory_indicators": ["IND-HC-01"],
+        "optional_indicators": ["IND-HC-02"],
+        "requires_valid_locality_coordinate": true,
+        "fallback_weights_if_clinic_missing": {"IND-HC-01": 1.0}
+      },
+      "operational_transit": {
+        "mandatory_indicators": ["IND-TRN-01"],
+        "optional_indicators": ["IND-TRN-02"],
+        "requires_valid_locality_coordinate": true,
+        "fallback_weights_if_rrts_missing": {"IND-TRN-01": 1.0}
+      }
+    },
+    "renormalization_policy": {
+      "structural_exclusions_renormalized": false,
+      "water_and_power_denominator_weight": 0.0,
+      "allow_renormalization_across_missing_mandatory_domains": false,
+      "allow_renormalization_for_single_non_mandatory_domain": true,
+      "max_missing_non_mandatory_domains": 1,
+      "requires_limitation_disclosure": true,
+      "semantic_shift_note": "Proportional renormalization increases effective weights of remaining domains (e.g., omitting a 0.15 domain scales remaining weights by 1/0.85 = 1.1765x), converting the result from a 5-domain composite into a 4-domain proxy."
+    }
+  },
+  "indicators": {
+    "IND-AQI-01": {
+      "indicator_id": "IND-AQI-01",
+      "name": "CPCB 5-Pollutant Daily AQI",
+      "domain_id": "air_quality",
+      "eligibility": "Eligible with documented limitations",
+      "source_dataset_id": "cpcb_historical_24h_v1",
+      "unit": "AQI (0-500 scale)",
+      "pollutant_units": {"PM2.5": "µg/m³", "PM10": "µg/m³", "NO2": "µg/m³", "SO2": "µg/m³", "NH3": "µg/m³"},
+      "direction": "lower_is_better",
+      "weight": 0.25,
+      "intra_domain_weight": 1.0,
+      "included_pollutants": ["PM2.5", "PM10", "NO2", "SO2", "NH3"],
+      "excluded_pollutants": ["CO", "O3", "PB"],
+      "averaging_period": "24H",
+      "normalization": {
+        "method": "cpcb_naqi_piecewise_inverted",
+        "severe_cap": 500.0,
+        "score_breakpoints": [
+          {"aqi": 0.0, "score": 100.0},
+          {"aqi": 50.0, "score": 85.0},
+          {"aqi": 100.0, "score": 70.0},
+          {"aqi": 200.0, "score": 45.0},
+          {"aqi": 300.0, "score": 20.0},
+          {"aqi": 400.0, "score": 5.0},
+          {"aqi": 500.0, "score": 0.0}
+        ],
+        "pollutant_breakpoints": {
+          "PM2.5": [[0, 30, 0, 50], [30, 60, 50, 100], [60, 90, 100, 200], [90, 120, 200, 300], [120, 250, 300, 400], [250, 500, 400, 500]],
+          "PM10":  [[0, 50, 0, 50], [50, 100, 50, 100], [100, 250, 100, 200], [250, 350, 200, 300], [350, 430, 300, 400], [430, 600, 400, 500]],
+          "NO2":   [[0, 40, 0, 50], [40, 80, 50, 100], [80, 180, 100, 200], [180, 280, 200, 300], [280, 400, 300, 400], [400, 800, 400, 500]],
+          "SO2":   [[0, 40, 0, 50], [40, 80, 50, 100], [80, 380, 100, 200], [380, 800, 200, 300], [800, 1600, 300, 400], [1600, 3200, 400, 500]],
+          "NH3":   [[0, 200, 0, 50], [200, 400, 50, 100], [400, 800, 100, 200], [800, 1200, 200, 300], [1200, 1800, 300, 400], [1800, 3600, 400, 500]]
+        }
+      },
+      "temporal_rules": {
+        "method": "equal_4_season_mean",
+        "window_start": "2025-12-01",
+        "window_end": "2026-11-30",
+        "seasons": {
+          "DJF": [12, 1, 2],
+          "MAM": [3, 4, 5],
+          "JJAS": [6, 7, 8, 9],
+          "ON": [10, 11]
+        },
+        "min_seasonal_coverage_pct": 75.0,
+        "min_pollutants_per_day": 3,
+        "requires_particulate": true
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 90,
+        "max_age_days_conditional": 180
+      }
+    },
+    "IND-GRN-01": {
+      "indicator_id": "IND-GRN-01",
+      "name": "Sentinel-2 Vegetated Cover Fraction (NDVI > 0.20)",
+      "domain_id": "green_environment",
+      "eligibility": "Eligible with documented limitations",
+      "source_dataset_id": "sentinel2_ndvi_v1",
+      "unit": "% vegetated pixels (NDVI > 0.20, 1.5km buffer)",
+      "direction": "higher_is_better",
+      "weight": 0.15,
+      "intra_domain_weight": 1.0,
+      "normalization": {
+        "method": "linear_capped_absolute",
+        "metric": "veg_pct_gt_0_20",
+        "min_pct": 0.0,
+        "max_pct": 60.0
+      },
+      "temporal_rules": {
+        "season_window_months": [10, 11],
+        "season_window_label": "post_monsoon_oct15_nov30",
+        "required_season_tag": "latest_post_monsoon",
+        "min_processing_baseline": 4.0,
+        "max_cloud_pct": 15.0
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 427,
+        "max_age_days_conditional": 548
+      }
+    },
+    "IND-EDU-01": {
+      "indicator_id": "IND-EDU-01",
+      "name": "School Distance-Decay Accessibility",
+      "domain_id": "education",
+      "eligibility": "Eligible with documented limitations",
+      "source_dataset_id": "osm_education_v1",
+      "target_entity_type": "education_facility",
+      "facility_filter": {"facility_type": "school"},
+      "unit": "decay index (km geodesic)",
+      "direction": "higher_is_better",
+      "weight": 0.15,
+      "intra_domain_weight": 1.0,
+      "normalization": {
+        "method": "exponential_decay_hyperbolic",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 1.5,
+        "r_max_km": 5.0,
+        "A50": 5.0
+      },
+      "temporal_rules": {
+        "method": "latest_verified_snapshot"
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 365,
+        "max_age_days_conditional": 730
+      }
+    },
+    "IND-HC-01": {
+      "indicator_id": "IND-HC-01",
+      "name": "Hospital Distance-Decay Accessibility",
+      "domain_id": "healthcare",
+      "eligibility": "Eligible with documented limitations",
+      "source_dataset_id": "osm_healthcare_v1",
+      "target_entity_type": "healthcare_facility",
+      "facility_filter": {"facility_category": "hospital"},
+      "unit": "decay index (km geodesic)",
+      "direction": "higher_is_better",
+      "weight": 0.13,
+      "intra_domain_weight": 0.65,
+      "normalization": {
+        "method": "exponential_decay_hyperbolic",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 2.5,
+        "r_max_km": 5.0,
+        "A50": 10.0
+      },
+      "temporal_rules": {
+        "method": "latest_verified_snapshot"
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 365,
+        "max_age_days_conditional": 730
+      }
+    },
+    "IND-HC-02": {
+      "indicator_id": "IND-HC-02",
+      "name": "Clinic Distance-Decay Accessibility",
+      "domain_id": "healthcare",
+      "eligibility": "Eligible with documented limitations",
+      "source_dataset_id": "osm_healthcare_v1",
+      "target_entity_type": "healthcare_facility",
+      "facility_filter": {"facility_category": "clinic"},
+      "unit": "decay index (km geodesic)",
+      "direction": "higher_is_better",
+      "weight": 0.07,
+      "intra_domain_weight": 0.35,
+      "normalization": {
+        "method": "exponential_decay_hyperbolic",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 1.5,
+        "r_max_km": 5.0,
+        "A50": 3.0
+      },
+      "temporal_rules": {
+        "method": "latest_verified_snapshot"
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 365,
+        "max_age_days_conditional": 730
+      }
+    },
+    "IND-TRN-01": {
+      "indicator_id": "IND-TRN-01",
+      "name": "Operational Metro Station Accessibility",
+      "domain_id": "operational_transit",
+      "eligibility": "Eligible for V1 scoring",
+      "source_dataset_id": "osm_transit_stations_v1",
+      "target_entity_type": "transit_infrastructure",
+      "facility_filter": {"infra_type": "metro_station", "operational_status": ["operational", "completed"]},
+      "unit": "decay index (km geodesic)",
+      "direction": "higher_is_better",
+      "weight": 0.1625,
+      "intra_domain_weight": 0.65,
+      "normalization": {
+        "method": "exponential_decay_hyperbolic",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 1.5,
+        "r_max_km": 10.0,
+        "A50": 1.5
+      },
+      "temporal_rules": {
+        "method": "operational_date_gated_snapshot"
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 365,
+        "max_age_days_conditional": 730
+      }
+    },
+    "IND-TRN-02": {
+      "indicator_id": "IND-TRN-02",
+      "name": "Operational RRTS (Namo Bharat) Station Accessibility",
+      "domain_id": "operational_transit",
+      "eligibility": "Eligible for V1 scoring",
+      "source_dataset_id": "osm_transit_stations_v1",
+      "target_entity_type": "transit_infrastructure",
+      "facility_filter": {"infra_type": "rrts_station", "operational_status": ["operational", "completed"]},
+      "unit": "decay index (km geodesic)",
+      "direction": "higher_is_better",
+      "weight": 0.0875,
+      "intra_domain_weight": 0.35,
+      "normalization": {
+        "method": "exponential_decay_hyperbolic",
+        "distance_method": "wgs84_geodesic",
+        "weight_w": 1.0,
+        "d0_km": 2.5,
+        "r_max_km": 10.0,
+        "A50": 0.5
+      },
+      "temporal_rules": {
+        "method": "operational_date_gated_snapshot"
+      },
+      "staleness_limits": {
+        "max_age_days_eligible": 365,
+        "max_age_days_conditional": 730
+      }
+    }
+  },
+  "excluded_and_contextual_indicators": {
+    "IND-WAT-01": {"name": "Water Availability", "domain_id": "water_availability", "eligibility": "Planned but unavailable", "missingness_state": "SOURCE_UNAVAILABLE"},
+    "IND-PWR-01": {"name": "Power Reliability", "domain_id": "power_reliability", "eligibility": "Planned but unavailable", "missingness_state": "SOURCE_UNAVAILABLE"},
+    "IND-CRM-01": {"name": "District & Metro City Crime", "domain_id": "crime", "eligibility": "Contextual only", "missingness_state": "NOT_APPLICABLE"},
+    "IND-FUT-01": {"name": "Proposed Metro Extensions (INFRA-08, INFRA-09)", "domain_id": "future_infrastructure", "eligibility": "Not currently eligible", "missingness_state": "NOT_APPLICABLE"},
+    "IND-PRC-01": {"name": "99acres Locality Asking Prices", "domain_id": "real_estate", "eligibility": "Not currently eligible", "missingness_state": "RESTRICTED_PUBLICATION"}
+  },
+  "hierarchy_and_weights": {
+    "domains": [
+      {
+        "domain_id": "air_quality",
+        "name": "Air Quality",
+        "weight": 0.25,
+        "indicators": [
+          {"indicator_id": "IND-AQI-01", "intra_domain_weight": 1.0, "effective_weight": 0.25}
+        ]
+      },
+      {
+        "domain_id": "operational_transit",
+        "name": "Operational Transit",
+        "weight": 0.25,
+        "indicators": [
+          {"indicator_id": "IND-TRN-01", "intra_domain_weight": 0.65, "effective_weight": 0.1625},
+          {"indicator_id": "IND-TRN-02", "intra_domain_weight": 0.35, "effective_weight": 0.0875}
+        ]
+      },
+      {
+        "domain_id": "healthcare",
+        "name": "Healthcare Accessibility",
+        "weight": 0.20,
+        "indicators": [
+          {"indicator_id": "IND-HC-01", "intra_domain_weight": 0.65, "effective_weight": 0.13},
+          {"indicator_id": "IND-HC-02", "intra_domain_weight": 0.35, "effective_weight": 0.07}
+        ]
+      },
+      {
+        "domain_id": "education",
+        "name": "Education Accessibility",
+        "weight": 0.15,
+        "indicators": [
+          {"indicator_id": "IND-EDU-01", "intra_domain_weight": 1.0, "effective_weight": 0.15}
+        ]
+      },
+      {
+        "domain_id": "green_environment",
+        "name": "Green Environment",
+        "weight": 0.15,
+        "indicators": [
+          {"indicator_id": "IND-GRN-01", "intra_domain_weight": 1.0, "effective_weight": 0.15}
+        ]
+      }
+    ]
+  },
+  "sensitivity_scenarios": {
+    "range_label": "Scenario sensitivity range across approved alternative weighting, decay, and spatial-proxy assumptions (not a statistical confidence interval)",
+    "max_central_spread_before_band_only": 15,
+    "scenarios": [
+      {
+        "id": "S0",
+        "name": "V0.1 Central Reference",
+        "weights": {"air_quality": 0.25, "operational_transit": 0.25, "healthcare": 0.20, "education": 0.15, "green_environment": 0.15},
+        "decay_scale": 1.0,
+        "aqi_normalization": "cpcb_naqi_piecewise_inverted",
+        "ndvi_max_pct": 60.0,
+        "station_mode": "nearest",
+        "low_coord_distance_jitter_km": 0.0
+      },
+      {
+        "id": "S1",
+        "name": "Equal Domain Weights",
+        "weights": {"air_quality": 0.20, "operational_transit": 0.20, "healthcare": 0.20, "education": 0.20, "green_environment": 0.20},
+        "decay_scale": 1.0,
+        "aqi_normalization": "cpcb_naqi_piecewise_inverted",
+        "ndvi_max_pct": 60.0,
+        "station_mode": "nearest",
+        "low_coord_distance_jitter_km": 0.0
+      },
+      {
+        "id": "S2",
+        "name": "Environment-Tilted + Linear AQI",
+        "weights": {"air_quality": 0.30, "operational_transit": 0.20, "healthcare": 0.15, "education": 0.15, "green_environment": 0.20},
+        "decay_scale": 1.0,
+        "aqi_normalization": "linear_500",
+        "ndvi_max_pct": 60.0,
+        "station_mode": "nearest",
+        "low_coord_distance_jitter_km": 0.0
+      },
+      {
+        "id": "S3",
+        "name": "Accessibility-Tilted + Wider Catchment",
+        "weights": {"air_quality": 0.15, "operational_transit": 0.30, "healthcare": 0.25, "education": 0.20, "green_environment": 0.10},
+        "decay_scale": 1.2,
+        "aqi_normalization": "cpcb_naqi_piecewise_inverted",
+        "ndvi_max_pct": 55.0,
+        "station_mode": "nearest",
+        "low_coord_distance_jitter_km": 0.0
+      },
+      {
+        "id": "S4",
+        "name": "Spatial & Station Proxy Perturbation",
+        "weights": {"air_quality": 0.25, "operational_transit": 0.25, "healthcare": 0.20, "education": 0.15, "green_environment": 0.15},
+        "decay_scale": 0.85,
+        "aqi_normalization": "cpcb_naqi_piecewise_inverted",
+        "ndvi_max_pct": 60.0,
+        "station_mode": "second_nearest",
+        "low_coord_distance_jitter_km": 0.5
+      }
+    ]
+  },
+  "score_tiers": [
+    {"tier": "High", "min_score": 80, "max_score": 100},
+    {"tier": "Strong", "min_score": 65, "max_score": 79},
+    {"tier": "Moderate", "min_score": 50, "max_score": 64},
+    {"tier": "Developing", "min_score": 30, "max_score": 49},
+    {"tier": "Poor", "min_score": 0, "max_score": 29}
+  ],
+  "publication_states": [
+    "SCORE_AVAILABLE",
+    "SCORE_AVAILABLE_WITH_LIMITATIONS",
+    "SCORE_SUPPRESSED",
+    "INSUFFICIENT_EVIDENCE"
+  ]
+}

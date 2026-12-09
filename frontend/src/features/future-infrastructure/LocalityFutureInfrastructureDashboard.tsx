@@ -33,6 +33,10 @@ export const LocalityFutureInfrastructureDashboard: React.FC<
     (signal) => apiClient.getLocalityFutureInfrastructure(localityCode, signal),
     [localityCode],
   );
+  const assessmentQ = useApiQuery(
+    (signal) => apiClient.getFutureInfrastructureAssessment(localityCode, signal),
+    [localityCode],
+  );
 
   const datasetCodes = useMemo(() => {
     if (!data) return [];
@@ -77,6 +81,26 @@ export const LocalityFutureInfrastructureDashboard: React.FC<
           'No numerical Future Infrastructure Score is computed. Proximity or project association does not assume guaranteed locality benefit.',
         ]}
       />
+
+      {assessmentQ.data && (
+        <Card
+          title="Future Infrastructure Assessment Status (Categorical)"
+          subtitle={`Assessment type: ${assessmentQ.data.assessment_type.toUpperCase()} • Methodology ${assessmentQ.data.methodology_version}`}
+          action={<Badge tone="medium">Gate Failed — Numerical Score Suppressed</Badge>}
+        >
+          <div className="space-y-2 text-xs text-slate-700">
+            <p className="font-semibold text-slate-900">
+              {assessmentQ.data.categorical_status}
+            </p>
+            <p className="text-slate-600">{assessmentQ.data.reason}</p>
+            <p className="text-[11px] text-slate-500">
+              Inventory coverage: {assessmentQ.data.project_inventory_coverage.total_unique_future_projects} unique proposed projects (
+              {assessmentQ.data.project_inventory_coverage.operational_excluded_count} operational excluded;{' '}
+              {assessmentQ.data.project_inventory_coverage.valid_project_geometries} verified GIS geometries).
+            </p>
+          </div>
+        </Card>
+      )}
 
       {data.projects.length > 0 ? (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">

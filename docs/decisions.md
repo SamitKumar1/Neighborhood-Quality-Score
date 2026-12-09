@@ -4,7 +4,7 @@ Use the requested fields for each major decision. “Pending” means the decisi
 
 ## Open decisions
 
-- Finalize numerical indicator weights and normalization curves before Phase 3 scoring engine implementation.
+- Ratify the frozen `V0.1` scoring methodology (`docs/phase5_methodology.md`, `config/scoring_spec_v0_1.json`) via Developer 1 and Developer 2 joint sign-off before Phase 5.3+ scoring implementation.
 - Resolve `99acres` commercial display/redistribution licensing (`Not verified`) or replace with an authorized data source before public launch.
 - Confirm frontend package manager and backend migration workflow.
 - Acquire official GDA/GNN municipal ward polygons (especially to replace Mohan Nagar's `LOW`-confidence metro-station proxy).
@@ -375,3 +375,152 @@ Joint review by Developer 1 and Developer 2 before any Task 3.7+ public property
 
 **Date:**
 2026-12-09
+
+---
+
+### Phase 5.1 — Indicator Eligibility, Normalization Anchors, and Temporal Rules
+
+**Status:**
+Proposed for Phase 5.2 Sign-Off (`docs/phase5_methodology.md`, `config/indicator_eligibility_v1.json`)
+
+**Decision:**
+Lock the V1 Task 5.1 indicator eligibility and anchor design prior to any scoring implementation:
+1. **Two Independent Assessments & Price Exclusion:** *Current Neighbourhood Quality* and *Future Infrastructure Potential* remain strictly separate. Property prices (`99acres`), indices (`NHB RESIDEX`, `RBI HPI`), and circle rates are banned from scoring inputs.
+2. **Current Quality Scored Indicator Set (`7` scored indicators across `5` domains):**
+   - **Air Quality:** `IND-AQI-01` (CPCB 5-pollutant 24H proxy: `PM2.5`, `PM10`, `NO2`, `SO2`, `NH3`; `CO`/`O3` 24H & `Pb` excluded; official CPCB `0–500` breakpoint scale piecewise-inverted; equal-weight 4-season aggregation over `2025-12-01`–`2026-11-30` with `>= 75%` seasonal coverage requirement and mandatory seasonal profile disclosure).
+   - **Education Accessibility:** `IND-EDU-01` (`school` only, exponential distance-decay $d_0 = 1.5\text{ km}$, $R_{\max} = 5.0\text{ km}$, hyperbolic half-saturation $A_{50} = 5.0$; `college`/`university` contextual; `kindergarten` and `1/3/5 km` band counts excluded).
+   - **Healthcare Accessibility:** `IND-HC-01` (`hospital`, $d_0 = 2.5\text{ km}$, $R_{\max} = 5.0\text{ km}$, $A_{50} = 10.0$) and `IND-HC-02` (`clinic`, $d_0 = 1.5\text{ km}$, $R_{\max} = 5.0\text{ km}$, $A_{50} = 3.0$) kept strictly separate; `pharmacy` and `1/3/5 km` band counts excluded; `doctors`/`centre`/`dentist`/`diagnostic_laboratory` contextual.
+   - **Green Environment:** `IND-GRN-01` (Sentinel-2 L2A `veg_pct_gt_0_20` in `1.5 km` buffer under fixed post-monsoon `PB >= 4.00` window `2026-11-29`, linear `[0%, 60%]` absolute anchor). `mean_ndvi` and `dense_veg_pct_gt_0_30` ($r \ge 0.993$) and OSM `green_spaces` (`area_sqm` `0/565` in DB, pocket-park fragmentation bias) remain `Contextual only`.
+   - **Operational Transit:** `IND-TRN-01` (Operational Metro `INFRA-01..03`, $d_0 = 1.5\text{ km}$, $R_{\max} = 10.0\text{ km}$, $A_{50} = 1.5$) and `IND-TRN-02` (Operational RRTS `INFRA-04..05`, $d_0 = 2.5\text{ km}$, $R_{\max} = 10.0\text{ km}$, $A_{50} = 0.5$); road corridors (`IND-TRN-03`) remain `Contextual only` (also noting `transit.py` `motorway`/`trunk` semantic swap).
+3. **Excluded / Unavailable & Suppressed Scores:** `Water Availability` (`IND-WAT-01`) and `Power Reliability` (`IND-PWR-01`) remain `Planned but unavailable` (`UNAVAILABLE`, Phase 4 placeholders preserved). `Future Infrastructure Potential` (`INFRA-08`, `INFRA-09`) has its V1 numerical score **suppressed** (`SUPPRESSED_INSUFFICIENT_GEOMETRY`) until DPR alignment and verified corridor coordinates are sanctioned.
+4. **Common `score_as_of_date` & Missingness:** Baseline `score_as_of_date` set to `2026-12-01` with explicit staleness windows and the 8-state missingness taxonomy (`NO_OBSERVATIONS`, `SOURCE_UNAVAILABLE`, `INSUFFICIENT_COVERAGE`, `UNCERTAIN_GEOGRAPHIC_REFERENCE`, `NOT_YET_COLLECTED`, `NOT_APPLICABLE`, `RESTRICTED_PUBLICATION`, `INVALID_OBSERVATION`).
+
+**Reason:**
+Prevents 5-locality min-max distortion, seasonal AQI masking, overlapping distance-band double-counting, unverified OSM/district cross-source merging, and fabricated scores for unmeasured domains.
+
+**Alternatives considered:**
+Min-max normalizing AQI/NDVI/facilities across the 5 pilot localities, weighting `1/3/5 km` counts jointly, using unqualified annual AQI means, or scoring `INFRA-08`/`09` without corridor geometry. All rejected.
+
+**Limitations:**
+Official ward polygons remain absent (`Mohan Nagar` `Low` proxy); OSM school/hospital completeness cannot be fully validated against non-geocoded Samagra Shiksha UP (`0` verified matches) or Ayushman Bharat PDF (`~11/21` spot-checked pilot hospitals absent/unmatched); `Pratap Vihar` AQI station gap (`5.055 km`) requires sensitivity disclosure.
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 review (Task 5.1 Gate).
+
+**Date:**
+2026-12-10
+
+---
+
+### Phase 5.2 — V0.1 Methodology Freeze (Missingness-First, Weighting, Sensitivity Range, and Publication)
+
+**Status:**
+`V0.1` Frozen Specification (Pending Final Developer 1 & Developer 2 Ratification in Workshop Sign-Off; `docs/phase5_methodology.md`, `config/scoring_spec_v0_1.json`)
+
+**Decision:**
+Freeze the `V0.1` Current Neighbourhood Quality and Future Infrastructure Potential methodology across all 11 governance dimensions:
+1. **Missingness & Coverage Fixed Before Weights:** Mandatory domains are `Air Quality` (`IND-AQI-01`) and `Green Environment` (`IND-GRN-01`); overall scoring requires both mandatory domains plus `>= 4 of 5` V1 domains (`>= 80%`) and `>= 5 of 7` eligible indicators (`>= 71%`). `Water` and `Power` carry `0` weight in the V1 denominator (never renormalized per locality). Proportional weight renormalization is forbidden if a mandatory domain fails and permitted only when at most `1` non-mandatory domain (`Education`, `Healthcare`, or `Operational Transit`) is missing, with mandatory `SCORE_AVAILABLE_WITH_LIMITATIONS` disclosure explaining the shifted effective weights.
+2. **Weighting Basis & Mandatory Label:** Adopt Option 2 (**Literature-Informed Priors**: MoHUA *Ease of Living Index*, MoHUA *URDPFI Guidelines* / NCRPB, WHO *AQG 2021* & *Urban Green Spaces Brief*, TOD / Hansen gravity decay; `docs/phase5_literature_and_survey_notes.md`) rather than fabricating uncollected survey data. Frozen domain weights: `Air Quality` (`0.25`), `Operational Transit` (`0.25`: Metro `0.65`, RRTS `0.35`), `Healthcare` (`0.20`: Hospital `0.65`, Clinic `0.35`), `Education` (`0.15`), `Green Environment` (`0.15`). Official label: **`V1 survey/literature-informed weights`** (never *expert validated*, *statistically representative*, *scientifically proven*, or *universally applicable*).
+3. **Score & Range Presentation:** Publish a rounded integer central score (suppressed to tier/band only if spread `> 15`) paired with the `[min–max]` range from the five approved methodology scenarios (`S0–S4`), explicitly labeled as a *scenario sensitivity range across approved alternative assumptions (not a statistical confidence interval)*, plus tier (`High 80–100`, `Strong 65–79`, `Moderate 50–64`, `Developing 30–49`, `Poor 0–29`), methodology version (`v0.1-frozen`), coverage badge, and locality limitations.
+4. **Publication States & Future Suppression:** Enforce `SCORE_AVAILABLE`, `SCORE_AVAILABLE_WITH_LIMITATIONS`, `SCORE_SUPPRESSED`, and `INSUFFICIENT_EVIDENCE`. Suppress numerical Future Infrastructure scoring (`INFRA-08`, `INFRA-09`) until DPR alignment geometry is approved.
+5. **Mandatory Scope Display Label:** `"Current Neighbourhood Quality Score — V1: Air Quality, Green Environment, Education, Healthcare and Operational Transit"` paired with `"Water availability and power reliability are not included in the V1 score because validated locality-level data and methodology are not yet available."`
+
+**Reason:**
+Enforces missingness-first discipline, avoids false precision across overlapping sensitivity ranges (`Vasundhara [55–63]`, `Indirapuram [52–63]`, `Mohan Nagar [46–58]`), and prevents two developers from misrepresenting internal alignment as independent expert validation.
+
+**Alternatives considered:**
+Running a 2-developer pseudo-AHP, fabricating 20–30 homebuyer survey responses, displaying unbanded decimal scores, or allowing renormalization across missing Air Quality / Green Cover. All rejected.
+
+**Limitations:**
+Option 2 weights reflect literature priors rather than an empirical Ghaziabad homebuyer sample (optional `n = 20–30` exploratory survey protocol documented for V1.1); Mohan Nagar (`Low` proxy) and Pratap Vihar (`5.055 km` AQI station gap) remain `SCORE_AVAILABLE_WITH_LIMITATIONS`.
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 joint ratification (`V0.1` Workshop Freeze).
+
+**Date:**
+2026-12-10
+
+---
+
+### Phase 5.2 — V1 Product Positioning Decision (Evidence-First vs. Power-Reliability Claim)
+
+**Status:**
+`V0.1` Frozen Positioning Policy
+
+**Decision:**
+Retire the original competitive-differentiation claim that V1 scores evaluate **power reliability** (or water availability), and formally position the V1 product around:
+1. **Evidence-first neighbourhood intelligence** (separating Current Quality, Future Infrastructure, and Real Estate Market Context).
+2. **Transparent, reproducible methodology** (`v0.1-frozen`, CPCB breakpoints, distance-decay functions, scenario sensitivity ranges).
+3. **Explicit geographic and temporal limitations** (station-proxy distances, seasonal AQI profiles, Mohan Nagar `Low`-confidence disclosure).
+4. **Explainable locality comparisons** (raw evidence + sensitivity bands without hidden composite winners).
+5. **Future infrastructure intelligence** (`INFRA-01..07` operational vs `INFRA-08..09` proposed DPR-gated pipeline).
+
+Power reliability and water availability remain documented **V2 roadmap objectives** with explicit telemetry unlock requirements (`docs/phase5_methodology.md` Section 4 C6/C7) and visible Phase 4 `Unavailable` placeholders.
+
+**Reason:**
+Honest scope (Principle 3.7): neither PVVNL nor GNN/Jal Kal publishes historical locality-level outage or tap-supply reliability telemetry.
+
+**Alternatives considered:**
+Marketing planned-shutdown PDFs or city-wide benchmarks as locality power/water scores. Rejected as misleading and unscientific.
+
+**Limitations:**
+Homebuyers seeking verified outage/supply metrics cannot yet obtain them in V1 and must see explicit `Unavailable` status until V2 utility datasets are acquired.
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 joint ratification (`V0.1` Workshop Freeze).
+
+**Date:**
+2026-12-10
+
+---
+
+### Phase 5.4 — Future Infrastructure Data-Sufficiency Gate (`FAIL` -> Categorical Summary Only)
+
+**Status:**
+Active V1 Policy (`backend/app/scoring/future_infrastructure.py`, `docs/phase5_methodology.md` Section 20)
+
+**Decision:**
+Enforce the Task 5.4 data-sufficiency gate and suppress numerical `0–100` Future Infrastructure scoring for V1:
+1. **Verified Inventory Counts:** Out of `9` records in `infrastructure_projects`, `7` (`INFRA-01..07`) are `operational` and excluded from Future assessment; only `2` unique non-operational future projects exist (`INFRA-08`, `INFRA-09`), both `proposed` with `0` approved/under-construction records, `0` verified GIS geometries, and `0` non-null `distance_km` locality associations (`10` `project_locality_impact` rows all have `distance_km = NULL`).
+2. **Gate Outcome (`FAIL`):** Fails the provisional minimum gate (`>= 10` unique verified non-operational projects with usable GIS geometry and `>= 2` eligible associations per locality).
+3. **Categorical Evidence Summary Only:** Publish truthful categorical locality summaries (`GET /api/v1/scores/future`, `GET /api/v1/localities/{id}/future-assessment`) with full project provenance, DPR-pending timeline disclosures, and explicit non-guarantee disclaimers. No numeric Future Infrastructure scoring engine may be implemented unless a future official-source research sprint passes the gate and a separate methodology decision authorizes numeric scoring.
+
+**Reason:**
+Generating a `0–100` numeric Future Score from `2` proposed projects with `NULL` coordinates would fabricate precision and violate Principles 3.4 and 3.6.
+
+**Alternatives considered:**
+Counting operational projects (`INFRA-01..07`) in the future score or fabricating synthetic distances for `INFRA-08`/`09`. Both rejected.
+
+**Limitations:**
+Homebuyers see qualitative proposed corridor context without a numerical Future Infrastructure score until DPR alignments and a broader verified Ghaziabad project register are available.
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 joint ratification (Task 5.4 Gate).
+
+**Date:**
+2026-12-10
+
+---
+
+### Phase 5.6 — Database Persistence, Versioned Scoring APIs, and Frontend Integration
+
+**Status:**
+Implemented & Verified (`v0.1-frozen`, Alembic `b1bee717a8fe`)
+
+**Decision:**
+Extend `score_snapshots` (via Alembic migration `b1bee717a8fe`) with explicit `sensitivity_min`, `sensitivity_max`, `score_tier`, `publication_state`, `calculated_at`, `input_references`, `domain_contributions`, `sensitivity_scenarios`, `coverage_details`, `limitations`, `methodology_metadata`, and `categorical_assessment` columns; expose all Task 5.6 FastAPI endpoints (`/api/v1/scores/current-quality/{id}`, `/breakdown`, `/history`, `/api/v1/scores/future-infrastructure/{id}`, `/api/v1/scoring/methodology`, `/api/v1/scoring/coverage/{id}`); and surface backend-computed scores, scenario ranges, Plotly explainability charts, and categorical Future Infrastructure summaries in the React frontend without client-side calculation.
+
+**Reason:**
+Preserves immutable historical snapshots per `(locality_id, score_domain, methodology_version, scoring_date)` and avoids creating unnecessary project-scoring tables while the Future Infrastructure numeric gate remains failed.
+
+**Alternatives considered:**
+Computing scores client-side in TypeScript or creating separate future-project numeric score tables. Both rejected.
+
+**Limitations:**
+Final `V0.1` sign-off and `5–10` resident local-knowledge field interviews remain pending human review/collection.
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 final Phase 5 sign-off.
+
+**Date:**
+2026-12-10
