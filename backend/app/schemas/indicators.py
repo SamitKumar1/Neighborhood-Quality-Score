@@ -1,6 +1,7 @@
 """Pydantic schemas for indicator endpoints (AQI, Schools, Healthcare, Green, Transit, Crime, Prices)."""
 
 from datetime import date, datetime
+from typing import Any
 from pydantic import BaseModel, Field
 
 from app.schemas.common import IndicatorMetadata, MissingnessStatus, PaginationMeta, SourceRef
@@ -114,6 +115,7 @@ class GreenSpaceOut(BaseModel):
     category: str
     geometry_type: str
     distance_km: float
+    geometry: dict[str, Any] | None = None
     attribution: str | None = None
     source_dataset_code: str
     original_record_id: str
@@ -135,6 +137,7 @@ class TransitItemOut(BaseModel):
     infra_type: str
     operational_status: str
     distance_km: float
+    geometry: dict[str, Any] | None = None
     line_name: str | None = None
     network: str | None = None
     source_dataset_code: str
@@ -196,4 +199,76 @@ class PropertyPricesResponse(BaseModel):
     locality_prices_reason: str
     eligible_locality_observations: list[dict] = Field(default_factory=list)
     market_benchmarks: list[MarketBenchmarkOut] = Field(default_factory=list)
+    metadata: IndicatorMetadata
+
+
+class FutureProjectOut(BaseModel):
+    project_code: str
+    name: str
+    infrastructure_type: str
+    status: str
+    description: str | None = None
+    announcement_date: date | None = None
+    approval_date: date | None = None
+    construction_start_date: date | None = None
+    expected_operational_date: date | None = None
+    actual_operational_date: date | None = None
+    last_verified_at: datetime | None = None
+    distance_km: float | None = None
+    distance_method: str
+    impact_type: str
+    impact_confidence: str
+    impact_description: str | None = None
+    impact_verified_at: datetime | None = None
+    impact_source_dataset_code: str | None = None
+    has_verified_geometry: bool = False
+    excluded_from_current_score: bool = True
+    source_url: str | None = None
+    source_dataset_code: str
+
+
+class FutureProjectLocalityAssociationOut(BaseModel):
+    locality_code: str
+    locality_name: str
+    coordinate_confidence: str
+    distance_km: float | None = None
+    distance_method: str
+    impact_type: str
+    impact_confidence: str
+    impact_description: str | None = None
+    verified_at: datetime | None = None
+    source_dataset_code: str
+
+
+class FutureProjectRegistryItemOut(BaseModel):
+    project_code: str
+    name: str
+    infrastructure_type: str
+    status: str
+    description: str | None = None
+    announcement_date: date | None = None
+    approval_date: date | None = None
+    construction_start_date: date | None = None
+    expected_operational_date: date | None = None
+    actual_operational_date: date | None = None
+    last_verified_at: datetime | None = None
+    source_url: str | None = None
+    source_dataset_code: str
+    has_verified_geometry: bool = False
+    excluded_from_current_score: bool = True
+    associated_localities: list[FutureProjectLocalityAssociationOut]
+
+
+class FutureInfrastructureRegistryResponse(BaseModel):
+    count: int
+    include_operational: bool = False
+    projects: list[FutureProjectRegistryItemOut]
+    metadata: IndicatorMetadata
+
+
+class FutureInfrastructureResponse(BaseModel):
+    locality_code: str
+    locality_name: str
+    coordinate_confidence: str
+    projects: list[FutureProjectOut]
     metadata: IndicatorMetadata

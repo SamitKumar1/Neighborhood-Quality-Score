@@ -9,6 +9,7 @@ from app.database.connection import get_db
 from app.schemas.indicators import (
     AqiResponse,
     CrimeResponse,
+    FutureInfrastructureResponse,
     GreenCoverResponse,
     HealthcareResponse,
     PropertyPricesResponse,
@@ -108,3 +109,16 @@ def get_locality_property_prices(
 ) -> PropertyPricesResponse:
     loc = LocalityService.get_locality_or_404(db, locality_id)
     return IndicatorService.get_property_prices(db, loc)
+
+
+@router.get(
+    "/future-infrastructure",
+    response_model=FutureInfrastructureResponse,
+    summary="Get proposed future infrastructure projects (excluded from Current Quality Score)",
+)
+def get_locality_future_infrastructure(
+    locality_id: str,
+    db: Session = Depends(get_db),
+) -> FutureInfrastructureResponse:
+    loc = LocalityService.get_locality_or_404(db, locality_id)
+    return IndicatorService.get_future_infrastructure(db, loc)

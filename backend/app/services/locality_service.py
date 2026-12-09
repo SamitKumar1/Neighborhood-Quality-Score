@@ -96,6 +96,7 @@ class LocalityService:
         hc = IndicatorService.get_healthcare(session, loc, radius_km=5.0, limit=5, offset=0)
         gc = IndicatorService.get_green_cover(session, loc, limit=5, offset=0)
         tr = IndicatorService.get_transit(session, loc)
+        fut = IndicatorService.get_future_infrastructure(session, loc)
         cr = IndicatorService.get_crime(session, loc, limit=5, offset=0)
         pr = IndicatorService.get_property_prices(session, loc)
 
@@ -136,6 +137,11 @@ class LocalityService:
                 "context_scope": cr.context_scope,
                 "total_records": cr.pagination.total,
                 "sample": [o.model_dump() for o in cr.observations[:3]],
+            },
+            future_infrastructure_context={
+                "proposed_projects_count": len(fut.projects),
+                "excluded_from_current_score": True,
+                "projects": [p.model_dump() for p in fut.projects],
             },
             property_market_context={
                 "locality_prices_status": pr.locality_prices_status.value,

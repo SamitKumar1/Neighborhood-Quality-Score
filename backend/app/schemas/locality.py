@@ -44,6 +44,7 @@ class LocalityOverviewResponse(BaseModel):
     green_cover: dict[str, Any]
     operational_transit: dict[str, Any]
     crime_context: dict[str, Any]
+    future_infrastructure_context: dict[str, Any] = Field(default_factory=dict)
     property_market_context: dict[str, Any]
     unavailable_indicators: dict[str, MissingnessStatus]
     disclosures: list[str] = Field(default_factory=list)

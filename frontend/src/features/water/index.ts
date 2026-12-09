@@ -1,0 +1,1 @@
+export { WaterAvailabilityCard } from './WaterAvailabilityCard';

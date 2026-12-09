@@ -1,6 +1,7 @@
 """Service layer for all indicator endpoints with disclosure and publication enforcement."""
 
 from datetime import date
+import json
 
 from sqlalchemy.orm import Session
 
@@ -15,6 +16,11 @@ from app.schemas.indicators import (
     CrimeObservationOut,
     CrimeResponse,
     FacilityItemOut,
+    FutureInfrastructureRegistryResponse,
+    FutureInfrastructureResponse,
+    FutureProjectLocalityAssociationOut,
+    FutureProjectOut,
+    FutureProjectRegistryItemOut,
     GreenCoverResponse,
     GreenSpaceOut,
     HealthcareCategorySummaryOut,
@@ -283,6 +289,7 @@ class IndicatorService:
                 category=r["space"].green_space_category,
                 geometry_type=r["geom_type"],
                 distance_km=round(r["distance_km"], 3),
+                geometry=json.loads(r["geojson"]) if r.get("geojson") else None,
                 attribution=r["space"].attribution_text,
                 source_dataset_code=r["dataset_code"],
                 original_record_id=r["space"].original_record_id,
@@ -323,6 +330,7 @@ class IndicatorService:
                 infra_type=r["infra"].infra_type,
                 operational_status=r["infra"].operational_status,
                 distance_km=round(r["distance_km"], 3),
+                geometry=json.loads(r["geojson"]) if r.get("geojson") else None,
                 line_name=r["infra"].line_name,
                 network=r["infra"].network,
                 source_dataset_code=r["dataset_code"],
@@ -343,7 +351,7 @@ class IndicatorService:
             nearest_rrts_station=rrts,
             nearest_expressway_km=dme.distance_km if dme else None,
             nearest_elevated_road_km=elev.distance_km if elev else None,
-            operational_assets=items[:50],
+            operational_assets=items[:200],
             proposed_infrastructure_excluded=["INFRA-08", "INFRA-09"],
             metadata=IndicatorMetadata(
                 geographic_resolution="point_and_linestring",
@@ -404,7 +412,7 @@ class IndicatorService:
         # Enforced through PublicationPolicy & public_property_price_observations PostgreSQL view
         eligible_datasets = PublicationPolicy.get_public_property_price_datasets(session)
         public_rows = IndicatorRepository.get_public_locality_prices(session, loc.id)
-        benchmarks_raw = IndicatorRepository.get_market_benchmarks(session, limit=40)
+        benchmarks_raw = IndicatorRepository.get_market_benchmarks(session, limit=250)
 
         benchmarks = [
             MarketBenchmarkOut(
@@ -446,6 +454,116 @@ class IndicatorService:
                     "99acres raw and derived locality metrics are excluded pending redistribution clearance.",
                     "NHB RESIDEX represents Ghaziabad city-level index (2017-18=100); RBI HPI represents Delhi city-level index (2010-11=100).",
                     "City-level indices are not locality-level asking or transaction prices.",
+                ],
+            ),
+        )
+
+    @staticmethod
+    def get_future_infrastructure(session: Session, loc: Locality) -> FutureInfrastructureResponse:
+        rows = IndicatorRepository.get_future_infrastructure(session, loc.id)
+        projects = [
+            FutureProjectOut(
+                project_code=r["project"].project_code,
+                name=r["project"].name,
+                infrastructure_type=r["project"].infrastructure_type,
+                status=r["project"].status,
+                description=r["project"].description,
+                announcement_date=r["project"].announcement_date,
+                approval_date=r["project"].approval_date,
+                construction_start_date=r["project"].construction_start_date,
+                expected_operational_date=r["project"].expected_operational_date,
+                actual_operational_date=r["project"].actual_operational_date,
+                last_verified_at=r["project"].last_verified_at,
+                distance_km=float(r["impact"].distance_km) if r["impact"].distance_km is not None else None,
+                distance_method=r["impact"].distance_method,
+                impact_type=r["impact"].impact_type,
+                impact_confidence=r["impact"].impact_confidence,
+                impact_description=r["impact"].impact_description,
+                impact_verified_at=r["impact"].verified_at,
+                impact_source_dataset_code=r["impact_dataset_code"],
+                has_verified_geometry=False,
+                excluded_from_current_score=True,
+                source_url=r["project"].source_url,
+                source_dataset_code=r["dataset_code"],
+            )
+            for r in rows
+        ]
+        return FutureInfrastructureResponse(
+            locality_code=loc.locality_code,
+            locality_name=loc.name,
+            coordinate_confidence=loc.coordinate_confidence,
+            projects=projects,
+            metadata=IndicatorMetadata(
+                geographic_resolution="corridor_project_pending_alignment",
+                validation_status="conditional",
+                missingness_status=MissingnessStatus.OBSERVED if projects else MissingnessStatus.NULL_UNAVAILABLE,
+                limitations=[
+                    "Proposed INFRA-08 and INFRA-09 await DPR sanction and lack verified corridor GIS geometry in V1.",
+                    "Proposed projects are strictly excluded from Current Quality Score and operational transit outputs.",
+                ],
+            ),
+        )
+
+    @staticmethod
+    def get_future_infrastructure_registry(
+        session: Session,
+        status: str | None = None,
+        include_operational: bool = False,
+    ) -> FutureInfrastructureRegistryResponse:
+        rows = IndicatorRepository.get_future_infrastructure_registry(
+            session, status=status, include_operational=include_operational
+        )
+        items = []
+        for r in rows:
+            proj = r["project"]
+            assocs = [
+                FutureProjectLocalityAssociationOut(
+                    locality_code=a["locality"].locality_code,
+                    locality_name=a["locality"].name,
+                    coordinate_confidence=a["locality"].coordinate_confidence,
+                    distance_km=float(a["impact"].distance_km)
+                    if a["impact"].distance_km is not None
+                    else None,
+                    distance_method=a["impact"].distance_method,
+                    impact_type=a["impact"].impact_type,
+                    impact_confidence=a["impact"].impact_confidence,
+                    impact_description=a["impact"].impact_description,
+                    verified_at=a["impact"].verified_at,
+                    source_dataset_code=a["impact_dataset_code"],
+                )
+                for a in r["associations"]
+            ]
+            items.append(
+                FutureProjectRegistryItemOut(
+                    project_code=proj.project_code,
+                    name=proj.name,
+                    infrastructure_type=proj.infrastructure_type,
+                    status=proj.status,
+                    description=proj.description,
+                    announcement_date=proj.announcement_date,
+                    approval_date=proj.approval_date,
+                    construction_start_date=proj.construction_start_date,
+                    expected_operational_date=proj.expected_operational_date,
+                    actual_operational_date=proj.actual_operational_date,
+                    last_verified_at=proj.last_verified_at,
+                    source_url=proj.source_url,
+                    source_dataset_code=r["dataset_code"],
+                    has_verified_geometry=False,
+                    excluded_from_current_score=proj.status != "operational",
+                    associated_localities=assocs,
+                )
+            )
+        return FutureInfrastructureRegistryResponse(
+            count=len(items),
+            include_operational=include_operational,
+            projects=items,
+            metadata=IndicatorMetadata(
+                geographic_resolution="corridor_project_pending_alignment",
+                validation_status="conditional",
+                missingness_status=MissingnessStatus.OBSERVED if items else MissingnessStatus.NULL_UNAVAILABLE,
+                limitations=[
+                    "Proposed INFRA-08 and INFRA-09 await DPR sanction, lack verified corridor GIS geometry, and have NULL distances in project_locality_impact.",
+                    "Proximity or project registration does not imply automatic locality benefit or an approved Future Infrastructure Score.",
                 ],
             ),
         )

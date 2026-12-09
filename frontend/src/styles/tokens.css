@@ -1,0 +1,30 @@
+/* Design System Tokens — NeighbourhoodIQ (Serious Property Research & Urban Intelligence) */
+:root {
+  --nqs-font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --nqs-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Surface & Border */
+  --nqs-bg-page: #f8fafc;
+  --nqs-bg-surface: #ffffff;
+  --nqs-bg-subtle: #f1f5f9;
+  --nqs-border: #e2e8f0;
+  --nqs-border-strong: #cbd5e1;
+
+  /* Brand & Accent */
+  --nqs-ink-primary: #0f172a;
+  --nqs-ink-secondary: #475569;
+  --nqs-ink-muted: #64748b;
+  --nqs-brand-navy: #1e3a5f;
+  --nqs-brand-blue: #1d4ed8;
+
+  /* Semantic Confidence & Status */
+  --nqs-high: #047857;
+  --nqs-medium: #b45309;
+  --nqs-low: #be123c;
+  --nqs-unavailable: #475569;
+
+  /* Layout */
+  --nqs-max-width: 80rem;
+  --nqs-radius-md: 0.5rem;
+  --nqs-radius-lg: 0.75rem;
+}

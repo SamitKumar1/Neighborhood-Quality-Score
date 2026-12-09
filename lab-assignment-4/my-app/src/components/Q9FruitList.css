@@ -1,0 +1,17 @@
+.fruit-list {
+  background-color: #fef3c7;
+  padding: 20px 36px;
+  border-radius: 10px;
+  border: 1px solid #f59e0b;
+  list-style-type: disc;
+  text-align: left;
+  margin: 16px auto 0;
+  max-width: 260px;
+}
+
+.fruit-item {
+  padding: 6px 4px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #78350f;
+}

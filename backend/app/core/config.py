@@ -21,7 +21,10 @@ class Settings(BaseSettings):
 
     app_name: str = Field(default="Neighborhood Quality Score API", alias="APP_NAME")
     environment: str = Field(default="development", alias="APP_ENV")
-    frontend_origin_raw: str = Field(default="http://localhost:5173", alias="FRONTEND_ORIGIN")
+    frontend_origin_raw: str = Field(
+        default="http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173",
+        alias="FRONTEND_ORIGIN",
+    )
 
     postgres_db: str = Field(default="neighbourhood_score", alias="POSTGRES_DB")
     postgres_user: str = Field(default="nqs_local", alias="POSTGRES_USER")

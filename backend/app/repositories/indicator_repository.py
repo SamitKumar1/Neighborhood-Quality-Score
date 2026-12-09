@@ -4,9 +4,10 @@ from datetime import date
 from typing import Any
 
 from sqlalchemy import func, select, text
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, aliased
 
-from app.models.core import SourceDataset
+from app.models.core import Locality, SourceDataset
+from app.services.publication_policy import PUBLIC_ELIGIBILITY_VALUES
 from app.models.indicators import (
     AqiObservation,
     AqiStation,
@@ -19,6 +20,7 @@ from app.models.indicators import (
     MarketBenchmark,
     TransitInfrastructure,
 )
+from app.models.infrastructure import InfrastructureProject, ProjectLocalityImpact
 
 
 class IndicatorRepository:
@@ -194,6 +196,7 @@ class IndicatorRepository:
                 LocalityAccessibility.distance_km,
                 SourceDataset.dataset_code,
                 func.ST_GeometryType(GreenSpace.geom).label("geom_type"),
+                func.ST_AsGeoJSON(GreenSpace.geom).label("geojson"),
             )
             .join(LocalityAccessibility, LocalityAccessibility.green_space_id == GreenSpace.id)
             .join(SourceDataset, GreenSpace.source_dataset_id == SourceDataset.id)
@@ -211,8 +214,9 @@ class IndicatorRepository:
                 "distance_km": float(dist),
                 "dataset_code": ds_code,
                 "geom_type": geom_type,
+                "geojson": geojson,
             }
-            for gs, dist, ds_code, geom_type in gs_all
+            for gs, dist, ds_code, geom_type, geojson in gs_all
         ]
         return list(ndvi_rows), gs_list[offset : offset + limit], len(gs_list)
 
@@ -231,15 +235,104 @@ class IndicatorRepository:
             filters.append(TransitInfrastructure.infra_type == infrastructure_type.lower())
 
         rows = session.execute(
-            select(TransitInfrastructure, LocalityAccessibility.distance_km, SourceDataset.dataset_code)
+            select(
+                TransitInfrastructure,
+                LocalityAccessibility.distance_km,
+                SourceDataset.dataset_code,
+                func.ST_AsGeoJSON(TransitInfrastructure.geom).label("geojson"),
+            )
             .join(LocalityAccessibility, LocalityAccessibility.transit_infrastructure_id == TransitInfrastructure.id)
             .join(SourceDataset, TransitInfrastructure.source_dataset_id == SourceDataset.id)
             .where(*filters)
             .order_by(LocalityAccessibility.distance_km.asc())
         ).all()
         return [
-            {"infra": inf, "distance_km": float(dist), "dataset_code": ds_code}
-            for inf, dist, ds_code in rows
+            {"infra": inf, "distance_km": float(dist), "dataset_code": ds_code, "geojson": geojson}
+            for inf, dist, ds_code, geojson in rows
+        ]
+
+    @staticmethod
+    def get_future_infrastructure(session: Session, locality_id) -> list[dict[str, Any]]:
+        ImpactSourceDataset = aliased(SourceDataset)
+        rows = session.execute(
+            select(
+                InfrastructureProject,
+                ProjectLocalityImpact,
+                SourceDataset.dataset_code,
+                ImpactSourceDataset.dataset_code.label("impact_dataset_code"),
+            )
+            .join(ProjectLocalityImpact, ProjectLocalityImpact.project_id == InfrastructureProject.id)
+            .join(SourceDataset, InfrastructureProject.source_dataset_id == SourceDataset.id)
+            .join(ImpactSourceDataset, ProjectLocalityImpact.source_dataset_id == ImpactSourceDataset.id)
+            .where(
+                ProjectLocalityImpact.locality_id == locality_id,
+                InfrastructureProject.status != "operational",
+            )
+            .order_by(InfrastructureProject.project_code.asc())
+        ).all()
+        return [
+            {
+                "project": p,
+                "impact": imp,
+                "dataset_code": ds_code,
+                "impact_dataset_code": imp_ds_code,
+            }
+            for p, imp, ds_code, imp_ds_code in rows
+        ]
+
+    @staticmethod
+    def get_future_infrastructure_registry(
+        session: Session,
+        status: str | None = None,
+        include_operational: bool = False,
+    ) -> list[dict[str, Any]]:
+        ImpactSourceDataset = aliased(SourceDataset)
+        filters = []
+        if status:
+            filters.append(InfrastructureProject.status == status.lower())
+        elif not include_operational:
+            filters.append(InfrastructureProject.status != "operational")
+
+        proj_rows = session.execute(
+            select(InfrastructureProject, SourceDataset.dataset_code)
+            .join(SourceDataset, InfrastructureProject.source_dataset_id == SourceDataset.id)
+            .where(*filters)
+            .order_by(InfrastructureProject.project_code.asc())
+        ).all()
+
+        if not proj_rows:
+            return []
+
+        proj_ids = [p.id for p, _ in proj_rows]
+        impact_rows = session.execute(
+            select(
+                ProjectLocalityImpact,
+                Locality,
+                ImpactSourceDataset.dataset_code.label("impact_dataset_code"),
+            )
+            .join(Locality, ProjectLocalityImpact.locality_id == Locality.id)
+            .join(ImpactSourceDataset, ProjectLocalityImpact.source_dataset_id == ImpactSourceDataset.id)
+            .where(ProjectLocalityImpact.project_id.in_(proj_ids))
+            .order_by(Locality.name.asc())
+        ).all()
+
+        impacts_by_proj: dict[Any, list[dict[str, Any]]] = {}
+        for imp, loc, imp_ds_code in impact_rows:
+            impacts_by_proj.setdefault(imp.project_id, []).append(
+                {
+                    "impact": imp,
+                    "locality": loc,
+                    "impact_dataset_code": imp_ds_code,
+                }
+            )
+
+        return [
+            {
+                "project": p,
+                "dataset_code": ds_code,
+                "associations": impacts_by_proj.get(p.id, []),
+            }
+            for p, ds_code in proj_rows
         ]
 
     @staticmethod
@@ -290,10 +383,11 @@ class IndicatorRepository:
         return [dict(r) for r in rows]
 
     @staticmethod
-    def get_market_benchmarks(session: Session, limit: int = 40) -> list[tuple[MarketBenchmark, str]]:
+    def get_market_benchmarks(session: Session, limit: int = 250) -> list[tuple[MarketBenchmark, str]]:
         rows = session.execute(
             select(MarketBenchmark, SourceDataset.dataset_code)
             .join(SourceDataset, MarketBenchmark.source_dataset_id == SourceDataset.id)
+            .where(SourceDataset.publication_eligibility.in_(PUBLIC_ELIGIBILITY_VALUES))
             .order_by(MarketBenchmark.observation_quarter.desc(), MarketBenchmark.geographic_area.asc())
             .limit(limit)
         ).all()

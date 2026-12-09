@@ -128,6 +128,7 @@ def test_mandatory_99acres_publication_gate_across_all_endpoints():
     geos = {(b["provider"], b["geographic_area"], b["geographic_resolution"]) for b in pp_body["market_benchmarks"]}
     assert ("NHB", "Ghaziabad", "city") in geos
     assert ("RBI", "Delhi", "city") in geos
+    assert len(pp_body["market_benchmarks"]) == 117
 
     # 2. Locality overview endpoint
     ov = client.get("/api/v1/localities/indirapuram/overview")
@@ -144,9 +145,91 @@ def test_mandatory_99acres_publication_gate_across_all_endpoints():
     assert len(cmp_body["localities"]) == 3
     for loc_ov in cmp_body["localities"]:
         assert loc_ov["property_market_context"]["locality_prices_status"] == "SOURCE_NOT_CLEARED"
+        assert loc_ov["future_infrastructure_context"]["excluded_from_current_score"] is True
+        assert loc_ov["future_infrastructure_context"]["proposed_projects_count"] == 2
 
     # 4. Sources metadata endpoint
     src_res = client.get("/api/v1/sources")
     assert src_res.status_code == 200
     by_code = {d["dataset_code"]: d for d in src_res.json()["datasets"]}
     assert by_code["99acres_asking_prices_v1"]["publication_eligibility"] == "gated_pending_licensing"
+
+
+def test_geojson_geometries_and_future_infrastructure_endpoint():
+    gc = client.get("/api/v1/localities/vasundhara/green-cover?limit=5").json()
+    assert any(g.get("geometry") is not None for g in gc["osm_green_spaces"])
+
+    tr = client.get("/api/v1/localities/vaishali/transit").json()
+    assert any(a.get("geometry") is not None for a in tr["operational_assets"])
+
+    fut = client.get("/api/v1/localities/indirapuram/future-infrastructure")
+    assert fut.status_code == 200
+    f_body = fut.json()
+    codes = {p["project_code"] for p in f_body["projects"]}
+    assert codes == {"INFRA-08", "INFRA-09"}
+    for p in f_body["projects"]:
+        assert p["status"] == "proposed"
+        assert p["excluded_from_current_score"] is True
+        assert p["has_verified_geometry"] is False
+        assert p["last_verified_at"] is not None
+        assert p["impact_source_dataset_code"] == "infra_project_impact_sample_v1"
+
+    reg = client.get("/api/v1/future-infrastructure")
+    assert reg.status_code == 200
+    reg_body = reg.json()
+    assert reg_body["count"] == 2
+    assert {p["project_code"] for p in reg_body["projects"]} == {"INFRA-08", "INFRA-09"}
+    for p in reg_body["projects"]:
+        assert len(p["associated_localities"]) == 5
+        assert p["excluded_from_current_score"] is True
+
+    reg_all = client.get("/api/v1/future-infrastructure?include_operational=true")
+    assert reg_all.status_code == 200
+    assert reg_all.json()["count"] == 9
+
+
+def test_five_locality_release_readiness_integrity():
+    """Verify all 5 canonical pilot localities across every release-critical invariant."""
+    expected_codes = {"vasundhara", "vaishali", "indirapuram", "pratap-vihar", "mohan-nagar"}
+    all_cmp = client.get(f"/api/v1/localities/compare?ids={','.join(sorted(expected_codes))}")
+    assert all_cmp.status_code == 200
+    cmp_body = all_cmp.json()
+    assert len(cmp_body["localities"]) == 5
+
+    for code in expected_codes:
+        ov = client.get(f"/api/v1/localities/{code}/overview").json()
+        assert ov["unavailable_indicators"]["water_availability"] == "UNAVAILABLE"
+        assert ov["unavailable_indicators"]["power_reliability"] == "UNAVAILABLE"
+        assert ov["property_market_context"]["locality_prices_status"] == "SOURCE_NOT_CLEARED"
+        if code == "mohan-nagar":
+            assert ov["locality"]["coordinate_confidence"] == "low"
+            assert any("proxy" in d.lower() for d in ov["disclosures"])
+
+        aqi = client.get(f"/api/v1/localities/{code}/aqi?limit=20").json()
+        assert aqi["nearest_station"] is not None
+        if code == "pratap-vihar":
+            assert aqi["nearest_station"]["distance_km"] > 5.0
+            assert "Poor coverage" in aqi["nearest_station"]["coverage_status"]
+        for obs in aqi["observations"]:
+            assert obs["pollutant_code"] in {"PM2.5", "PM10", "NO2", "SO2", "NH3"}
+
+        hc = client.get(f"/api/v1/localities/{code}/healthcare?radius_km=5").json()
+        assert "hospital" in hc["category_summary"]
+        assert "clinic" in hc["category_summary"]
+
+        gc = client.get(f"/api/v1/localities/{code}/green-cover").json()
+        assert len(gc["satellite_vegetation"]) > 0
+        assert gc["osm_pagination"]["total"] > 0
+
+        tr = client.get(f"/api/v1/localities/{code}/transit").json()
+        assert tr["proposed_infrastructure_excluded"] == ["INFRA-08", "INFRA-09"]
+
+        fut = client.get(f"/api/v1/localities/{code}/future-infrastructure").json()
+        assert {p["project_code"] for p in fut["projects"]} == {"INFRA-08", "INFRA-09"}
+        assert all(p["excluded_from_current_score"] is True for p in fut["projects"])
+
+        pp = client.get(f"/api/v1/localities/{code}/property-prices").json()
+        assert pp["locality_prices_status"] == "SOURCE_NOT_CLEARED"
+        assert pp["eligible_locality_observations"] == []
+
+
