@@ -1,0 +1,23 @@
+{
+  "contract_id": "localities_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "locality_registry",
+  "canonical_destination": "localities",
+  "geographic_resolution": "point_proxy",
+  "temporal_resolution": "static_v1_snapshot",
+  "provenance_requirements": ["coordinate_source", "coordinate_verified_at"],
+  "missing_value_policy": "boundary_geom remains NULL until verified GDA/GNN ward polygons are acquired; never fabricate polygons from buffers.",
+  "fields": [
+    {"name": "locality_code", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Stable URL-safe slug", "validation": "non-empty lowercase slug", "example": "mohan-nagar"},
+    {"name": "name", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Canonical locality name", "validation": "unique non-empty string", "example": "Mohan Nagar"},
+    {"name": "latitude", "data_type": "numeric(10,7)", "required": true, "nullable": false, "unit": "degrees", "description": "WGS84 reference latitude", "validation": "-90 <= lat <= 90", "example": 28.6785372},
+    {"name": "longitude", "data_type": "numeric(10,7)", "required": true, "nullable": false, "unit": "degrees", "description": "WGS84 reference longitude", "validation": "-180 <= lon <= 180", "example": 77.3840026},
+    {"name": "reference_point_geom", "data_type": "geometry(Point,4326)", "required": true, "nullable": false, "unit": "EPSG:4326", "description": "PostGIS point geometry", "validation": "valid Point SRID 4326", "example": "POINT(77.3840026 28.6785372)"},
+    {"name": "boundary_geom", "data_type": "geometry(MultiPolygon,4326)", "required": false, "nullable": true, "unit": "EPSG:4326", "description": "Verified municipal boundary", "validation": "NULL in V1", "example": null},
+    {"name": "reference_point_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Distinguishes proxy_point vs authoritative_centroid", "validation": "in ['proxy_point','authoritative_centroid','ward_centroid']", "example": "proxy_point"},
+    {"name": "coordinate_confidence", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Coordinate confidence tier", "validation": "in ['high','medium','low','unknown']", "example": "low"},
+    {"name": "coordinate_source", "data_type": "text", "required": true, "nullable": false, "unit": null, "description": "OSM Nominatim provenance", "validation": "non-empty string", "example": "OSM Nominatim node 6397652318"},
+    {"name": "boundary_availability_status", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Boundary availability state", "validation": "in ['verified','provisional','unavailable']", "example": "unavailable"},
+    {"name": "limitations", "data_type": "text", "required": false, "nullable": true, "unit": null, "description": "Validation notes and proxy caveats", "validation": "optional text", "example": "Provisional metro-station proxy"}
+  ]
+}

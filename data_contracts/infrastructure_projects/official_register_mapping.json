@@ -1,0 +1,18 @@
+{
+  "mapping_id": "infra_projects_register_mapping_v1",
+  "contract_id": "infrastructure_projects_canonical_v1",
+  "source_dataset_id": "official_infra_register_v1",
+  "source_file": "backend/research/infrastructure/data/raw/official/projects_register.csv",
+  "file_format": "CSV",
+  "database_destination": "infrastructure_projects",
+  "field_mappings": [
+    {"source_field": "project_id", "canonical_field": "project_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "project_name", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "project_type", "canonical_field": "infrastructure_type", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "project_status", "canonical_field": "status", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "lowercase (Operational->operational, Completed->operational, Proposed->proposed)", "missing_handling": "reject", "validation_rule": "INF-01"},
+    {"source_field": "announcement_date", "canonical_field": "announcement_date", "source_type": "string", "canonical_type": "date", "required": false, "transformation": "parse YYYY-MM-DD; blank->NULL", "missing_handling": "NULL", "validation_rule": "valid date"},
+    {"source_field": "construction_start_date", "canonical_field": "construction_start_date", "source_type": "string", "canonical_type": "date", "required": false, "transformation": "parse YYYY-MM-DD; blank->NULL", "missing_handling": "NULL", "validation_rule": "valid date"},
+    {"source_field": "expected_completion_date", "canonical_field": "expected_operational_date", "source_type": "string", "canonical_type": "date", "required": false, "transformation": "parse YYYY-MM-DD; 'Pending sanction'->NULL", "missing_handling": "NULL", "validation_rule": "INF-01"},
+    {"source_field": "actual_completion_date", "canonical_field": "actual_operational_date", "source_type": "string", "canonical_type": "date", "required": false, "transformation": "parse YYYY-MM-DD; blank->NULL", "missing_handling": "NULL", "validation_rule": "INF-01"}
+  ]
+}

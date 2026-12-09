@@ -1,0 +1,740 @@
+{
+  "validation": {
+    "localities": {
+      "total": 5,
+      "invalid_geom": 0,
+      "wrong_srid": 0
+    },
+    "aqi_stations": {
+      "total": 9,
+      "invalid_geom": 0,
+      "wrong_srid": 0
+    },
+    "education_facilities": {
+      "total": 186,
+      "invalid_geom": 0,
+      "wrong_srid": 0
+    },
+    "healthcare_facilities": {
+      "total": 274,
+      "invalid_geom": 0,
+      "wrong_srid": 0
+    },
+    "green_spaces": {
+      "total": 565,
+      "invalid_geom": 0,
+      "wrong_srid": 0
+    },
+    "transit_infrastructure": {
+      "total": 613,
+      "invalid_geom": 0,
+      "wrong_srid": 0
+    },
+    "mohan_nagar_low_confidence": true
+  },
+  "facilities": {
+    "localities": {
+      "Indirapuram": {
+        "coordinate_confidence": "medium",
+        "measurement_method": "wgs84_geodesic_straight_line",
+        "education": {
+          "school_within_1km": 2,
+          "school_within_3km": 19,
+          "school_within_5km": 54,
+          "nearest_school_km": 0.575,
+          "nearest_school_name": "Vivekanand Global School",
+          "category_distribution_5km": {
+            "school": 54,
+            "college": 13,
+            "kindergarten": 1
+          }
+        },
+        "healthcare": {
+          "hospital": {
+            "within_1km": 5,
+            "within_3km": 29,
+            "within_5km": 51,
+            "nearest_km": 0.392,
+            "nearest_name": "osm_node_3813078061"
+          },
+          "clinic": {
+            "within_1km": 6,
+            "within_3km": 15,
+            "within_5km": 24,
+            "nearest_km": 0.371,
+            "nearest_name": "Aditya Orthopaedics Clinic"
+          },
+          "pharmacy": {
+            "within_1km": 4,
+            "within_3km": 8,
+            "within_5km": 14,
+            "nearest_km": 0.268,
+            "nearest_name": "Apollo Pharmacy"
+          },
+          "doctors": {
+            "within_1km": 0,
+            "within_3km": 3,
+            "within_5km": 8,
+            "nearest_km": 1.494,
+            "nearest_name": "Shanti Gopal Hospital"
+          },
+          "centre": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 5,
+            "nearest_km": 3.668,
+            "nearest_name": "SubCentre, Mamura"
+          },
+          "dentist": {
+            "within_1km": 0,
+            "within_3km": 1,
+            "within_5km": 2,
+            "nearest_km": 1.955,
+            "nearest_name": "PANT DENSTIST"
+          },
+          "diagnostic_laboratory": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 0,
+            "nearest_km": 5.612,
+            "nearest_name": "Doctor Lal Path Labs"
+          }
+        }
+      },
+      "Mohan Nagar": {
+        "coordinate_confidence": "low",
+        "measurement_method": "wgs84_geodesic_straight_line",
+        "education": {
+          "school_within_1km": 0,
+          "school_within_3km": 10,
+          "school_within_5km": 30,
+          "nearest_school_km": 1.529,
+          "nearest_school_name": "B. R. Public School",
+          "category_distribution_5km": {
+            "college": 8,
+            "school": 30
+          }
+        },
+        "healthcare": {
+          "hospital": {
+            "within_1km": 0,
+            "within_3km": 5,
+            "within_5km": 45,
+            "nearest_km": 1.586,
+            "nearest_name": "Shiv Krishna Hospital"
+          },
+          "clinic": {
+            "within_1km": 1,
+            "within_3km": 5,
+            "within_5km": 22,
+            "nearest_km": 0.963,
+            "nearest_name": "Aakash Medicare"
+          },
+          "pharmacy": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 5,
+            "nearest_km": 4.1,
+            "nearest_name": "Neelkanth"
+          },
+          "doctors": {
+            "within_1km": 0,
+            "within_3km": 1,
+            "within_5km": 7,
+            "nearest_km": 1.112,
+            "nearest_name": "Dr. Bharat S. Rastogi"
+          },
+          "centre": {
+            "within_1km": 0,
+            "within_3km": 2,
+            "within_5km": 2,
+            "nearest_km": 1.307,
+            "nearest_name": "UHC Tilak Ram Colony Loni"
+          },
+          "dentist": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 0,
+            "nearest_km": 5.013,
+            "nearest_name": "PANT DENSTIST"
+          },
+          "diagnostic_laboratory": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 0,
+            "nearest_km": 7.11,
+            "nearest_name": "Max Lab"
+          }
+        }
+      },
+      "Pratap Vihar": {
+        "coordinate_confidence": "medium",
+        "measurement_method": "wgs84_geodesic_straight_line",
+        "education": {
+          "school_within_1km": 0,
+          "school_within_3km": 7,
+          "school_within_5km": 24,
+          "nearest_school_km": 2.0,
+          "nearest_school_name": "A. R. Public School",
+          "category_distribution_5km": {
+            "college": 10,
+            "school": 24
+          }
+        },
+        "healthcare": {
+          "hospital": {
+            "within_1km": 6,
+            "within_3km": 15,
+            "within_5km": 53,
+            "nearest_km": 0.062,
+            "nearest_name": "Saras Health Care Pvt Ltd"
+          },
+          "clinic": {
+            "within_1km": 0,
+            "within_3km": 2,
+            "within_5km": 26,
+            "nearest_km": 1.108,
+            "nearest_name": "Astha Nursing Home"
+          },
+          "pharmacy": {
+            "within_1km": 0,
+            "within_3km": 1,
+            "within_5km": 10,
+            "nearest_km": 2.981,
+            "nearest_name": "Neelkanth"
+          },
+          "doctors": {
+            "within_1km": 0,
+            "within_3km": 2,
+            "within_5km": 11,
+            "nearest_km": 1.024,
+            "nearest_name": "Dr D.D Sharma Clinic"
+          },
+          "centre": {
+            "within_1km": 0,
+            "within_3km": 2,
+            "within_5km": 6,
+            "nearest_km": 1.581,
+            "nearest_name": "UPHC VIJAY NAGAR"
+          },
+          "dentist": {
+            "within_1km": 0,
+            "within_3km": 1,
+            "within_5km": 1,
+            "nearest_km": 2.999,
+            "nearest_name": "DENT 'O' SKIN MULTI SPECIALITY DENTAL SKIN HAIR COSMETIC CLINIC"
+          },
+          "diagnostic_laboratory": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 0,
+            "nearest_km": 10.099,
+            "nearest_name": "Doctor Lal Path Labs"
+          }
+        }
+      },
+      "Vaishali": {
+        "coordinate_confidence": "medium",
+        "measurement_method": "wgs84_geodesic_straight_line",
+        "education": {
+          "school_within_1km": 2,
+          "school_within_3km": 28,
+          "school_within_5km": 135,
+          "nearest_school_km": 0.461,
+          "nearest_school_name": "M.S. Tutorial",
+          "category_distribution_5km": {
+            "school": 135,
+            "kindergarten": 6,
+            "college": 15,
+            "university": 2
+          }
+        },
+        "healthcare": {
+          "hospital": {
+            "within_1km": 7,
+            "within_3km": 29,
+            "within_5km": 85,
+            "nearest_km": 0.497,
+            "nearest_name": "Sarvodaya Hospital and Trauma Centre"
+          },
+          "clinic": {
+            "within_1km": 1,
+            "within_3km": 12,
+            "within_5km": 42,
+            "nearest_km": 0.773,
+            "nearest_name": "Drishti Eye Care"
+          },
+          "pharmacy": {
+            "within_1km": 2,
+            "within_3km": 7,
+            "within_5km": 26,
+            "nearest_km": 0.466,
+            "nearest_name": "Family Care Medicos"
+          },
+          "doctors": {
+            "within_1km": 1,
+            "within_3km": 4,
+            "within_5km": 9,
+            "nearest_km": 0.494,
+            "nearest_name": "Doctor Bhargava Clinic"
+          },
+          "centre": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 3,
+            "nearest_km": 3.94,
+            "nearest_name": "Maternity and Child Welfare Centre"
+          },
+          "dentist": {
+            "within_1km": 0,
+            "within_3km": 1,
+            "within_5km": 7,
+            "nearest_km": 1.224,
+            "nearest_name": "PANT DENSTIST"
+          },
+          "diagnostic_laboratory": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 5,
+            "nearest_km": 3.115,
+            "nearest_name": "osm_node_11586192727"
+          }
+        }
+      },
+      "Vasundhara": {
+        "coordinate_confidence": "high",
+        "measurement_method": "wgs84_geodesic_straight_line",
+        "education": {
+          "school_within_1km": 3,
+          "school_within_3km": 16,
+          "school_within_5km": 39,
+          "nearest_school_km": 0.263,
+          "nearest_school_name": "Amity International School",
+          "category_distribution_5km": {
+            "school": 39,
+            "college": 13,
+            "kindergarten": 1
+          }
+        },
+        "healthcare": {
+          "hospital": {
+            "within_1km": 1,
+            "within_3km": 18,
+            "within_5km": 55,
+            "nearest_km": 0.819,
+            "nearest_name": "Prem Dharam Hospital and Diagnostics"
+          },
+          "clinic": {
+            "within_1km": 1,
+            "within_3km": 8,
+            "within_5km": 23,
+            "nearest_km": 0.952,
+            "nearest_name": "Aakash Medicare"
+          },
+          "pharmacy": {
+            "within_1km": 0,
+            "within_3km": 5,
+            "within_5km": 8,
+            "nearest_km": 2.368,
+            "nearest_name": "Neelkanth"
+          },
+          "doctors": {
+            "within_1km": 0,
+            "within_3km": 3,
+            "within_5km": 8,
+            "nearest_km": 1.527,
+            "nearest_name": "osm_node_7234588285"
+          },
+          "centre": {
+            "within_1km": 1,
+            "within_3km": 2,
+            "within_5km": 2,
+            "nearest_km": 0.933,
+            "nearest_name": "UPHC Sarswati Colony, Sahibabad"
+          },
+          "dentist": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 1,
+            "nearest_km": 3.295,
+            "nearest_name": "PANT DENSTIST"
+          },
+          "diagnostic_laboratory": {
+            "within_1km": 0,
+            "within_3km": 0,
+            "within_5km": 0,
+            "nearest_km": 6.572,
+            "nearest_name": "Max Lab"
+          }
+        }
+      }
+    }
+  },
+  "green_cover": {
+    "localities": {
+      "Indirapuram": {
+        "coordinate_confidence": "medium",
+        "satellite_ndvi_observations": [
+          {
+            "season_tag": "latest_post_monsoon",
+            "acquisition_date": "2026-11-29",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2103,
+            "veg_pct_gt_0_20": 40.66,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20261129T053201_R105_T43RGM_20261129T084005"
+          },
+          {
+            "season_tag": "recent_summer",
+            "acquisition_date": "2025-04-08",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.23,
+            "veg_pct_gt_0_20": 47.44,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20250408T052711_R105_T43RGM_20250408T105617"
+          },
+          {
+            "season_tag": "historical_2021_post_monsoon",
+            "acquisition_date": "2021-10-11",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.3176,
+            "veg_pct_gt_0_20": 58.83,
+            "cloud_pct": 0.5,
+            "scene_id": "S2B_MSIL2A_20211011T052739_R105_T43RGM_20211011T160724"
+          }
+        ],
+        "osm_green_spaces_1_5km": {
+          "count": 54,
+          "nearest_km": 0.054,
+          "nearest_name": "Badminton Court",
+          "category_distribution": {
+            "recreation_ground": 6,
+            "park": 46,
+            "grass": 1,
+            "grassland": 1
+          },
+          "attribution": "\u00a9 OpenStreetMap contributors (ODbL)"
+        }
+      },
+      "Mohan Nagar": {
+        "coordinate_confidence": "low",
+        "satellite_ndvi_observations": [
+          {
+            "season_tag": "latest_post_monsoon",
+            "acquisition_date": "2026-11-29",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2154,
+            "veg_pct_gt_0_20": 42.77,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20261129T053201_R105_T43RGM_20261129T084005"
+          },
+          {
+            "season_tag": "recent_summer",
+            "acquisition_date": "2025-04-08",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2056,
+            "veg_pct_gt_0_20": 41.09,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20250408T052711_R105_T43RGM_20250408T105617"
+          },
+          {
+            "season_tag": "historical_2021_post_monsoon",
+            "acquisition_date": "2021-10-11",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2952,
+            "veg_pct_gt_0_20": 54.69,
+            "cloud_pct": 0.27,
+            "scene_id": "S2B_MSIL2A_20211011T052739_R105_T43RGM_20211011T160724"
+          }
+        ],
+        "osm_green_spaces_1_5km": {
+          "count": 89,
+          "nearest_km": 0.008,
+          "nearest_name": "osm_way_206943698",
+          "category_distribution": {
+            "recreation_ground": 3,
+            "park": 77,
+            "wood": 4,
+            "village_green": 1,
+            "grass": 4
+          },
+          "attribution": "\u00a9 OpenStreetMap contributors (ODbL)"
+        }
+      },
+      "Pratap Vihar": {
+        "coordinate_confidence": "medium",
+        "satellite_ndvi_observations": [
+          {
+            "season_tag": "latest_post_monsoon",
+            "acquisition_date": "2026-11-29",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.1735,
+            "veg_pct_gt_0_20": 30.9,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20261129T053201_R105_T43RGM_20261129T084005"
+          },
+          {
+            "season_tag": "recent_summer",
+            "acquisition_date": "2025-04-08",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.173,
+            "veg_pct_gt_0_20": 30.73,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20250408T052711_R105_T43RGM_20250408T105617"
+          },
+          {
+            "season_tag": "historical_2021_post_monsoon",
+            "acquisition_date": "2021-10-11",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2566,
+            "veg_pct_gt_0_20": 44.88,
+            "cloud_pct": 1.27,
+            "scene_id": "S2B_MSIL2A_20211011T052739_R105_T43RGM_20211011T160724"
+          }
+        ],
+        "osm_green_spaces_1_5km": {
+          "count": 16,
+          "nearest_km": 0.993,
+          "nearest_name": "osm_way_1279446132",
+          "category_distribution": {
+            "garden": 3,
+            "park": 10,
+            "scrub": 2,
+            "grass": 1
+          },
+          "attribution": "\u00a9 OpenStreetMap contributors (ODbL)"
+        }
+      },
+      "Vaishali": {
+        "coordinate_confidence": "medium",
+        "satellite_ndvi_observations": [
+          {
+            "season_tag": "latest_post_monsoon",
+            "acquisition_date": "2026-11-29",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2377,
+            "veg_pct_gt_0_20": 47.76,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20261129T053201_R105_T43RGM_20261129T084005"
+          },
+          {
+            "season_tag": "recent_summer",
+            "acquisition_date": "2025-04-08",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2417,
+            "veg_pct_gt_0_20": 51.16,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20250408T052711_R105_T43RGM_20250408T105617"
+          },
+          {
+            "season_tag": "historical_2021_post_monsoon",
+            "acquisition_date": "2021-10-11",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.3583,
+            "veg_pct_gt_0_20": 63.43,
+            "cloud_pct": 0.27,
+            "scene_id": "S2B_MSIL2A_20211011T052739_R105_T43RGM_20211011T160724"
+          }
+        ],
+        "osm_green_spaces_1_5km": {
+          "count": 40,
+          "nearest_km": 0.0,
+          "nearest_name": "osm_way_196045333",
+          "category_distribution": {
+            "park": 39,
+            "garden": 1
+          },
+          "attribution": "\u00a9 OpenStreetMap contributors (ODbL)"
+        }
+      },
+      "Vasundhara": {
+        "coordinate_confidence": "high",
+        "satellite_ndvi_observations": [
+          {
+            "season_tag": "latest_post_monsoon",
+            "acquisition_date": "2026-11-29",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2357,
+            "veg_pct_gt_0_20": 49.02,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20261129T053201_R105_T43RGM_20261129T084005"
+          },
+          {
+            "season_tag": "recent_summer",
+            "acquisition_date": "2025-04-08",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.2234,
+            "veg_pct_gt_0_20": 44.6,
+            "cloud_pct": 0.0,
+            "scene_id": "S2C_MSIL2A_20250408T052711_R105_T43RGM_20250408T105617"
+          },
+          {
+            "season_tag": "historical_2021_post_monsoon",
+            "acquisition_date": "2021-10-11",
+            "satellite_product": "Sentinel-2 L2A",
+            "resolution_m": 10.0,
+            "buffer_km": 1.5,
+            "mean_ndvi": 0.3042,
+            "veg_pct_gt_0_20": 57.86,
+            "cloud_pct": 1.33,
+            "scene_id": "S2B_MSIL2A_20211011T052739_R105_T43RGM_20211011T160724"
+          }
+        ],
+        "osm_green_spaces_1_5km": {
+          "count": 102,
+          "nearest_km": 0.156,
+          "nearest_name": "osm_node_11696907580",
+          "category_distribution": {
+            "garden": 1,
+            "park": 97,
+            "village_green": 2,
+            "grassland": 1,
+            "grass": 1
+          },
+          "attribution": "\u00a9 OpenStreetMap contributors (ODbL)"
+        }
+      }
+    }
+  },
+  "transit": {
+    "methodology": "wgs84_geodesic_straight_line (not road travel time)",
+    "proposed_infrastructure_excluded": [
+      "INFRA-08",
+      "INFRA-09"
+    ],
+    "localities": {
+      "Indirapuram": {
+        "coordinate_confidence": "medium",
+        "nearest_metro_station": "Noida Electronic City",
+        "nearest_metro_km": 1.499,
+        "metro_within_3km": 3,
+        "metro_within_5km": 13,
+        "nearest_rrts_station": "Sahibabad",
+        "nearest_rrts_km": 3.3,
+        "nearest_expressway_km": 0.634,
+        "nearest_elevated_road_km": 0.621
+      },
+      "Mohan Nagar": {
+        "coordinate_confidence": "low",
+        "nearest_metro_station": "Mohan Nagar",
+        "nearest_metro_km": 0.0,
+        "metro_within_3km": 5,
+        "metro_within_5km": 8,
+        "nearest_rrts_station": "Sahibabad",
+        "nearest_rrts_km": 1.966,
+        "nearest_expressway_km": 1.688,
+        "nearest_elevated_road_km": 0.008
+      },
+      "Pratap Vihar": {
+        "coordinate_confidence": "medium",
+        "nearest_metro_station": "Shaheed Sthal",
+        "nearest_metro_km": 2.955,
+        "metro_within_3km": 1,
+        "metro_within_5km": 6,
+        "nearest_rrts_station": "Ghaziabad",
+        "nearest_rrts_km": 3.138,
+        "nearest_expressway_km": 0.399,
+        "nearest_elevated_road_km": 0.382
+      },
+      "Vaishali": {
+        "coordinate_confidence": "medium",
+        "nearest_metro_station": "Vaishali",
+        "nearest_metro_km": 0.552,
+        "metro_within_3km": 7,
+        "metro_within_5km": 21,
+        "nearest_rrts_station": "Anand Vihar",
+        "nearest_rrts_km": 1.75,
+        "nearest_expressway_km": 1.201,
+        "nearest_elevated_road_km": 1.61
+      },
+      "Vasundhara": {
+        "coordinate_confidence": "high",
+        "nearest_metro_station": "Shyam Park",
+        "nearest_metro_km": 1.772,
+        "metro_within_3km": 4,
+        "metro_within_5km": 10,
+        "nearest_rrts_station": "Sahibabad",
+        "nearest_rrts_km": 0.91,
+        "nearest_expressway_km": 0.22,
+        "nearest_elevated_road_km": 1.714
+      }
+    }
+  },
+  "aqi": {
+    "localities": {
+      "Indirapuram": {
+        "coordinate_confidence": "medium",
+        "nearest_station": "Indirapuram",
+        "nearest_distance_km": 1.099,
+        "second_nearest_station": "Vasundhara",
+        "second_nearest_distance_km": 2.567,
+        "coverage_status": "Reasonable coverage",
+        "disclosure": "Station-level 24H CPCB measurement (5 pollutants: PM2.5, PM10, NO2, SO2, NH3); not a direct in-locality street-level reading."
+      },
+      "Mohan Nagar": {
+        "coordinate_confidence": "low",
+        "nearest_station": "Vasundhara",
+        "nearest_distance_km": 3.302,
+        "second_nearest_station": "Indirapuram",
+        "second_nearest_distance_km": 4.387,
+        "coverage_status": "Poor coverage",
+        "disclosure": "Station-level 24H CPCB measurement (5 pollutants: PM2.5, PM10, NO2, SO2, NH3); not a direct in-locality street-level reading."
+      },
+      "Pratap Vihar": {
+        "coordinate_confidence": "medium",
+        "nearest_station": "Indirapuram",
+        "nearest_distance_km": 5.055,
+        "second_nearest_station": "Vasundhara",
+        "second_nearest_distance_km": 5.424,
+        "coverage_status": "Poor coverage (>5 km gap)",
+        "disclosure": "Station-level 24H CPCB measurement (5 pollutants: PM2.5, PM10, NO2, SO2, NH3); not a direct in-locality street-level reading."
+      },
+      "Vaishali": {
+        "coordinate_confidence": "medium",
+        "nearest_station": "Indirapuram",
+        "nearest_distance_km": 2.288,
+        "second_nearest_station": "Vasundhara",
+        "second_nearest_distance_km": 2.645,
+        "coverage_status": "Limited coverage",
+        "disclosure": "Station-level 24H CPCB measurement (5 pollutants: PM2.5, PM10, NO2, SO2, NH3); not a direct in-locality street-level reading."
+      },
+      "Vasundhara": {
+        "coordinate_confidence": "high",
+        "nearest_station": "Vasundhara",
+        "nearest_distance_km": 1.827,
+        "second_nearest_station": "Indirapuram",
+        "second_nearest_distance_km": 2.526,
+        "coverage_status": "Reasonable coverage",
+        "disclosure": "Station-level 24H CPCB measurement (5 pollutants: PM2.5, PM10, NO2, SO2, NH3); not a direct in-locality street-level reading."
+      }
+    }
+  }
+}

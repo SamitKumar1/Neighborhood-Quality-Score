@@ -1,0 +1,15 @@
+{
+  "mapping_id": "transit_osm_stations_mapping_v1",
+  "contract_id": "transit_canonical_v1",
+  "source_dataset_id": "osm_transit_stations_v1",
+  "source_file": "backend/research/infrastructure/data/processed/transit_stations.csv",
+  "file_format": "CSV",
+  "database_destination": "transit_infrastructure",
+  "field_mappings": [
+    {"source_field": "osm_id", "canonical_field": "infra_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "station_name", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "mode", "canonical_field": "infra_type", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "Metro->metro_station, RRTS->rrts_station", "missing_handling": "reject", "validation_rule": "TRN-01"},
+    {"source_field": "latitude,longitude", "canonical_field": "geom", "source_type": "float,float", "canonical_type": "geometry(Geometry,4326)", "required": true, "transformation": "ST_SetSRID(ST_MakePoint(longitude, latitude), 4326); operational_status='operational'", "missing_handling": "reject", "validation_rule": "GEO-02, TRN-01"},
+    {"source_field": "osm_id", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"}
+  ]
+}

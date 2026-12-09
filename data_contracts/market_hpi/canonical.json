@@ -1,0 +1,22 @@
+{
+  "contract_id": "market_hpi_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "market_benchmarks",
+  "canonical_destination": "market_benchmarks",
+  "geographic_resolution": "city",
+  "temporal_resolution": "quarterly",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "original_record_id", "collected_at"],
+  "missing_value_policy": "NHB RESIDEX Ghaziabad and RBI HPI Delhi remain geographically separate; HPI@Market N/A quarters remain NULL.",
+  "fields": [
+    {"name": "provider", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "NHB or RBI", "validation": "non-empty string", "example": "NHB"},
+    {"name": "index_name", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Official index series name", "validation": "non-empty string", "example": "NHB RESIDEX (HPI@Assessment)"},
+    {"name": "geographic_area", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Ghaziabad or Delhi", "validation": "non-empty string", "example": "Ghaziabad"},
+    {"name": "geographic_resolution", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "city", "validation": "in ['city','national','state']", "example": "city"},
+    {"name": "index_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "assessment_valuation vs market_price", "validation": "non-empty string", "example": "assessment_valuation"},
+    {"name": "base_year", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Index base year", "validation": "non-empty string", "example": "2017-18=100"},
+    {"name": "observation_quarter", "data_type": "string", "required": true, "nullable": false, "unit": "YYYY-QN", "description": "Calendar quarter", "validation": "matches ^\\d{4}-Q[1-4]$", "example": "2018-Q2"},
+    {"name": "index_value", "data_type": "numeric(12,4)", "required": false, "nullable": true, "unit": "index", "description": "Index value", "validation": "numeric or NULL", "example": 104.0},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "nhb_residex_ghaziabad_v1"},
+    {"name": "original_record_id", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Deterministic index|geo|quarter key", "validation": "non-empty string", "example": "NHB RESIDEX (HPI@Assessment)|Ghaziabad|2018-Q2"}
+  ]
+}

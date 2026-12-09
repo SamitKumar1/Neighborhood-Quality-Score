@@ -1,0 +1,22 @@
+{
+  "contract_id": "aqi_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "aqi",
+  "canonical_destination": "aqi_observations",
+  "geographic_resolution": "monitoring_station",
+  "temporal_resolution": "daily_24h_or_hourly_1h",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "original_record_id", "collected_at"],
+  "missing_value_policy": "Missing pollutant measurements remain NULL; never impute 0. CO and O3 24H daily means must not be used as 8H CPCB AQI inputs.",
+  "fields": [
+    {"name": "station_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to aqi_stations.id", "validation": "must resolve to aqi_stations", "example": "vasundhara"},
+    {"name": "pollutant_code", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Canonical pollutant identifier", "validation": "in ['PM2.5','PM10','NO2','SO2','NH3','CO','O3','PB']", "example": "PM2.5"},
+    {"name": "value", "data_type": "numeric(12,4)", "required": false, "nullable": true, "unit": "µg/m³ or mg/m³", "description": "Measured concentration", "validation": "NULL or >= 0", "example": 281.24},
+    {"name": "unit", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Measurement unit (µg/m³; mg/m³ for CO)", "validation": "non-empty unit", "example": "µg/m³"},
+    {"name": "averaging_period", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "24H, 1H, or snapshot", "validation": "in ['24H','1H','snapshot']", "example": "24H"},
+    {"name": "observed_date", "data_type": "date", "required": true, "nullable": false, "unit": "YYYY-MM-DD", "description": "Observation calendar date (IST)", "validation": "valid ISO date", "example": "2026-11-12"},
+    {"name": "observed_at", "data_type": "timestamptz", "required": false, "nullable": true, "unit": "ISO-8601", "description": "Instantaneous/hourly timestamp if available", "validation": "valid timestamp or NULL", "example": "2026-11-12T00:00:00+05:30"},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "cpcb_historical_24h_v1"},
+    {"name": "original_record_id", "data_type": "string", "required": false, "nullable": true, "unit": null, "description": "Deterministic source row key", "validation": "station_id|date|pollutant", "example": "dasna_dehat|2026-11-12|PM2.5"},
+    {"name": "collected_at", "data_type": "timestamptz", "required": false, "nullable": true, "unit": "ISO-8601", "description": "Collection timestamp", "validation": "valid timestamp or NULL", "example": "2026-12-01T00:00:00Z"}
+  ]
+}

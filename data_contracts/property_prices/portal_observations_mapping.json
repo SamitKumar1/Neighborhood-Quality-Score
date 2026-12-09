@@ -1,0 +1,18 @@
+{
+  "mapping_id": "property_prices_99acres_mapping_v1",
+  "contract_id": "property_prices_canonical_v1",
+  "source_dataset_id": "99acres_asking_prices_v1",
+  "source_file": "backend/research/real_estate_prices/data/processed/locality_price_extended.csv",
+  "file_format": "CSV",
+  "database_destination": "property_price_observations",
+  "field_mappings": [
+    {"source_field": "locality", "canonical_field": "locality_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup localities.id by name", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "quarter", "canonical_field": "observation_quarter", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "PRC-01"},
+    {"source_field": "observation_period", "canonical_field": "observation_period", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "direct; set is_partial_period=true when 'Till Nov 2026'", "missing_handling": "NULL", "validation_rule": "PRC-02"},
+    {"source_field": "average_price_per_sqft", "canonical_field": "price_per_sqft", "source_type": "float", "canonical_type": "numeric(12,2)", "required": false, "transformation": "parse float", "missing_handling": "NULL", "validation_rule": "PRC-01"},
+    {"source_field": "property_type", "canonical_field": "property_category", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "preserve Flat/Apartment vs Builder Floor", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "area_basis", "canonical_field": "area_basis", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct ('Super Built up Area')", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "price_type", "canonical_field": "price_type", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct ('asking_price'); force publication_eligibility='gated_pending_licensing'", "missing_handling": "reject", "validation_rule": "PRC-01, PRC-03"},
+    {"source_field": "locality,quarter,property_type", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "concat locality|quarter|property_type", "missing_handling": "derived", "validation_rule": "GEN-01"}
+  ]
+}

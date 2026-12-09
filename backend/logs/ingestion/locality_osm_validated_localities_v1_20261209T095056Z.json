@@ -1,0 +1,33 @@
+{
+  "pipeline_name": "locality",
+  "dataset_code": "osm_validated_localities_v1",
+  "contract_id": "localities_canonical_v1",
+  "input_path": "/Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/aqi/processed/validated_localities.json",
+  "file_checksum": "4c0293091aca524a71ba5c6fa01a2a4ab1a4aad21222cc12ce32e2ea6f184c73",
+  "dry_run": true,
+  "started_at": "2026-12-09T09:50:56.257239+00:00",
+  "completed_at": "2026-12-09T09:50:56.538745+00:00",
+  "status": "succeeded",
+  "run_id": null,
+  "records_read": 5,
+  "records_normalized": 5,
+  "records_passed": 4,
+  "records_with_warnings": 1,
+  "records_quarantined": 0,
+  "records_rejected": 0,
+  "records_collapsed_duplicates": 0,
+  "records_inserted": 0,
+  "records_updated": 0,
+  "records_skipped": 0,
+  "final_db_count": null,
+  "error_summary": null,
+  "issues": [
+    {
+      "rule_id": "LOC-01",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Mohan Nagar",
+      "message": "Low-confidence proxy coordinate preserved (no boundary fabricated)"
+    }
+  ],
+  "total_issues_logged": 1
+}

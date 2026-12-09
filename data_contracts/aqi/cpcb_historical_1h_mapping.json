@@ -1,0 +1,14 @@
+{
+  "mapping_id": "aqi_cpcb_1h_mapping_v1",
+  "contract_id": "aqi_canonical_v1",
+  "source_dataset_id": "cpcb_historical_1h_vasundhara_2022_v1",
+  "source_file": "backend/research/aqi/raw/historical/1H/2022/vasundhara.csv",
+  "file_format": "CSV",
+  "database_destination": "aqi_observations",
+  "field_mappings": [
+    {"source_field": "Timestamp", "canonical_field": "observed_at", "source_type": "string", "canonical_type": "timestamptz", "required": true, "transformation": "parse YYYY-MM-DD HH:MM:SS as +05:30; derive observed_date", "missing_handling": "reject", "validation_rule": "valid timestamp"},
+    {"source_field": "PM2.5 (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot averaging_period='1H'", "missing_handling": "NULL", "validation_rule": "AQI-03"},
+    {"source_field": "CO (mg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot averaging_period='1H'", "missing_handling": "NULL", "validation_rule": "AQI-03"},
+    {"source_field": "Ozone (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot averaging_period='1H'", "missing_handling": "NULL", "validation_rule": "AQI-03"}
+  ]
+}

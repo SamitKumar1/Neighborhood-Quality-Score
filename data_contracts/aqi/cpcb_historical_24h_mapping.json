@@ -1,0 +1,25 @@
+{
+  "mapping_id": "aqi_cpcb_24h_mapping_v1",
+  "contract_id": "aqi_canonical_v1",
+  "source_dataset_id": "cpcb_historical_24h_v1",
+  "source_file": "backend/research/aqi/processed/historical_24h_consolidated.csv",
+  "file_format": "CSV",
+  "database_destination": "aqi_observations",
+  "transformation_note": "Wide pollutant columns are unpivoted (melted) into normalized (station_id, pollutant_code, observed_date) rows. Only PM2.5, PM10, NO2, SO2, NH3 are eligible for V1 AQI calculation; CO (mg/m³) and Ozone (µg/m³) are stored with averaging_period='24H' and excluded from 8H AQI.",
+  "field_mappings": [
+    {"source_field": "station_id", "canonical_field": "station_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup aqi_stations.id by station_code", "missing_handling": "quarantine", "validation_rule": "GEN-01"},
+    {"source_field": "date", "canonical_field": "observed_date", "source_type": "string", "canonical_type": "date", "required": true, "transformation": "parse YYYY-MM-DD", "missing_handling": "reject", "validation_rule": "valid ISO date"},
+    {"source_field": "timestamp", "canonical_field": "observed_at", "source_type": "string", "canonical_type": "timestamptz", "required": false, "transformation": "parse YYYY-MM-DD HH:MM:SS as Asia/Kolkata (+05:30)", "missing_handling": "NULL", "validation_rule": "optional"},
+    {"source_field": "PM2.5 (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='PM2.5', unit='µg/m³'", "missing_handling": "NULL (never 0)", "validation_rule": "AQI-03"},
+    {"source_field": "PM10 (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='PM10', unit='µg/m³'", "missing_handling": "NULL (never 0)", "validation_rule": "AQI-03"},
+    {"source_field": "NO2 (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='NO2', unit='µg/m³'", "missing_handling": "NULL (never 0)", "validation_rule": "AQI-03"},
+    {"source_field": "SO2 (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='SO2', unit='µg/m³'", "missing_handling": "NULL (never 0)", "validation_rule": "AQI-03"},
+    {"source_field": "NH3 (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='NH3', unit='µg/m³'", "missing_handling": "NULL (never 0)", "validation_rule": "AQI-03"},
+    {"source_field": "CO (mg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='CO', unit='mg/m³', averaging_period='24H'", "missing_handling": "NULL", "validation_rule": "AQI-02"},
+    {"source_field": "Ozone (µg/m³)", "canonical_field": "value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "unpivot pollutant_code='O3', unit='µg/m³', averaging_period='24H'", "missing_handling": "NULL", "validation_rule": "AQI-02"},
+    {"source_field": "station_id,date,source_file", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "concat station_id|date|pollutant_code", "missing_handling": "derived", "validation_rule": "GEN-01"}
+  ],
+  "excluded_fields": [
+    {"source_field": "NO (µg/m³), NOx (ppb), Benzene, Toluene, Xylene, AT, RH, WS, WD, RF, SR, BP, VWS", "reason": "Non-criteria pollutants and meteorological telemetry excluded from V1 CPCB 5-pollutant AQI; preserved in raw/processed CSVs."}
+  ]
+}

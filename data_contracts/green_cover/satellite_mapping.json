@@ -1,0 +1,18 @@
+{
+  "mapping_id": "green_cover_satellite_mapping_v1",
+  "contract_id": "green_cover_canonical_v1",
+  "source_dataset_id": "sentinel2_ndvi_v1",
+  "source_file": "backend/research/green_cover/data/processed/green_cover_ndvi_sample.csv",
+  "file_format": "CSV",
+  "database_destination": "green_cover_observations",
+  "field_mappings": [
+    {"source_field": "locality", "canonical_field": "locality_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup localities.id by name", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "season_tag", "canonical_field": "observation_period", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "season_tag", "canonical_field": "season_tag", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "acquisition_date", "canonical_field": "acquisition_date", "source_type": "string", "canonical_type": "date", "required": true, "transformation": "parse YYYY-MM-DD", "missing_handling": "reject", "validation_rule": "valid ISO date"},
+    {"source_field": "buffer_km", "canonical_field": "buffer_km", "source_type": "float", "canonical_type": "numeric(6,2)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GRN-01"},
+    {"source_field": "mean_ndvi", "canonical_field": "mean_ndvi", "source_type": "float", "canonical_type": "numeric(6,4)", "required": false, "transformation": "direct", "missing_handling": "NULL", "validation_rule": "GRN-01"},
+    {"source_field": "veg_pct_gt_0_20", "canonical_field": "veg_pct_gt_0_20", "source_type": "float", "canonical_type": "numeric(6,2)", "required": false, "transformation": "direct", "missing_handling": "NULL", "validation_rule": "0..100"},
+    {"source_field": "scene_id", "canonical_field": "scene_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct; satellite_product='Sentinel-2 L2A', resolution_m=10.0", "missing_handling": "reject", "validation_rule": "non-empty"}
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "pipeline_name": "property_prices",
+  "dataset_code": "99acres_asking_prices_v1",
+  "contract_id": "property_prices_canonical_v1",
+  "input_path": "/Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/data/processed/locality_price_extended.csv",
+  "file_checksum": "a259f3b41e52831d3daccc177c917f68d6e4ecb18eac37b86243021587980582",
+  "dry_run": true,
+  "started_at": "2026-12-09T09:50:57.386709+00:00",
+  "completed_at": "2026-12-09T09:50:57.409073+00:00",
+  "status": "succeeded",
+  "run_id": null,
+  "records_read": 167,
+  "records_normalized": 167,
+  "records_passed": 158,
+  "records_with_warnings": 9,
+  "records_quarantined": 0,
+  "records_rejected": 0,
+  "records_collapsed_duplicates": 0,
+  "records_inserted": 0,
+  "records_updated": 0,
+  "records_skipped": 0,
+  "final_db_count": null,
+  "error_summary": null,
+  "issues": [
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Indirapuram|2026-Q4|Flat/Apartment",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Indirapuram|2026-Q4|Builder Floor",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Mohan Nagar|2026-Q4|Flat/Apartment",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Pratap Vihar|2026-Q4|Flat/Apartment",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Pratap Vihar|2026-Q4|Builder Floor",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Vaishali|2026-Q4|Flat/Apartment",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Vaishali|2026-Q4|Builder Floor",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Vasundhara|2026-Q4|Flat/Apartment",
+      "message": "Partial quarter: Till Nov 2026"
+    },
+    {
+      "rule_id": "PRC-02",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Vasundhara|2026-Q4|Builder Floor",
+      "message": "Partial quarter: Till Nov 2026"
+    }
+  ],
+  "total_issues_logged": 9
+}

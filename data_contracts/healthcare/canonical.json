@@ -1,0 +1,23 @@
+{
+  "contract_id": "healthcare_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "healthcare",
+  "canonical_destination": "healthcare_facilities",
+  "geographic_resolution": "point",
+  "temporal_resolution": "snapshot",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "original_record_id", "collected_at"],
+  "missing_value_policy": "Missing name, ownership, speciality, and capacity remain NULL; never merge clinics/pharmacies into hospitals.",
+  "fields": [
+    {"name": "facility_code", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Unique canonical facility code", "validation": "non-empty unique string", "example": "osm_node_571595057"},
+    {"name": "name", "data_type": "string", "required": false, "nullable": true, "unit": null, "description": "Facility name", "validation": "string or NULL", "example": null},
+    {"name": "facility_category", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Distinct healthcare category", "validation": "in ['hospital','clinic','pharmacy','doctors','centre','dentist','diagnostic_laboratory','other']", "example": "pharmacy"},
+    {"name": "facility_subtype", "data_type": "string", "required": false, "nullable": true, "unit": null, "description": "Optional OSM subtype", "validation": "string or NULL", "example": null},
+    {"name": "ownership", "data_type": "string", "required": false, "nullable": true, "unit": null, "description": "Operator type if tagged", "validation": "string or NULL", "example": null},
+    {"name": "capacity", "data_type": "integer", "required": false, "nullable": true, "unit": "beds", "description": "Bed capacity if verified", "validation": "NULL or >= 0", "example": null},
+    {"name": "latitude", "data_type": "numeric(10,7)", "required": true, "nullable": false, "unit": "degrees", "description": "WGS84 latitude", "validation": "-90 <= lat <= 90", "example": 28.6342666},
+    {"name": "longitude", "data_type": "numeric(10,7)", "required": true, "nullable": false, "unit": "degrees", "description": "WGS84 longitude", "validation": "-180 <= lon <= 180", "example": 77.3698195},
+    {"name": "geom", "data_type": "geometry(Point,4326)", "required": true, "nullable": false, "unit": "EPSG:4326", "description": "PostGIS point geometry", "validation": "valid Point SRID 4326", "example": "POINT(77.3698195 28.6342666)"},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "osm_healthcare_v1"},
+    {"name": "original_record_id", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Original OSM element ID", "validation": "non-empty string", "example": "node/571595057"}
+  ]
+}

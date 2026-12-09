@@ -1,0 +1,19 @@
+{
+  "mapping_id": "market_hpi_rbi_delhi_mapping_v1",
+  "contract_id": "market_hpi_canonical_v1",
+  "source_dataset_id": "rbi_hpi_delhi_v1",
+  "source_file": "backend/research/real_estate_prices/data/processed/market_benchmark_series.csv",
+  "file_format": "CSV",
+  "database_destination": "market_benchmarks",
+  "row_filter": "index_name LIKE 'RBI%' AND geography = 'Delhi'",
+  "field_mappings": [
+    {"source_field": "index_name", "canonical_field": "index_name", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct; provider='RBI'", "missing_handling": "reject", "validation_rule": "HPI-01"},
+    {"source_field": "geography", "canonical_field": "geographic_area", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct ('Delhi')", "missing_handling": "reject", "validation_rule": "HPI-01"},
+    {"source_field": "geographic_resolution", "canonical_field": "geographic_resolution", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct ('city')", "missing_handling": "reject", "validation_rule": "HPI-01"},
+    {"source_field": "price_basis", "canonical_field": "index_type", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "HPI-01"},
+    {"source_field": "base_year", "canonical_field": "base_year", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct ('2010-11=100')", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "quarter", "canonical_field": "observation_quarter", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "HPI-01"},
+    {"source_field": "index_value", "canonical_field": "index_value", "source_type": "float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "parse float", "missing_handling": "NULL", "validation_rule": "numeric or NULL"},
+    {"source_field": "index_name,geography,quarter", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "concat index_name|geography|quarter", "missing_handling": "derived", "validation_rule": "GEN-01"}
+  ]
+}

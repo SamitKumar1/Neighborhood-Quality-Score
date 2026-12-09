@@ -1,0 +1,20 @@
+{
+  "contract_id": "crime_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "crime_macro_context",
+  "canonical_destination": "crime_observations",
+  "geographic_resolution": "district_or_metro_city",
+  "temporal_resolution": "annual",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "original_record_id", "collected_at"],
+  "missing_value_policy": "Missing years (NCRB 2023-2024, UP SCRB 2017-2024) and rotated PDF tables remain unextracted/NULL. Never assign district/city counts to localities.",
+  "fields": [
+    {"name": "administrative_unit", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "District or Metro City name", "validation": "non-empty string", "example": "Ghaziabad"},
+    {"name": "geographic_resolution", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "district, metro_city, or state", "validation": "in ['district','metro_city','state']", "example": "district"},
+    {"name": "crime_category", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Official NCRB/SCRB crime head", "validation": "non-empty string", "example": "Total Cognizable Cases (IPC)"},
+    {"name": "cases_count", "data_type": "integer", "required": false, "nullable": true, "unit": "cases", "description": "Registered cases count", "validation": "NULL or >= 0", "example": 10217},
+    {"name": "reporting_year", "data_type": "integer", "required": true, "nullable": false, "unit": "year", "description": "Calendar reporting year", "validation": "2010 <= year <= 2030", "example": 2010},
+    {"name": "reporting_authority", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "NCRB or UP_SCRB", "validation": "non-empty string", "example": "UP_SCRB"},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "crime_ghaziabad_historical_v1"},
+    {"name": "original_record_id", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Report + page + crime_head key", "validation": "non-empty string", "example": "UP_SCRB|2010|p21|Total Cognizable Cases (IPC)"}
+  ]
+}

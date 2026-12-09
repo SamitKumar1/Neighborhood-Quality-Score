@@ -1,0 +1,18 @@
+{
+  "mapping_id": "aqi_datagovin_realtime_mapping_v1",
+  "contract_id": "aqi_canonical_v1",
+  "source_dataset_id": "datagovin_realtime_aqi_v1",
+  "source_file": "backend/research/aqi/processed/aqi_cleaned.json",
+  "file_format": "JSON",
+  "database_destination": "aqi_observations",
+  "field_mappings": [
+    {"source_field": "station", "canonical_field": "station_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup aqi_stations.id by official_name", "missing_handling": "quarantine", "validation_rule": "GEN-01"},
+    {"source_field": "pollutant_id", "canonical_field": "pollutant_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "map OZONE->O3, PM2.5->PM2.5, PM10->PM10, NO2->NO2, SO2->SO2, NH3->NH3, CO->CO", "missing_handling": "quarantine", "validation_rule": "AQI-01"},
+    {"source_field": "avg_value", "canonical_field": "value", "source_type": "string|float", "canonical_type": "numeric(12,4)", "required": false, "transformation": "parse float; 'NA'->NULL", "missing_handling": "NULL", "validation_rule": "AQI-03"},
+    {"source_field": "last_update", "canonical_field": "observed_at", "source_type": "string", "canonical_type": "timestamptz", "required": true, "transformation": "parse DD-MM-YYYY HH:MM:SS as +05:30; derive observed_date", "missing_handling": "reject", "validation_rule": "valid timestamp"},
+    {"source_field": "station,last_update,pollutant_id", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "concat station|last_update|pollutant_id", "missing_handling": "derived", "validation_rule": "GEN-01"}
+  ],
+  "excluded_fields": [
+    {"source_field": "min_value, max_value", "reason": "API sub-index min/max retained in processing_metadata JSONB if needed; avg_value is canonical."}
+  ]
+}

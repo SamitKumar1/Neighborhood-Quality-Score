@@ -1,0 +1,15 @@
+{
+  "mapping_id": "transit_osm_roads_mapping_v1",
+  "contract_id": "transit_canonical_v1",
+  "source_dataset_id": "osm_road_corridors_v1",
+  "source_file": "backend/research/infrastructure/data/processed/road_corridors.geojson",
+  "file_format": "GeoJSON",
+  "database_destination": "transit_infrastructure",
+  "field_mappings": [
+    {"source_field": "properties.osm_id", "canonical_field": "infra_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "properties.name", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "fallback to properties.ref or properties.osm_id", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "properties.highway", "canonical_field": "infra_type", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "motorway->expressway, trunk->elevated_road, primary->arterial_road", "missing_handling": "reject", "validation_rule": "TRN-01"},
+    {"source_field": "geometry", "canonical_field": "geom", "source_type": "GeoJSON LineString", "canonical_type": "geometry(Geometry,4326)", "required": true, "transformation": "ST_GeomFromGeoJSON; operational_status='operational'", "missing_handling": "quarantine", "validation_rule": "GEO-02, TRN-01"},
+    {"source_field": "properties.osm_id", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"}
+  ]
+}

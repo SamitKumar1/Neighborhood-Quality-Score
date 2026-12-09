@@ -1,0 +1,19 @@
+{
+  "contract_id": "project_locality_impact_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "project_locality_impact",
+  "canonical_destination": "project_locality_impact",
+  "geographic_resolution": "project_to_locality_geodesic",
+  "temporal_resolution": "snapshot",
+  "provenance_requirements": ["source_dataset_id", "verified_at"],
+  "missing_value_policy": "Do not invent impact distances or confidence; sample relationships remain flagged as preliminary proxy distances.",
+  "fields": [
+    {"name": "project_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to infrastructure_projects.id", "validation": "must resolve", "example": "INFRA-08"},
+    {"name": "locality_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to localities.id", "validation": "must resolve", "example": "indirapuram"},
+    {"name": "distance_km", "data_type": "numeric(10,4)", "required": false, "nullable": true, "unit": "km", "description": "Straight-line geodesic distance", "validation": "NULL or >= 0", "example": 1.499},
+    {"name": "distance_method", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Distance methodology", "validation": "in ['straight_line_reference_point','locality_boundary','route_network','other']", "example": "straight_line_reference_point"},
+    {"name": "impact_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Impact category", "validation": "in ['connectivity','accessibility','congestion','other']", "example": "connectivity"},
+    {"name": "impact_confidence", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Confidence tier", "validation": "in ['high','medium','low','unknown']", "example": "medium"},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "infra_project_impact_sample_v1"}
+  ]
+}

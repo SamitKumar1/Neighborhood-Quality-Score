@@ -1,36 +1,20 @@
 """SQLAlchemy engine, session factory, and connectivity check."""
 
-import os
 from collections.abc import Generator
 
-from dotenv import load_dotenv
-from sqlalchemy import URL, create_engine, text
+from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
-load_dotenv()
-
-
-def _database_url() -> str | URL:
-    """Read the database URL from the environment, with local defaults."""
-    return os.getenv(
-        "DATABASE_URL",
-        URL.create(
-            drivername="postgresql+psycopg",
-            username=os.getenv("POSTGRES_USER", "nqs_local"),
-            password=os.getenv("POSTGRES_PASSWORD", ""),
-            host=os.getenv("POSTGRES_HOST", "localhost"),
-            port=int(os.getenv("POSTGRES_PORT", "5432")),
-            database=os.getenv("POSTGRES_DB", "neighbourhood_score"),
-        ),
-    )
+from app.core.config import get_settings
 
 
 class Base(DeclarativeBase):
     """Base class for ORM models."""
 
 
-engine: Engine = create_engine(_database_url(), pool_pre_ping=True)
+_settings = get_settings()
+engine: Engine = create_engine(_settings.database_url, pool_pre_ping=True)
 SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
 
 

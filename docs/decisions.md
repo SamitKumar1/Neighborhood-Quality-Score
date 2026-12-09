@@ -171,6 +171,36 @@ Developer 1 & Developer 2 (Phase 2 Synthesis).
 **Date:**
 2026-12-06
 
+---
+
+### 99acres Data Redistribution and Public API Restriction
+
+**Status:**
+Accepted (`INTERNAL_ONLY` / Public API Restricted)
+
+**Decision:**
+Raw scraped `99acres` listing/trend observations (`167` rows in `property_price_observations` / `locality_price_extended.csv`) and any `99acres`-derived locality-level metrics remain **internal and experimental only** until commercial redistribution and public display rights are verified in writing. Aggregation does not remove licensing or redistribution risk. Public API routes (`/api/v1/localities/{id}/property-prices`, `/overview`, `/compare`, and `/sources`) must never expose raw `99acres` observations, `99acres`-derived locality asking-price metrics, or restricted listing details. Public market context may expose only `NHB RESIDEX` (`Ghaziabad`) and `RBI HPI` (`Delhi`) with their exact city-level geographic labels, and must return an explicit `NOT_PUBLISHED` / `SOURCE_NOT_CLEARED` status for locality-level asking prices.
+
+**Reason:**
+`99acres` (Info Edge) is a proprietary commercial portal whose terms for automated redistribution and public API display are `Not verified` (`docs/data-quality-and-source-evaluation.md`, `data_contracts/source_registry.csv`).
+
+**Scope & Affected Datasets:**
+- Restricted (`gated_pending_licensing`): `99acres_asking_prices_v1` (`property_price_observations`).
+- Permitted as City-Level Macro Context Only: `nhb_residex_ghaziabad_v1` (`Ghaziabad`) and `rbi_hpi_delhi_v1` (`Delhi`) in `market_benchmarks` — never represented as locality-level prices, and `RBI Delhi` never labeled as Ghaziabad data.
+
+**Public API & Internal Research Implications:**
+- **Public API:** Omission of `99acres`-backed locality asking prices is enforced at the database view (`public_property_price_observations`) and centralized `publication_policy.py` service layer.
+- **Internal Research:** Research/ML prototyping (`EXPERIMENTAL_PIPELINE_ONLY`) may continue internally subject to applicable source terms.
+
+**Evidence Required to Change Decision:**
+Written licensing/API redistribution clearance from Info Edge (`99acres`) or replacement with a cleared public/government dataset (e.g., OCR-verified UP SRO Circle Rates / IGRS UP).
+
+**Review Conditions:**
+Joint review by Developer 1 and Developer 2 before any Task 3.7+ public property-price exposure.
+
+**Date:**
+2026-12-09
+
 ### Final V1 indicator shortlist and exclusion decisions
 
 **Decision:**
@@ -205,6 +235,36 @@ Developer 1 & Developer 2 (Phase 2 Synthesis).
 **Date:**
 2026-12-06
 
+---
+
+### 99acres Data Redistribution and Public API Restriction
+
+**Status:**
+Accepted (`INTERNAL_ONLY` / Public API Restricted)
+
+**Decision:**
+Raw scraped `99acres` listing/trend observations (`167` rows in `property_price_observations` / `locality_price_extended.csv`) and any `99acres`-derived locality-level metrics remain **internal and experimental only** until commercial redistribution and public display rights are verified in writing. Aggregation does not remove licensing or redistribution risk. Public API routes (`/api/v1/localities/{id}/property-prices`, `/overview`, `/compare`, and `/sources`) must never expose raw `99acres` observations, `99acres`-derived locality asking-price metrics, or restricted listing details. Public market context may expose only `NHB RESIDEX` (`Ghaziabad`) and `RBI HPI` (`Delhi`) with their exact city-level geographic labels, and must return an explicit `NOT_PUBLISHED` / `SOURCE_NOT_CLEARED` status for locality-level asking prices.
+
+**Reason:**
+`99acres` (Info Edge) is a proprietary commercial portal whose terms for automated redistribution and public API display are `Not verified` (`docs/data-quality-and-source-evaluation.md`, `data_contracts/source_registry.csv`).
+
+**Scope & Affected Datasets:**
+- Restricted (`gated_pending_licensing`): `99acres_asking_prices_v1` (`property_price_observations`).
+- Permitted as City-Level Macro Context Only: `nhb_residex_ghaziabad_v1` (`Ghaziabad`) and `rbi_hpi_delhi_v1` (`Delhi`) in `market_benchmarks` — never represented as locality-level prices, and `RBI Delhi` never labeled as Ghaziabad data.
+
+**Public API & Internal Research Implications:**
+- **Public API:** Omission of `99acres`-backed locality asking prices is enforced at the database view (`public_property_price_observations`) and centralized `publication_policy.py` service layer.
+- **Internal Research:** Research/ML prototyping (`EXPERIMENTAL_PIPELINE_ONLY`) may continue internally subject to applicable source terms.
+
+**Evidence Required to Change Decision:**
+Written licensing/API redistribution clearance from Info Edge (`99acres`) or replacement with a cleared public/government dataset (e.g., OCR-verified UP SRO Circle Rates / IGRS UP).
+
+**Review Conditions:**
+Joint review by Developer 1 and Developer 2 before any Task 3.7+ public property-price exposure.
+
+**Date:**
+2026-12-09
+
 ### Missingness policy and zero-imputation prohibition
 
 **Decision:**
@@ -229,6 +289,36 @@ Developer 1 & Developer 2 (Phase 2 Synthesis).
 
 **Date:**
 2026-12-06
+
+---
+
+### 99acres Data Redistribution and Public API Restriction
+
+**Status:**
+Accepted (`INTERNAL_ONLY` / Public API Restricted)
+
+**Decision:**
+Raw scraped `99acres` listing/trend observations (`167` rows in `property_price_observations` / `locality_price_extended.csv`) and any `99acres`-derived locality-level metrics remain **internal and experimental only** until commercial redistribution and public display rights are verified in writing. Aggregation does not remove licensing or redistribution risk. Public API routes (`/api/v1/localities/{id}/property-prices`, `/overview`, `/compare`, and `/sources`) must never expose raw `99acres` observations, `99acres`-derived locality asking-price metrics, or restricted listing details. Public market context may expose only `NHB RESIDEX` (`Ghaziabad`) and `RBI HPI` (`Delhi`) with their exact city-level geographic labels, and must return an explicit `NOT_PUBLISHED` / `SOURCE_NOT_CLEARED` status for locality-level asking prices.
+
+**Reason:**
+`99acres` (Info Edge) is a proprietary commercial portal whose terms for automated redistribution and public API display are `Not verified` (`docs/data-quality-and-source-evaluation.md`, `data_contracts/source_registry.csv`).
+
+**Scope & Affected Datasets:**
+- Restricted (`gated_pending_licensing`): `99acres_asking_prices_v1` (`property_price_observations`).
+- Permitted as City-Level Macro Context Only: `nhb_residex_ghaziabad_v1` (`Ghaziabad`) and `rbi_hpi_delhi_v1` (`Delhi`) in `market_benchmarks` — never represented as locality-level prices, and `RBI Delhi` never labeled as Ghaziabad data.
+
+**Public API & Internal Research Implications:**
+- **Public API:** Omission of `99acres`-backed locality asking prices is enforced at the database view (`public_property_price_observations`) and centralized `publication_policy.py` service layer.
+- **Internal Research:** Research/ML prototyping (`EXPERIMENTAL_PIPELINE_ONLY`) may continue internally subject to applicable source terms.
+
+**Evidence Required to Change Decision:**
+Written licensing/API redistribution clearance from Info Edge (`99acres`) or replacement with a cleared public/government dataset (e.g., OCR-verified UP SRO Circle Rates / IGRS UP).
+
+**Review Conditions:**
+Joint review by Developer 1 and Developer 2 before any Task 3.7+ public property-price exposure.
+
+**Date:**
+2026-12-09
 
 ### Mandatory UI and API disclosure rules
 
@@ -255,3 +345,33 @@ Developer 1 & Developer 2 (Phase 2 Synthesis).
 
 **Date:**
 2026-12-06
+
+---
+
+### 99acres Data Redistribution and Public API Restriction
+
+**Status:**
+Accepted (`INTERNAL_ONLY` / Public API Restricted)
+
+**Decision:**
+Raw scraped `99acres` listing/trend observations (`167` rows in `property_price_observations` / `locality_price_extended.csv`) and any `99acres`-derived locality-level metrics remain **internal and experimental only** until commercial redistribution and public display rights are verified in writing. Aggregation does not remove licensing or redistribution risk. Public API routes (`/api/v1/localities/{id}/property-prices`, `/overview`, `/compare`, and `/sources`) must never expose raw `99acres` observations, `99acres`-derived locality asking-price metrics, or restricted listing details. Public market context may expose only `NHB RESIDEX` (`Ghaziabad`) and `RBI HPI` (`Delhi`) with their exact city-level geographic labels, and must return an explicit `NOT_PUBLISHED` / `SOURCE_NOT_CLEARED` status for locality-level asking prices.
+
+**Reason:**
+`99acres` (Info Edge) is a proprietary commercial portal whose terms for automated redistribution and public API display are `Not verified` (`docs/data-quality-and-source-evaluation.md`, `data_contracts/source_registry.csv`).
+
+**Scope & Affected Datasets:**
+- Restricted (`gated_pending_licensing`): `99acres_asking_prices_v1` (`property_price_observations`).
+- Permitted as City-Level Macro Context Only: `nhb_residex_ghaziabad_v1` (`Ghaziabad`) and `rbi_hpi_delhi_v1` (`Delhi`) in `market_benchmarks` — never represented as locality-level prices, and `RBI Delhi` never labeled as Ghaziabad data.
+
+**Public API & Internal Research Implications:**
+- **Public API:** Omission of `99acres`-backed locality asking prices is enforced at the database view (`public_property_price_observations`) and centralized `publication_policy.py` service layer.
+- **Internal Research:** Research/ML prototyping (`EXPERIMENTAL_PIPELINE_ONLY`) may continue internally subject to applicable source terms.
+
+**Evidence Required to Change Decision:**
+Written licensing/API redistribution clearance from Info Edge (`99acres`) or replacement with a cleared public/government dataset (e.g., OCR-verified UP SRO Circle Rates / IGRS UP).
+
+**Review Conditions:**
+Joint review by Developer 1 and Developer 2 before any Task 3.7+ public property-price exposure.
+
+**Date:**
+2026-12-09

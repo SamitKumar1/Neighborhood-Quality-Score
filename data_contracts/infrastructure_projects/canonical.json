@@ -1,0 +1,21 @@
+{
+  "contract_id": "infrastructure_projects_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "infrastructure_projects",
+  "canonical_destination": "infrastructure_projects",
+  "geographic_resolution": "corridor_project",
+  "temporal_resolution": "lifecycle_dates",
+  "provenance_requirements": ["source_dataset_id", "source_url", "last_verified_at"],
+  "missing_value_policy": "Never copy expected_operational_date into actual_operational_date. Proposed projects (INFRA-08/09) must remain excluded from Current Quality Score.",
+  "fields": [
+    {"name": "project_code", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Stable project ID (e.g., INFRA-08)", "validation": "non-empty unique string", "example": "INFRA-08"},
+    {"name": "name", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Official project name", "validation": "non-empty string", "example": "Ghaziabad Metro Extension (Noida Electronic City - Sahibabad via Indirapuram)"},
+    {"name": "infrastructure_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Metro, RRTS, Expressway, Elevated Road", "validation": "non-empty string", "example": "Metro"},
+    {"name": "status", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Lifecycle status", "validation": "in ['proposed','announced','approved','land_acquisition','under_construction','testing','operational','on_hold','cancelled']", "example": "proposed"},
+    {"name": "announcement_date", "data_type": "date", "required": false, "nullable": true, "unit": "YYYY-MM-DD", "description": "Official announcement date", "validation": "valid ISO date or NULL", "example": "2019-01-01"},
+    {"name": "construction_start_date", "data_type": "date", "required": false, "nullable": true, "unit": "YYYY-MM-DD", "description": "Construction start date", "validation": "valid ISO date or NULL", "example": null},
+    {"name": "expected_operational_date", "data_type": "date", "required": false, "nullable": true, "unit": "YYYY-MM-DD", "description": "Expected operational date", "validation": "valid ISO date or NULL", "example": null},
+    {"name": "actual_operational_date", "data_type": "date", "required": false, "nullable": true, "unit": "YYYY-MM-DD", "description": "Verified actual opening date", "validation": "valid ISO date or NULL", "example": null},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "official_infra_register_v1"}
+  ]
+}

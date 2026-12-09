@@ -1,0 +1,33 @@
+{
+  "pipeline_name": "locality",
+  "dataset_code": "osm_validated_localities_v1",
+  "contract_id": "localities_canonical_v1",
+  "input_path": "/Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/aqi/processed/validated_localities.json",
+  "file_checksum": "4c0293091aca524a71ba5c6fa01a2a4ab1a4aad21222cc12ce32e2ea6f184c73",
+  "dry_run": false,
+  "started_at": "2026-12-09T09:51:17.063453+00:00",
+  "completed_at": "2026-12-09T09:51:17.269543+00:00",
+  "status": "failed",
+  "run_id": "cab48589-6e3d-4fc7-986a-92a4fffa8c04",
+  "records_read": 5,
+  "records_normalized": 5,
+  "records_passed": 4,
+  "records_with_warnings": 1,
+  "records_quarantined": 0,
+  "records_rejected": 0,
+  "records_collapsed_duplicates": 0,
+  "records_inserted": 0,
+  "records_updated": -1,
+  "records_skipped": 0,
+  "final_db_count": 5,
+  "error_summary": "(psycopg.errors.CheckViolation) new row for relation \"data_ingestion_runs\" violates check constraint \"ck_ingestion_runs_updated_nonneg\"\nDETAIL:  Failing row contains (cab48589-6e3d-4fc7-986a-92a4fffa8c04, efb44c2f-bc71-4a65-8efa-f4d5ee9f51c7, 2026-12-09 09:51:17.174522+00, 2026-12-09 09:51:17.263843+00, succeeded, 5, 0, -1, 0, null, 1.0.0, 4c0293091aca524a71ba5c6fa01a2a4ab1a4aad21222cc12ce32e2ea6f184c73, {\"input_path\": \"/Users/samitkumar/Desktop/Neighborhood-Quality-S...).\n[SQL: UPDATE data_ingestion_runs SET completed_at=%(completed_at)s::TIMESTAMP WITH TIME ZONE, status=%(status)s::VARCHAR, records_read=%(records_read)s::INTEGER, records_updated=%(records_updated)s::INTEGER, error_summary=%(error_summary)s::VARCHAR WHERE data_ingestion_runs.id = %(data_ingestion_runs_id)s::UUID]\n[parameters: {'completed_at': datetime.datetime(2026, 12, 9, 9, 51, 17, 263843, tzinfo=datetime.timezone.utc), 'status': 'succeeded', 'records_read': 5, 'records_updated': -1, 'error_summary': None, 'data_ingestion_runs_id': UUID('cab48589-6e3d-4fc7-986a-92a4fffa8c04')}]\n(Background on this error at: https://sqlalche.me/e/21/gkpj)",
+  "issues": [
+    {
+      "rule_id": "LOC-01",
+      "outcome": "PASS_WITH_WARNINGS",
+      "record_identifier": "Mohan Nagar",
+      "message": "Low-confidence proxy coordinate preserved (no boundary fabricated)"
+    }
+  ],
+  "total_issues_logged": 1
+}

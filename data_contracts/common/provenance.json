@@ -1,0 +1,12 @@
+{
+  "contract_id": "common_provenance_v1",
+  "contract_version": "1.0.0",
+  "description": "Shared provenance and missingness metadata fields required across all Phase 3 canonical contracts.",
+  "missing_value_policy": "Preserve missing, blank, NA, and NaN values as SQL NULL. Never coerce missing observations to 0.",
+  "fields": [
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "description": "FK to source_datasets.id"},
+    {"name": "ingestion_run_id", "data_type": "uuid", "required": false, "nullable": true, "description": "FK to data_ingestion_runs.id"},
+    {"name": "original_record_id", "data_type": "string", "required": true, "nullable": false, "description": "Original provider/source record identifier"},
+    {"name": "collected_at", "data_type": "timestamptz", "required": false, "nullable": true, "description": "Timestamp when raw data was collected/downloaded"}
+  ]
+}

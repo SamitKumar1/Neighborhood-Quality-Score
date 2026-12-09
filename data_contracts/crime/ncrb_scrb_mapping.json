@@ -1,0 +1,17 @@
+{
+  "mapping_id": "crime_ncrb_scrb_mapping_v1",
+  "contract_id": "crime_canonical_v1",
+  "source_dataset_id": "crime_ghaziabad_historical_v1",
+  "source_file": "backend/research/crime/data/processed/ghaziabad_crime_by_year.csv",
+  "file_format": "CSV",
+  "database_destination": "crime_observations",
+  "field_mappings": [
+    {"source_field": "area_name", "canonical_field": "administrative_unit", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "CRM-01"},
+    {"source_field": "area_type", "canonical_field": "geographic_resolution", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "city->metro_city, district->district", "missing_handling": "reject", "validation_rule": "CRM-01"},
+    {"source_field": "crime_head", "canonical_field": "crime_category", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "cases_registered", "canonical_field": "cases_count", "source_type": "int", "canonical_type": "integer", "required": false, "transformation": "parse int", "missing_handling": "NULL", "validation_rule": "CRM-01"},
+    {"source_field": "year", "canonical_field": "reporting_year", "source_type": "int", "canonical_type": "integer", "required": true, "transformation": "parse int", "missing_handling": "reject", "validation_rule": "2010..2030"},
+    {"source_field": "source", "canonical_field": "reporting_authority", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "source,year,page_number,crime_head", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "concat source|year|page_number|crime_head", "missing_handling": "derived", "validation_rule": "GEN-01"}
+  ]
+}

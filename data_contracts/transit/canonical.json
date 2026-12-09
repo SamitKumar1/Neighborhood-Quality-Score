@@ -1,0 +1,19 @@
+{
+  "contract_id": "transit_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "operational_transit",
+  "canonical_destination": "transit_infrastructure",
+  "geographic_resolution": "point_or_linestring",
+  "temporal_resolution": "snapshot",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "original_record_id", "verified_at"],
+  "missing_value_policy": "Proposed, announced, or under-construction projects are strictly rejected from transit_infrastructure.",
+  "fields": [
+    {"name": "infra_code", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Unique operational asset code", "validation": "non-empty unique string", "example": "node/663759851"},
+    {"name": "name", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Station or corridor name", "validation": "non-empty string", "example": "Jhilmil"},
+    {"name": "infra_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Canonical transit/road type", "validation": "in ['metro_station','rrts_station','metro_corridor','rrts_corridor','elevated_road','expressway','arterial_road']", "example": "metro_station"},
+    {"name": "operational_status", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Must be operational or completed", "validation": "in ['operational','completed']", "example": "operational"},
+    {"name": "geom", "data_type": "geometry(Geometry,4326)", "required": true, "nullable": false, "unit": "EPSG:4326", "description": "Point for stations, LineString for corridors", "validation": "valid Geometry SRID 4326", "example": "POINT(77.3123949 28.6757197)"},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "osm_transit_stations_v1"},
+    {"name": "original_record_id", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Original OSM ID", "validation": "non-empty string", "example": "node/663759851"}
+  ]
+}

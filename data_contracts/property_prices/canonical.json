@@ -1,0 +1,23 @@
+{
+  "contract_id": "property_prices_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "property_prices",
+  "canonical_destination": "property_price_observations",
+  "geographic_resolution": "locality",
+  "temporal_resolution": "quarterly",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "original_record_id", "collected_at"],
+  "missing_value_policy": "Missing quarters (33 cells) remain absent/NULL. 2026-Q4 (Till Nov 2026) must have is_partial_period=true. 99acres data is locked to publication_eligibility=gated_pending_licensing.",
+  "fields": [
+    {"name": "locality_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to localities.id", "validation": "must resolve to localities", "example": "indirapuram"},
+    {"name": "observation_quarter", "data_type": "string", "required": true, "nullable": false, "unit": "YYYY-QN", "description": "Calendar quarter", "validation": "matches ^\\d{4}-Q[1-4]$", "example": "2022-Q1"},
+    {"name": "observation_period", "data_type": "string", "required": false, "nullable": true, "unit": null, "description": "Exact period label (e.g., Till Nov 2026)", "validation": "string or NULL", "example": "Jan-Mar 2022"},
+    {"name": "is_partial_period", "data_type": "boolean", "required": true, "nullable": false, "unit": null, "description": "True for partial quarters like 2026-Q4", "validation": "boolean", "example": false},
+    {"name": "price_per_sqft", "data_type": "numeric(12,2)", "required": false, "nullable": true, "unit": "INR/sqft", "description": "Average asking or transaction price", "validation": "NULL or > 0", "example": 5000.0},
+    {"name": "property_category", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Flat/Apartment vs Builder Floor", "validation": "non-empty string", "example": "Flat/Apartment"},
+    {"name": "area_basis", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Super Built up Area vs Carpet Area", "validation": "non-empty string", "example": "Super Built up Area"},
+    {"name": "price_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "asking_price vs registered_transaction", "validation": "in ['asking_price','registered_transaction','circle_rate_benchmark']", "example": "asking_price"},
+    {"name": "publication_eligibility", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Publication gate status", "validation": "99acres must be gated_pending_licensing", "example": "gated_pending_licensing"},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "99acres_asking_prices_v1"},
+    {"name": "original_record_id", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Deterministic locality|quarter|type key", "validation": "non-empty string", "example": "Indirapuram|2022-Q1|Flat/Apartment"}
+  ]
+}

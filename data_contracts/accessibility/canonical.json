@@ -1,0 +1,18 @@
+{
+  "contract_id": "accessibility_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "locality_accessibility",
+  "canonical_destination": "locality_accessibility",
+  "geographic_resolution": "locality_to_asset_geodesic",
+  "temporal_resolution": "snapshot",
+  "provenance_requirements": ["source_dataset_id", "processing_version", "calculated_at"],
+  "missing_value_policy": "Straight-line geodesic proximity only; never label as road travel time.",
+  "fields": [
+    {"name": "locality_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to localities.id", "validation": "must resolve", "example": "vasundhara"},
+    {"name": "target_entity_type", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Target asset table", "validation": "in ['aqi_station','education_facility','healthcare_facility','green_space','transit_infrastructure']", "example": "aqi_station"},
+    {"name": "aqi_station_id", "data_type": "uuid", "required": false, "nullable": true, "unit": null, "description": "Typed FK to aqi_stations.id", "validation": "exactly one typed FK non-null", "example": "vasundhara"},
+    {"name": "distance_km", "data_type": "numeric(10,4)", "required": true, "nullable": false, "unit": "km", "description": "WGS84 geodesic distance", "validation": ">= 0", "example": 1.827},
+    {"name": "distance_unit", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Distance unit", "validation": "km", "example": "km"},
+    {"name": "distance_method", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Calculation method", "validation": "wgs84_geodesic", "example": "wgs84_geodesic"}
+  ]
+}

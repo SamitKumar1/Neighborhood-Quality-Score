@@ -1,0 +1,13 @@
+{
+  "mapping_id": "accessibility_aqi_distances_mapping_v1",
+  "contract_id": "accessibility_canonical_v1",
+  "source_dataset_id": "aqi_station_locality_distances_v1",
+  "source_file": "backend/research/aqi/processed/aqi_station_locality_distances.csv",
+  "file_format": "CSV",
+  "database_destination": "locality_accessibility",
+  "field_mappings": [
+    {"source_field": "locality", "canonical_field": "locality_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup localities.id by name", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "station_name", "canonical_field": "aqi_station_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup aqi_stations.id by location_name; target_entity_type='aqi_station'", "missing_handling": "quarantine", "validation_rule": "GEN-01"},
+    {"source_field": "distance_km", "canonical_field": "distance_km", "source_type": "float", "canonical_type": "numeric(10,4)", "required": true, "transformation": "direct; distance_unit='km', distance_method='wgs84_geodesic'", "missing_handling": "reject", "validation_rule": ">= 0"}
+  ]
+}

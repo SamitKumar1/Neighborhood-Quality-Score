@@ -1,0 +1,13 @@
+{
+  "mapping_id": "infra_project_impact_sample_mapping_v1",
+  "contract_id": "project_locality_impact_canonical_v1",
+  "source_dataset_id": "infra_project_impact_sample_v1",
+  "source_file": "backend/research/infrastructure/data/processed/project_locality_impact_sample.csv",
+  "file_format": "CSV",
+  "database_destination": "project_locality_impact",
+  "field_mappings": [
+    {"source_field": "project_id", "canonical_field": "project_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup infrastructure_projects.id by project_code", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "locality", "canonical_field": "locality_id", "source_type": "string", "canonical_type": "uuid", "required": true, "transformation": "lookup localities.id by name", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "straight_line_km", "canonical_field": "distance_km", "source_type": "float", "canonical_type": "numeric(10,4)", "required": false, "transformation": "direct; distance_method='straight_line_reference_point', impact_type='connectivity', impact_confidence='medium' (or 'low' for Mohan Nagar)", "missing_handling": "NULL", "validation_rule": ">= 0"}
+  ]
+}

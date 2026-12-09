@@ -1,0 +1,15 @@
+{
+  "mapping_id": "green_spaces_osm_mapping_v1",
+  "contract_id": "green_spaces_canonical_v1",
+  "source_dataset_id": "osm_green_spaces_v1",
+  "source_file": "backend/research/green_cover/data/raw/osm/green_vasundhara_3km.json",
+  "file_format": "JSON",
+  "database_destination": "green_spaces",
+  "field_mappings": [
+    {"source_field": "type,id", "canonical_field": "space_code", "source_type": "string,int", "canonical_type": "string", "required": true, "transformation": "concat osm_{type}_{id}", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "tags.name", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "optional"},
+    {"source_field": "tags.leisure", "canonical_field": "green_space_category", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "fallback to tags.landuse or tags.natural", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "lat,lon|geometry", "canonical_field": "geom", "source_type": "float|array", "canonical_type": "geometry(Geometry,4326)", "required": true, "transformation": "Point for node, Polygon/LineString for way", "missing_handling": "quarantine", "validation_rule": "GEO-02"},
+    {"source_field": "type,id", "canonical_field": "original_record_id", "source_type": "string,int", "canonical_type": "string", "required": true, "transformation": "concat {type}/{id}", "missing_handling": "reject", "validation_rule": "GEN-01"}
+  ]
+}

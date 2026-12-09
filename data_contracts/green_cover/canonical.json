@@ -1,0 +1,23 @@
+{
+  "contract_id": "green_cover_canonical_v1",
+  "contract_version": "1.0.0",
+  "indicator": "green_cover",
+  "canonical_destination": "green_cover_observations",
+  "geographic_resolution": "1.5km_circular_buffer_epsg32643",
+  "temporal_resolution": "seasonal_satellite_scene",
+  "provenance_requirements": ["source_dataset_id", "ingestion_run_id", "scene_id", "collected_at"],
+  "missing_value_policy": "Keep satellite vegetation metrics separate from OSM parks; lock seasonal comparisons to identical seasons.",
+  "fields": [
+    {"name": "locality_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to localities.id", "validation": "must resolve to localities", "example": "vasundhara"},
+    {"name": "observation_period", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Seasonal period label", "validation": "non-empty string", "example": "latest_post_monsoon"},
+    {"name": "season_tag", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Season identifier", "validation": "non-empty string", "example": "latest_post_monsoon"},
+    {"name": "acquisition_date", "data_type": "date", "required": true, "nullable": false, "unit": "YYYY-MM-DD", "description": "Satellite image acquisition date", "validation": "valid ISO date", "example": "2026-11-29"},
+    {"name": "buffer_km", "data_type": "numeric(6,2)", "required": true, "nullable": false, "unit": "km", "description": "Circular buffer radius", "validation": "> 0", "example": 1.5},
+    {"name": "mean_ndvi", "data_type": "numeric(6,4)", "required": false, "nullable": true, "unit": "ndvi", "description": "Mean NDVI within buffer", "validation": "-1 <= ndvi <= 1 or NULL", "example": 0.2357},
+    {"name": "veg_pct_gt_0_20", "data_type": "numeric(6,2)", "required": false, "nullable": true, "unit": "percent", "description": "Percent valid pixels with NDVI > 0.20", "validation": "0 <= pct <= 100 or NULL", "example": 49.02},
+    {"name": "satellite_product", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "Satellite sensor/product", "validation": "non-empty string", "example": "Sentinel-2 L2A"},
+    {"name": "scene_id", "data_type": "string", "required": true, "nullable": false, "unit": null, "description": "STAC/Copernicus scene identifier", "validation": "non-empty string", "example": "S2C_MSIL2A_20261129T053201_R105_T43RGM_20261129T084005"},
+    {"name": "resolution_m", "data_type": "numeric(6,2)", "required": true, "nullable": false, "unit": "meters", "description": "Native pixel resolution", "validation": "> 0", "example": 10.0},
+    {"name": "source_dataset_id", "data_type": "uuid", "required": true, "nullable": false, "unit": null, "description": "FK to source_datasets.id", "validation": "GEN-01", "example": "sentinel2_ndvi_v1"}
+  ]
+}

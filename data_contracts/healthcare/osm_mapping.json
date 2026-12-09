@@ -1,0 +1,20 @@
+{
+  "mapping_id": "healthcare_osm_mapping_v1",
+  "contract_id": "healthcare_canonical_v1",
+  "source_dataset_id": "osm_healthcare_v1",
+  "source_file": "backend/research/schools_healthcare/data/processed/healthcare_facilities.csv",
+  "file_format": "CSV",
+  "database_destination": "healthcare_facilities",
+  "field_mappings": [
+    {"source_field": "facility_id", "canonical_field": "facility_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "facility_name", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "FAC-02"},
+    {"source_field": "facility_type", "canonical_field": "facility_category", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "preserve distinct OSM tag", "missing_handling": "reject", "validation_rule": "FAC-01"},
+    {"source_field": "facility_subtype", "canonical_field": "facility_subtype", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "optional"},
+    {"source_field": "ownership", "canonical_field": "ownership", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "FAC-02"},
+    {"source_field": "capacity", "canonical_field": "capacity", "source_type": "string|int", "canonical_type": "integer", "required": false, "transformation": "parse int; blank->NULL", "missing_handling": "NULL", "validation_rule": "FAC-02"},
+    {"source_field": "latitude", "canonical_field": "latitude", "source_type": "float", "canonical_type": "numeric(10,7)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEO-01"},
+    {"source_field": "longitude", "canonical_field": "longitude", "source_type": "float", "canonical_type": "numeric(10,7)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEO-01"},
+    {"source_field": "latitude,longitude", "canonical_field": "geom", "source_type": "float,float", "canonical_type": "geometry(Point,4326)", "required": true, "transformation": "ST_SetSRID(ST_MakePoint(longitude, latitude), 4326)", "missing_handling": "reject", "validation_rule": "GEO-02"},
+    {"source_field": "source_id", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"}
+  ]
+}

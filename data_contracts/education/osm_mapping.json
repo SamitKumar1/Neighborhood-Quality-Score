@@ -1,0 +1,22 @@
+{
+  "mapping_id": "education_osm_mapping_v1",
+  "contract_id": "education_canonical_v1",
+  "source_dataset_id": "osm_education_v1",
+  "source_file": "backend/research/schools_healthcare/data/processed/schools.csv",
+  "file_format": "CSV",
+  "database_destination": "education_facilities",
+  "field_mappings": [
+    {"source_field": "facility_id", "canonical_field": "facility_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "facility_name", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "FAC-02"},
+    {"source_field": "facility_type", "canonical_field": "facility_type", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "in ['school','college','kindergarten','university']"},
+    {"source_field": "education_level", "canonical_field": "education_level", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "FAC-02"},
+    {"source_field": "ownership", "canonical_field": "ownership", "source_type": "string", "canonical_type": "string", "required": false, "transformation": "blank->NULL", "missing_handling": "NULL", "validation_rule": "FAC-02"},
+    {"source_field": "latitude", "canonical_field": "latitude", "source_type": "float", "canonical_type": "numeric(10,7)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEO-01"},
+    {"source_field": "longitude", "canonical_field": "longitude", "source_type": "float", "canonical_type": "numeric(10,7)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEO-01"},
+    {"source_field": "latitude,longitude", "canonical_field": "geom", "source_type": "float,float", "canonical_type": "geometry(Point,4326)", "required": true, "transformation": "ST_SetSRID(ST_MakePoint(longitude, latitude), 4326)", "missing_handling": "reject", "validation_rule": "GEO-02"},
+    {"source_field": "source_id", "canonical_field": "original_record_id", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"}
+  ],
+  "excluded_fields": [
+    {"source_field": "locality_reference", "reason": "Query-origin hint only; spatial proximity is computed via PostGIS rather than trusting Overpass query origin."}
+  ]
+}

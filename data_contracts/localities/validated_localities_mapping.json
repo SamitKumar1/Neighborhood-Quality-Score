@@ -1,0 +1,18 @@
+{
+  "mapping_id": "localities_validated_json_mapping_v1",
+  "contract_id": "localities_canonical_v1",
+  "source_dataset_id": "osm_validated_localities_v1",
+  "source_file": "backend/research/aqi/processed/validated_localities.json",
+  "file_format": "JSON",
+  "database_destination": "localities",
+  "field_mappings": [
+    {"source_field": "locality", "canonical_field": "locality_code", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "lowercase + replace space with hyphen", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "locality", "canonical_field": "name", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEN-01"},
+    {"source_field": "latitude", "canonical_field": "latitude", "source_type": "float", "canonical_type": "numeric(10,7)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEO-01"},
+    {"source_field": "longitude", "canonical_field": "longitude", "source_type": "float", "canonical_type": "numeric(10,7)", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "GEO-01"},
+    {"source_field": "latitude,longitude", "canonical_field": "reference_point_geom", "source_type": "float,float", "canonical_type": "geometry(Point,4326)", "required": true, "transformation": "ST_SetSRID(ST_MakePoint(longitude, latitude), 4326)", "missing_handling": "reject", "validation_rule": "GEO-02"},
+    {"source_field": "coordinate_confidence", "canonical_field": "coordinate_confidence", "source_type": "string", "canonical_type": "string", "required": true, "transformation": "lowercase", "missing_handling": "reject", "validation_rule": "must preserve Mohan Nagar=low"},
+    {"source_field": "coordinate_source", "canonical_field": "coordinate_source", "source_type": "string", "canonical_type": "text", "required": true, "transformation": "direct", "missing_handling": "reject", "validation_rule": "non-empty"},
+    {"source_field": "validation_note", "canonical_field": "limitations", "source_type": "string", "canonical_type": "text", "required": false, "transformation": "direct", "missing_handling": "NULL", "validation_rule": "optional"}
+  ]
+}
