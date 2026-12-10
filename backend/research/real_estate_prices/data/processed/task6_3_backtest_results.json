@@ -1,0 +1,168 @@
+{
+  "pre_registration_date": "2026-12-10",
+  "primary_event": "INFRA-04 (Namo Bharat RRTS Priority Section, 2023-10-20 / 2023-Q4)",
+  "pre_trend_flat_all": {
+    "window": "[-6Q, -2Q] (2022-Q2 to 2023-Q2)",
+    "exposed_mean_excess_qoq": 1.715,
+    "comparison_mean_excess_qoq": 0.113,
+    "exposed_slope_per_q": 0.8442,
+    "comparison_slope_per_q": 2.1331
+  },
+  "pre_trend_flat_balanced": {
+    "window": "[-6Q, -2Q] (2022-Q2 to 2023-Q2)",
+    "exposed_mean_excess_qoq": 4.162,
+    "comparison_mean_excess_qoq": 1.444,
+    "exposed_slope_per_q": 0.2338,
+    "comparison_slope_per_q": 1.0845
+  },
+  "did_flat_all_post_1_4q": {
+    "n_exposed_pre": 12,
+    "n_comparison_pre": 18,
+    "n_exposed_post": 6,
+    "n_comparison_post": 10,
+    "exposed_pre_mean": 2.345,
+    "comparison_pre_mean": -0.533,
+    "pre_diff_exposed_minus_comp": 2.878,
+    "exposed_post_mean": 0.708,
+    "comparison_post_mean": 1.36,
+    "post_diff_exposed_minus_comp": -0.652,
+    "did_estimate_pp": -3.53
+  },
+  "did_flat_all_post_1_8q": {
+    "n_exposed_pre": 12,
+    "n_comparison_pre": 18,
+    "n_exposed_post": 13,
+    "n_comparison_post": 21,
+    "exposed_pre_mean": 2.345,
+    "comparison_pre_mean": -0.533,
+    "pre_diff_exposed_minus_comp": 2.878,
+    "exposed_post_mean": 2.699,
+    "comparison_post_mean": 2.359,
+    "post_diff_exposed_minus_comp": 0.34,
+    "did_estimate_pp": -2.538
+  },
+  "did_flat_balanced_post_1_4q": {
+    "n_exposed_pre": 6,
+    "n_comparison_pre": 12,
+    "n_exposed_post": 4,
+    "n_comparison_post": 8,
+    "exposed_pre_mean": 5.724,
+    "comparison_pre_mean": 0.527,
+    "pre_diff_exposed_minus_comp": 5.197,
+    "exposed_post_mean": -1.542,
+    "comparison_post_mean": 0.448,
+    "post_diff_exposed_minus_comp": -1.99,
+    "did_estimate_pp": -7.187
+  },
+  "did_flat_balanced_post_1_8q": {
+    "n_exposed_pre": 6,
+    "n_comparison_pre": 12,
+    "n_exposed_post": 8,
+    "n_comparison_post": 16,
+    "exposed_pre_mean": 5.724,
+    "comparison_pre_mean": 0.527,
+    "pre_diff_exposed_minus_comp": 5.197,
+    "exposed_post_mean": 0.118,
+    "comparison_post_mean": 0.973,
+    "post_diff_exposed_minus_comp": -0.855,
+    "did_estimate_pp": -6.052
+  },
+  "did_bf_balanced_post_1_4q": {
+    "n_exposed_pre": 6,
+    "n_comparison_pre": 12,
+    "n_exposed_post": 4,
+    "n_comparison_post": 8,
+    "exposed_pre_mean": 2.344,
+    "comparison_pre_mean": 0.563,
+    "pre_diff_exposed_minus_comp": 1.781,
+    "exposed_post_mean": -0.401,
+    "comparison_post_mean": 2.09,
+    "post_diff_exposed_minus_comp": -2.491,
+    "did_estimate_pp": -4.272
+  },
+  "did_bf_balanced_post_1_8q": {
+    "n_exposed_pre": 6,
+    "n_comparison_pre": 12,
+    "n_exposed_post": 8,
+    "n_comparison_post": 16,
+    "exposed_pre_mean": 2.344,
+    "comparison_pre_mean": 0.563,
+    "pre_diff_exposed_minus_comp": 1.781,
+    "exposed_post_mean": -0.867,
+    "comparison_post_mean": -0.084,
+    "post_diff_exposed_minus_comp": -0.783,
+    "did_estimate_pp": -2.564
+  },
+  "anticipation_flat_all": {
+    "n_exposed_pre": 8,
+    "n_comparison_pre": 12,
+    "n_exposed_post": 4,
+    "n_comparison_post": 6,
+    "exposed_pre_mean": 3.003,
+    "comparison_pre_mean": -1.069,
+    "pre_diff_exposed_minus_comp": 4.072,
+    "exposed_post_mean": 1.03,
+    "comparison_post_mean": 0.539,
+    "post_diff_exposed_minus_comp": 0.491,
+    "did_estimate_pp": -3.581
+  },
+  "anticipation_flat_balanced": {
+    "n_exposed_pre": 4,
+    "n_comparison_pre": 8,
+    "n_exposed_post": 2,
+    "n_comparison_post": 4,
+    "exposed_pre_mean": 5.864,
+    "comparison_pre_mean": 0.488,
+    "pre_diff_exposed_minus_comp": 5.376,
+    "exposed_post_mean": 5.443,
+    "comparison_post_mean": 0.605,
+    "post_diff_exposed_minus_comp": 4.838,
+    "did_estimate_pp": -0.538
+  },
+  "placebo_2022q4_flat_all": {
+    "n_exposed_pre": 4,
+    "n_comparison_pre": 6,
+    "n_exposed_post": 6,
+    "n_comparison_post": 9,
+    "exposed_pre_mean": -3.283,
+    "comparison_pre_mean": -5.743,
+    "pre_diff_exposed_minus_comp": 2.46,
+    "exposed_post_mean": 3.353,
+    "comparison_post_mean": -0.809,
+    "post_diff_exposed_minus_comp": 4.162,
+    "did_estimate_pp": 1.702
+  },
+  "placebo_2022q4_flat_balanced": {
+    "n_exposed_pre": 2,
+    "n_comparison_pre": 4,
+    "n_exposed_post": 3,
+    "n_comparison_post": 6,
+    "exposed_pre_mean": -1.964,
+    "comparison_pre_mean": -0.997,
+    "pre_diff_exposed_minus_comp": -0.967,
+    "exposed_post_mean": 7.003,
+    "comparison_post_mean": 0.506,
+    "post_diff_exposed_minus_comp": 6.497,
+    "did_estimate_pp": 7.464
+  },
+  "infra05_2026q1_short_horizon_raw_qoq": {
+    "Flat/Apartment": {
+      "exposed_2026q2_q3_mean_qoq": 9.277,
+      "comparison_2026q2_q3_mean_qoq": 5.078,
+      "diff_pp": 4.199
+    },
+    "Builder Floor": {
+      "exposed_2026q2_q3_mean_qoq": 11.845,
+      "comparison_2026q2_q3_mean_qoq": 5.8,
+      "diff_pp": 6.045
+    }
+  },
+  "pratap_vihar_exploratory": {
+    "flat_n_qoq": 13,
+    "flat_mean_qoq": 4.537,
+    "flat_mean_excess_qoq": 1.641,
+    "bf_n_qoq": 7,
+    "bf_mean_qoq": 5.756,
+    "note": "Exploratory/anecdotal only; INFRA-07 (0.399 km) became operational 2021-04-01 before 2022-Q1 price series."
+  }
+}

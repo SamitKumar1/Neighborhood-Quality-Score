@@ -1,0 +1,46 @@
+project_code,project_status,locality_id,locality,distance_km,geographic_relationship,infra04_exposure_group,limitations
+INFRA-01,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,2.749,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-01,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,5.394,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-01,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,6.884,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-01,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,0.552,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-01,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,3.825,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-02,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,4.428,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-02,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,0.0,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-02,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,2.955,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-02,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,3.27,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-02,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,1.772,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-03,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,1.499,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-03,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,5.641,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-03,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,3.842,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-03,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,4.463,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-03,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,3.837,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-04,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,3.3,straight_line_corridor_proxy,comparison_gt_3km,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-04,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,1.966,straight_line_corridor_proxy,exposed_le_2km,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-04,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,3.138,straight_line_corridor_proxy,comparison_gt_3km,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-04,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,3.979,straight_line_corridor_proxy,comparison_gt_3km,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-04,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,0.91,straight_line_corridor_proxy,exposed_le_2km,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-05,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,3.3,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-05,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,1.966,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-05,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,3.138,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-05,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,3.979,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-05,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,0.91,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-06,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,1.371,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-06,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,1.688,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-06,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,2.663,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-06,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,1.21,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-06,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,0.22,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-07,operational,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,0.634,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-07,operational,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,4.782,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-07,operational,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,0.399,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-07,operational,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,1.624,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-07,operational,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,3.398,straight_line_corridor_proxy,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-08,proposed,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-08,proposed,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-08,proposed,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-08,proposed,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-08,proposed,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-09,proposed,f5314273-f2e4-4364-afd1-e0bf6b118f3a,Indirapuram,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-09,proposed,e9bf5714-e8c0-48e1-96c4-6a5d19c96a15,Mohan Nagar,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-09,proposed,69488143-54dd-4bdf-9d25-103a2580baa6,Pratap Vihar,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-09,proposed,0c2a1f53-0f79-41ea-8841-ca79ea880147,Vaishali,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access
+INFRA-09,proposed,d19a3728-3d4a-41fb-b32e-add35bc2583f,Vasundhara,,corridor_proposed_unmeasured,N/A,Straight-line proxy distance; does not measure road travel time or direct station access

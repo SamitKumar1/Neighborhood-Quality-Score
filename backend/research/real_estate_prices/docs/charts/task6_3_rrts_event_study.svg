@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" style="font-family:Arial,sans-serif;background:#fff">
+<text x="70" y="26" font-size="14" font-weight="bold" fill="#111">INFRA-04 Event Study: Excess QoQ Appreciation vs NHB RESIDEX (Flat/Apartment)</text>
+<line x1="70" y1="204.0" x2="690" y2="204.0" stroke="#9ca3af" stroke-dasharray="4,4"/>
+<line x1="335.7" y1="48" x2="335.7" y2="360" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+<text x="339.7" y="62" font-size="10" fill="#dc2626">2023-Q4 Operational</text>
+<line x1="70" y1="360.0" x2="690" y2="360.0" stroke="#e5e7eb"/>
+<text x="62" y="364.0" font-size="10" text-anchor="end" fill="#444">-12.0 pp</text>
+<line x1="70" y1="282.0" x2="690" y2="282.0" stroke="#e5e7eb"/>
+<text x="62" y="286.0" font-size="10" text-anchor="end" fill="#444">-6.0 pp</text>
+<line x1="70" y1="204.0" x2="690" y2="204.0" stroke="#e5e7eb"/>
+<text x="62" y="208.0" font-size="10" text-anchor="end" fill="#444">0.0 pp</text>
+<line x1="70" y1="126.0" x2="690" y2="126.0" stroke="#e5e7eb"/>
+<text x="62" y="130.0" font-size="10" text-anchor="end" fill="#444">6.0 pp</text>
+<line x1="70" y1="48.0" x2="690" y2="48.0" stroke="#e5e7eb"/>
+<text x="62" y="52.0" font-size="10" text-anchor="end" fill="#444">12.0 pp</text>
+<text x="70.0" y="378" font-size="9" text-anchor="middle" fill="#444">-6Q</text>
+<text x="114.3" y="378" font-size="9" text-anchor="middle" fill="#444">-5Q</text>
+<text x="158.6" y="378" font-size="9" text-anchor="middle" fill="#444">-4Q</text>
+<text x="202.9" y="378" font-size="9" text-anchor="middle" fill="#444">-3Q</text>
+<text x="247.1" y="378" font-size="9" text-anchor="middle" fill="#444">-2Q</text>
+<text x="291.4" y="378" font-size="9" text-anchor="middle" fill="#444">-1Q</text>
+<text x="335.7" y="378" font-size="9" text-anchor="middle" fill="#444">+0Q</text>
+<text x="380.0" y="378" font-size="9" text-anchor="middle" fill="#444">+1Q</text>
+<text x="424.3" y="378" font-size="9" text-anchor="middle" fill="#444">+2Q</text>
+<text x="468.6" y="378" font-size="9" text-anchor="middle" fill="#444">+3Q</text>
+<text x="512.9" y="378" font-size="9" text-anchor="middle" fill="#444">+4Q</text>
+<text x="557.1" y="378" font-size="9" text-anchor="middle" fill="#444">+5Q</text>
+<text x="601.4" y="378" font-size="9" text-anchor="middle" fill="#444">+6Q</text>
+<text x="645.7" y="378" font-size="9" text-anchor="middle" fill="#444">+7Q</text>
+<text x="690.0" y="378" font-size="9" text-anchor="middle" fill="#444">+8Q</text>
+<rect x="70" y="48" width="620" height="312" fill="none" stroke="#999"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2.2" points="70.0,213.8 114.3,279.5 158.6,66.4 202.9,100.0 247.1,248.7 291.4,132.5 335.7,287.7 380.0,140.9 424.3,354.7 468.6,212.7 512.9,123.9 557.1,138.8 601.4,118.4 645.7,154.5 690.0,203.5"/>
+<circle cx="70.0" cy="213.8" r="3.2" fill="#1f77b4"/>
+<circle cx="114.3" cy="279.5" r="3.2" fill="#1f77b4"/>
+<circle cx="158.6" cy="66.4" r="3.2" fill="#1f77b4"/>
+<circle cx="202.9" cy="100.0" r="3.2" fill="#1f77b4"/>
+<circle cx="247.1" cy="248.7" r="3.2" fill="#1f77b4"/>
+<circle cx="291.4" cy="132.5" r="3.2" fill="#1f77b4"/>
+<circle cx="335.7" cy="287.7" r="3.2" fill="#1f77b4"/>
+<circle cx="380.0" cy="140.9" r="3.2" fill="#1f77b4"/>
+<circle cx="424.3" cy="354.7" r="3.2" fill="#1f77b4"/>
+<circle cx="468.6" cy="212.7" r="3.2" fill="#1f77b4"/>
+<circle cx="512.9" cy="123.9" r="3.2" fill="#1f77b4"/>
+<circle cx="557.1" cy="138.8" r="3.2" fill="#1f77b4"/>
+<circle cx="601.4" cy="118.4" r="3.2" fill="#1f77b4"/>
+<circle cx="645.7" cy="154.5" r="3.2" fill="#1f77b4"/>
+<circle cx="690.0" cy="203.5" r="3.2" fill="#1f77b4"/>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2.2" points="70.0,251.6 114.3,305.7 158.6,64.7 202.9,249.6 247.1,141.1 291.4,252.9 335.7,74.2 380.0,205.2 424.3,281.7 468.6,130.0 512.9,166.4 557.1,192.6 601.4,97.8 645.7,151.6 690.0,225.6"/>
+<circle cx="70.0" cy="251.6" r="3.2" fill="#ff7f0e"/>
+<circle cx="114.3" cy="305.7" r="3.2" fill="#ff7f0e"/>
+<circle cx="158.6" cy="64.7" r="3.2" fill="#ff7f0e"/>
+<circle cx="202.9" cy="249.6" r="3.2" fill="#ff7f0e"/>
+<circle cx="247.1" cy="141.1" r="3.2" fill="#ff7f0e"/>
+<circle cx="291.4" cy="252.9" r="3.2" fill="#ff7f0e"/>
+<circle cx="335.7" cy="74.2" r="3.2" fill="#ff7f0e"/>
+<circle cx="380.0" cy="205.2" r="3.2" fill="#ff7f0e"/>
+<circle cx="424.3" cy="281.7" r="3.2" fill="#ff7f0e"/>
+<circle cx="468.6" cy="130.0" r="3.2" fill="#ff7f0e"/>
+<circle cx="512.9" cy="166.4" r="3.2" fill="#ff7f0e"/>
+<circle cx="557.1" cy="192.6" r="3.2" fill="#ff7f0e"/>
+<circle cx="601.4" cy="97.8" r="3.2" fill="#ff7f0e"/>
+<circle cx="645.7" cy="151.6" r="3.2" fill="#ff7f0e"/>
+<circle cx="690.0" cy="225.6" r="3.2" fill="#ff7f0e"/>
+<line x1="702" y1="72" x2="722" y2="72" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="728" y="76" font-size="10" fill="#222">Exposed (&lt;=2 km)</text>
+<line x1="702" y1="96" x2="722" y2="96" stroke="#ff7f0e" stroke-width="2.5"/>
+<text x="728" y="100" font-size="10" fill="#222">Comparison (&gt;3 km)</text>
+</svg>

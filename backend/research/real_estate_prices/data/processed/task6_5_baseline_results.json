@@ -1,0 +1,196 @@
+{
+  "task": "6.5",
+  "date": "2026-12-10",
+  "gate4_status": "FAILED_DEFERRED",
+  "ridge_status": "DEFERRED_GATE4_FAILED",
+  "xgboost_status": "INELIGIBLE_NOT_ATTEMPTED_GATE4_FAILED",
+  "publication_classification": "Experimental / Research Appendix (No numerical outlook published)",
+  "non_overlapping_dataset": {
+    "property_category": "Flat/Apartment",
+    "windows_by_locality": {
+      "Indirapuram": [
+        "2022-Q1",
+        "2023-Q1",
+        "2024-Q1"
+      ],
+      "Mohan Nagar": [
+        "2022-Q1",
+        "2023-Q2",
+        "2024-Q2"
+      ],
+      "Pratap Vihar": [
+        "2022-Q1",
+        "2023-Q2",
+        "2024-Q2"
+      ],
+      "Vaishali": [
+        "2022-Q1",
+        "2023-Q1",
+        "2024-Q1"
+      ],
+      "Vasundhara": [
+        "2022-Q1",
+        "2023-Q1",
+        "2024-Q1"
+      ]
+    },
+    "total_independent_windows": 15
+  },
+  "chronological_non_overlapping_windows_2_and_3": {
+    "train_window": "Window 1 (2022-Q1 -> 2023-Q1, n=5)",
+    "test_windows": "Windows 2 & 3 (2023-Q1/Q2 & 2024-Q1/Q2 starts, n=10)",
+    "train_mean_excess_pp": 1.928,
+    "benchmark_zero_baseline": {
+      "n": 10,
+      "mae_pp": 13.816,
+      "rmse_pp": 16.448,
+      "directional_acc_pct": 0.0
+    },
+    "naive_persistence_baseline": {
+      "n": 10,
+      "mae_pp": 17.937,
+      "rmse_pp": 21.088,
+      "directional_acc_pct": 40.0
+    },
+    "historical_mean_baseline": {
+      "n": 10,
+      "mae_pp": 13.044,
+      "rmse_pp": 15.595,
+      "directional_acc_pct": 70.0
+    }
+  },
+  "chronological_strict_embargo_window_3_only": {
+    "train_window": "Window 1 (2022-Q1 -> 2023-Q1, n=5)",
+    "embargo": "Window 2 (>=4Q outcome gap)",
+    "test_window": "Window 3 (2024-Q1/Q2 -> 2025-Q1/Q2, n=5)",
+    "benchmark_zero_baseline": {
+      "n": 5,
+      "mae_pp": 17.677,
+      "rmse_pp": 20.498,
+      "directional_acc_pct": 0.0
+    },
+    "naive_persistence_baseline": {
+      "n": 5,
+      "mae_pp": 21.234,
+      "rmse_pp": 25.549,
+      "directional_acc_pct": 40.0
+    },
+    "historical_mean_baseline": {
+      "n": 5,
+      "mae_pp": 17.292,
+      "rmse_pp": 19.453,
+      "directional_acc_pct": 60.0
+    }
+  },
+  "lolo_non_overlapping_all_15": {
+    "benchmark_zero_baseline": {
+      "n": 15,
+      "mae_pp": 12.876,
+      "rmse_pp": 15.923,
+      "directional_acc_pct": 0.0
+    },
+    "historical_mean_lolo": {
+      "n": 15,
+      "mae_pp": 12.638,
+      "rmse_pp": 15.051,
+      "directional_acc_pct": 66.7
+    },
+    "by_locality": {
+      "Indirapuram": {
+        "windows": [
+          "2022-Q1",
+          "2023-Q1",
+          "2024-Q1"
+        ],
+        "benchmark_zero": {
+          "n": 3,
+          "mae_pp": 12.073,
+          "rmse_pp": 12.619,
+          "directional_acc_pct": 0.0
+        },
+        "historical_mean_lolo": {
+          "n": 3,
+          "mae_pp": 7.58,
+          "rmse_pp": 8.423,
+          "directional_acc_pct": 100.0
+        }
+      },
+      "Mohan Nagar": {
+        "windows": [
+          "2022-Q1",
+          "2023-Q2",
+          "2024-Q2"
+        ],
+        "benchmark_zero": {
+          "n": 3,
+          "mae_pp": 14.895,
+          "rmse_pp": 19.409,
+          "directional_acc_pct": 0.0
+        },
+        "historical_mean_lolo": {
+          "n": 3,
+          "mae_pp": 16.901,
+          "rmse_pp": 18.629,
+          "directional_acc_pct": 66.7
+        }
+      },
+      "Pratap Vihar": {
+        "windows": [
+          "2022-Q1",
+          "2023-Q2",
+          "2024-Q2"
+        ],
+        "benchmark_zero": {
+          "n": 3,
+          "mae_pp": 17.323,
+          "rmse_pp": 20.664,
+          "directional_acc_pct": 0.0
+        },
+        "historical_mean_lolo": {
+          "n": 3,
+          "mae_pp": 17.939,
+          "rmse_pp": 20.459,
+          "directional_acc_pct": 66.7
+        }
+      },
+      "Vaishali": {
+        "windows": [
+          "2022-Q1",
+          "2023-Q1",
+          "2024-Q1"
+        ],
+        "benchmark_zero": {
+          "n": 3,
+          "mae_pp": 5.791,
+          "rmse_pp": 6.357,
+          "directional_acc_pct": 0.0
+        },
+        "historical_mean_lolo": {
+          "n": 3,
+          "mae_pp": 8.279,
+          "rmse_pp": 9.659,
+          "directional_acc_pct": 33.3
+        }
+      },
+      "Vasundhara": {
+        "windows": [
+          "2022-Q1",
+          "2023-Q1",
+          "2024-Q1"
+        ],
+        "benchmark_zero": {
+          "n": 3,
+          "mae_pp": 14.296,
+          "rmse_pp": 16.259,
+          "directional_acc_pct": 0.0
+        },
+        "historical_mean_lolo": {
+          "n": 3,
+          "mae_pp": 12.491,
+          "rmse_pp": 14.243,
+          "directional_acc_pct": 66.7
+        }
+      }
+    }
+  }
+}

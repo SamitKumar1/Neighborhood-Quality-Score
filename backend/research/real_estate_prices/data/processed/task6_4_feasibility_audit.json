@@ -1,0 +1,148 @@
+{
+  "audit_date": "2026-12-10",
+  "complete_quarters_range": "2022-Q1 to 2026-Q3",
+  "nhb_benchmark_range": "2018-Q2 to 2025-Q4",
+  "flat_apartment": {
+    "panel_cells": 95,
+    "usable_obs": 89,
+    "missing_share_pct": 6.32,
+    "overlapping_valid_raw_4q_targets": 65,
+    "overlapping_valid_excess_4q_targets": 50,
+    "non_overlapping_raw_4q_by_locality": {
+      "Indirapuram": 4,
+      "Mohan Nagar": 4,
+      "Pratap Vihar": 4,
+      "Vaishali": 4,
+      "Vasundhara": 4
+    },
+    "non_overlapping_excess_4q_by_locality": {
+      "Indirapuram": 3,
+      "Mohan Nagar": 3,
+      "Pratap Vihar": 3,
+      "Vaishali": 3,
+      "Vasundhara": 3
+    },
+    "total_non_overlapping_raw_4q": 20,
+    "total_non_overlapping_excess_4q": 15,
+    "effective_sample_size_note": "50 overlapping excess 4Q rows / 4 \u2248 12.50; 15 strictly non-overlapping 4Q windows",
+    "gate4_checks": {
+      "usable_observations": {
+        "value": 89,
+        "threshold": 200,
+        "passed": false
+      },
+      "distinct_localities": {
+        "value": 5,
+        "threshold": 10,
+        "passed": false
+      },
+      "distinct_complete_quarters": {
+        "value": 19,
+        "threshold": 20,
+        "passed": false
+      },
+      "missing_share_pct": {
+        "value": 6.32,
+        "threshold": 20.0,
+        "passed": true
+      },
+      "non_overlapping_4q_excess_windows": {
+        "value": 15,
+        "threshold": 50,
+        "passed": false
+      },
+      "min_non_overlapping_per_locality": {
+        "value": 3,
+        "threshold": 3,
+        "passed": true
+      },
+      "localities_represented_in_non_overlapping": {
+        "value": 5,
+        "threshold": 10,
+        "passed": false
+      }
+    },
+    "gate4_passed": false
+  },
+  "builder_floor": {
+    "panel_cells": 95,
+    "usable_obs": 69,
+    "missing_share_pct": 27.37,
+    "overlapping_valid_raw_4q_targets": 48,
+    "overlapping_valid_excess_4q_targets": 39,
+    "non_overlapping_raw_4q_by_locality": {
+      "Indirapuram": 4,
+      "Mohan Nagar": 0,
+      "Pratap Vihar": 2,
+      "Vaishali": 4,
+      "Vasundhara": 4
+    },
+    "non_overlapping_excess_4q_by_locality": {
+      "Indirapuram": 3,
+      "Mohan Nagar": 0,
+      "Pratap Vihar": 2,
+      "Vaishali": 3,
+      "Vasundhara": 3
+    },
+    "total_non_overlapping_raw_4q": 14,
+    "total_non_overlapping_excess_4q": 11,
+    "effective_sample_size_note": "39 overlapping excess 4Q rows / 4 \u2248 9.75; 11 strictly non-overlapping 4Q windows",
+    "gate4_checks": {
+      "usable_observations": {
+        "value": 69,
+        "threshold": 200,
+        "passed": false
+      },
+      "distinct_localities": {
+        "value": 5,
+        "threshold": 10,
+        "passed": false
+      },
+      "distinct_complete_quarters": {
+        "value": 19,
+        "threshold": 20,
+        "passed": false
+      },
+      "missing_share_pct": {
+        "value": 27.37,
+        "threshold": 20.0,
+        "passed": false
+      },
+      "non_overlapping_4q_excess_windows": {
+        "value": 11,
+        "threshold": 50,
+        "passed": false
+      },
+      "min_non_overlapping_per_locality": {
+        "value": 0,
+        "threshold": 3,
+        "passed": false
+      },
+      "localities_represented_in_non_overlapping": {
+        "value": 4,
+        "threshold": 10,
+        "passed": false
+      }
+    },
+    "gate4_passed": false
+  },
+  "infrastructure_feature_variance_flat": {
+    "op_within_2km": {
+      "n_obs": 89,
+      "nonzero_obs": 89,
+      "nonzero_share_pct": 100.0,
+      "min": 1.0,
+      "max": 4.0,
+      "std": 0.8662
+    },
+    "infra04_op_le_2km": {
+      "n_obs": 89,
+      "nonzero_obs": 21,
+      "nonzero_share_pct": 23.6,
+      "min": 0.0,
+      "max": 1.0,
+      "std": 0.427
+    }
+  },
+  "gate4_overall_verdict": "DEFERRED_FAILED_THRESHOLDS"
+}

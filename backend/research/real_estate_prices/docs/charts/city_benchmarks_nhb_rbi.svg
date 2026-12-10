@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" style="font-family:Arial,sans-serif;background:#fff">
+<text x="70" y="26" font-size="15" font-weight="bold" fill="#111">City-Level Market Benchmarks: NHB RESIDEX (Ghaziabad) &amp; RBI HPI (Delhi)</text>
+<line x1="70" y1="370.0" x2="660" y2="370.0" stroke="#e5e7eb"/>
+<text x="62" y="374.0" font-size="10" text-anchor="end" fill="#444">80</text>
+<line x1="70" y1="289.5" x2="660" y2="289.5" stroke="#e5e7eb"/>
+<text x="62" y="293.5" font-size="10" text-anchor="end" fill="#444">150</text>
+<line x1="70" y1="209.0" x2="660" y2="209.0" stroke="#e5e7eb"/>
+<text x="62" y="213.0" font-size="10" text-anchor="end" fill="#444">220</text>
+<line x1="70" y1="128.5" x2="660" y2="128.5" stroke="#e5e7eb"/>
+<text x="62" y="132.5" font-size="10" text-anchor="end" fill="#444">290</text>
+<line x1="70" y1="48.0" x2="660" y2="48.0" stroke="#e5e7eb"/>
+<text x="62" y="52.0" font-size="10" text-anchor="end" fill="#444">360</text>
+<text x="70.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 70.0 388)">2018-Q2</text>
+<text x="129.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 129.0 388)">2019-Q1</text>
+<text x="188.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 188.0 388)">2019-Q4</text>
+<text x="247.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 247.0 388)">2020-Q3</text>
+<text x="306.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 306.0 388)">2021-Q2</text>
+<text x="365.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 365.0 388)">2022-Q1</text>
+<text x="424.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 424.0 388)">2022-Q4</text>
+<text x="483.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 483.0 388)">2023-Q3</text>
+<text x="542.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 542.0 388)">2024-Q2</text>
+<text x="601.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 601.0 388)">2025-Q1</text>
+<text x="660.0" y="388" font-size="9" text-anchor="middle" fill="#444" transform="rotate(-30 660.0 388)">2025-Q4</text>
+<rect x="70" y="48" width="590" height="322" fill="none" stroke="#999"/>
+<polyline fill="none" stroke="#1f77b4" stroke-width="2" points="70.0,342.4 89.7,335.5 109.3,336.6 129.0,340.1 148.7,342.4 168.3,337.8 188.0,347.0 207.7,344.7 227.3,348.1 247.0,338.9 266.7,349.3 286.3,341.2 306.0,338.9 325.7,334.4 345.3,335.5 365.0,332.1 384.7,330.9 404.3,325.0 424.0,327.4 443.7,324.3 463.3,318.4 483.0,312.1 502.7,312.3 522.3,307.9 542.0,298.2 561.7,289.8 581.3,291.1 601.0,286.1 620.7,284.2 640.3,271.8 660.0,267.6"/>
+<line x1="672" y1="68" x2="692" y2="68" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="698" y="72" font-size="10" fill="#222">Ghaziabad: NHB assessment_valuation</text>
+<text x="698" y="84" font-size="9" fill="#666">Base: 2017-18=100</text>
+<polyline fill="none" stroke="#ff7f0e" stroke-width="2" points="70.0,343.6 89.7,345.9 109.3,347.0 129.0,344.7 148.7,347.0 168.3,343.6 188.0,341.2 207.7,341.2 227.3,341.2 247.0,340.1 266.7,337.8 286.3,328.6 306.0,326.3 325.7,317.1 345.3,299.9 365.0,289.5 384.7,276.9 404.3,272.2 424.0,272.5 443.7,274.4 463.3,268.6 483.0,248.0 502.7,237.2 522.3,207.6 542.0,181.0 561.7,166.2"/>
+<line x1="672" y1="98" x2="692" y2="98" stroke="#ff7f0e" stroke-width="2.5"/>
+<text x="698" y="102" font-size="10" fill="#222">Ghaziabad: NHB under_construction_market_survey</text>
+<text x="698" y="114" font-size="9" fill="#666">Base: 2017-18=100</text>
+<polyline fill="none" stroke="#2ca02c" stroke-width="2" points="70.0,69.2 89.7,68.6 109.3,63.3 129.0,84.1 148.7,67.7 168.3,78.9 188.0,83.2 207.7,87.4 227.3,94.3 247.0,99.9 266.7,83.2 286.3,90.3 306.0,99.8 325.7,117.8 345.3,85.1 365.0,86.9 384.7,103.3 404.3,89.2 424.0,74.7 443.7,61.9 463.3,49.9 483.0,72.0 502.7,70.3 522.3,58.2 542.0,57.0 561.7,59.0 581.3,63.9 601.0,61.7"/>
+<line x1="672" y1="128" x2="692" y2="128" stroke="#2ca02c" stroke-width="2.5"/>
+<text x="698" y="132" font-size="10" fill="#222">Delhi: RBI registered_housing_transactions</text>
+<text x="698" y="144" font-size="9" fill="#666">Base: 2010-11=100</text>
+</svg>

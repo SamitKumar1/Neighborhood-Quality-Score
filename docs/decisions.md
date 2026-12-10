@@ -550,3 +550,142 @@ Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 **Date:**
 2026-12-10
+
+---
+
+## Phase 6 — Task 6.2: Historical Real Estate Market Dataset & Appreciation Analysis (Gate 2)
+
+**Status:**
+Verified (`Gate 2` satisfied; Internal Research Track B only; Pending Developer 1 & Developer 2 Joint Sign-Off)
+
+**Decision:**
+1. **Complete-Quarter Primary Window (`2022-Q1`–`2026-Q3`):** Primary locality appreciation and CAGR calculations use only the `19` complete quarters (`2022-Q1`–`2026-Q3`). The `9` partial-quarter observations in `2026-Q4` (`"Till Nov 2026"`) are preserved with `is_partial_period = True` and excluded from primary CAGR calculations because including them depresses `Builder Floor` CAGRs by `3.26`–`3.78` percentage points (`Vaishali` `14.44%` → `10.75%`, `Vasundhara` `15.96%` → `12.18%`).
+2. **No Fabrication of Listing Counts:** `99acres` historical tooltips do not expose `listing_count` (`sample_count`). This field is preserved as unavailable (`NULL`), and low-listing-count sensitivity analysis is explicitly recorded as not executable.
+3. **Unsupported Trends Labelled Unavailable:** `Mohan Nagar — Builder Floor` (`2/19` complete quarters) is explicitly labelled `UNAVAILABLE` for YoY, multi-year appreciation, and CAGR.
+4. **Track B Containment:** All Task 6.2 datasets, scripts, reports, and SVG charts remain strictly under `backend/research/real_estate_prices/` with zero public API or frontend exposure.
+
+**Reference:**
+- [Task 6.2 Market Analysis Script](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/scripts/task6_2_market_analysis.py)
+- [Task 6.2 Historical Market Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/docs/task6_2_historical_market_report.md)
+- [Task 6.2 Missingness & Quality Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/docs/task6_2_missingness_quality_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10
+
+---
+
+## Phase 6 — Task 6.3: Pre-Registered Infrastructure Exposure Backtest Outcome (Gate 3)
+
+**Status:**
+Executed (`2026-12-10`); Negative / Inconclusive Causal Evidence; Pending Gate 3 Joint Developer Review
+
+**Decision:**
+1. **Pre-Registered Plan Followed Without Deviation:** Tested `INFRA-04` (`2023-Q4` operational) using pre-specified Exposed (`<= 2.0 km`: `Vasundhara`, `Mohan Nagar`) vs Comparison (`> 3.0 km`: `Pratap Vihar`, `Indirapuram`, `Vaishali`) groups and `ExcessQoQ` vs `NHB RESIDEX Ghaziabad HPI@Assessment`.
+2. **Failed Pre-Trend & Placebo Diagnostics:** Pre-trends diverged (`[-6Q, -2Q]` balanced mean `+4.162 pp` vs `+1.444 pp`) and a pre-event placebo cutoff (`2022-Q4`) produced a spurious `+7.464 pp` balanced DID. Post-`2023-Q4` DID estimates were negative (`-2.538 pp` to `-7.187 pp`).
+3. **No Causal Claim Permitted:** The backtest does **not** support a causal claim that infrastructure proximity/operation increased excess appreciation. `Pratap Vihar` remains explicitly labelled exploratory/anecdotal.
+
+**Reference:**
+- [Phase 6 Infrastructure Backtest](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase6_infrastructure_backtest.md)
+- [Task 6.3 Backtest Script](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/scripts/task6_3_infra_backtest.py)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10
+
+---
+
+## Phase 6 — Task 6.4: Quantitative ML Eligibility Thresholds & Gate 4 Deferral
+
+**Status:**
+Decided (`2026-12-10`) — **Gate 4 Failed; Supervised ML Model Fitting Deferred**
+
+**Pre-Committed Thresholds (`2026-12-10`):**
+- Usable locality-quarter observations before target construction: `>= 200` (Observed: `89` `Flat/Apartment`, `69` `Builder Floor`, `158` combined — **FAIL**)
+- Distinct eligible localities: `>= 10` (Observed: `5` — **FAIL**)
+- Distinct consecutive complete quarters: `>= 20` (Observed: `19` complete `2022-Q1`–`2026-Q3` — **FAIL**)
+- Maximum missing share in eligible panel: `<= 20%` (Observed: `6.32%` `Flat/Apartment` PASS; `27.37%` `Builder Floor` **FAIL**)
+- Non-overlapping `4Q` excess target windows (`NHB HPI@Assessment`-aligned): `>= 50` (Observed: `15` `Flat/Apartment`, `11` `Builder Floor` — **FAIL**)
+- Minimum non-overlapping target windows per locality: `>= 3` (Observed: `3` `Flat/Apartment` PASS; `0` `Mohan Nagar Builder Floor` **FAIL**)
+- Localities represented in non-overlapping target set: `>= 10` (Observed: `5` `Flat/Apartment`, `4` `Builder Floor` — **FAIL**)
+
+**Decision:**
+Under the automatic deferral rule, **supervised ML model fitting (Ridge & XGBoost) is deferred** and must not be overridden after examining results. Any future reconsideration requires a new dated decision and expanded, rights-cleared data satisfying all thresholds.
+
+**Reference:**
+- [Phase 6 ML Dataset Specification](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase6_ml_dataset_specification.md)
+- [Task 6.4 Feasibility Script](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/scripts/task6_4_ml_feasibility_and_features.py)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10
+
+---
+
+## Phase 6 — Task 6.5: Baseline Evaluation, ML Deferral & Publication Classification (Gate 5)
+
+**Status:**
+Verified (`Gate 5` satisfied via documented ML deferral; Pending Developer 1 & Developer 2 Joint Sign-Off)
+
+**Decision:**
+1. **Ridge & XGBoost Deferred / Ineligible:** Because Gate 4 failed (`Flat/Apartment` `5/7` failed, `Builder Floor` `7/7` failed), Ridge regression and optional XGBoost model fitting are formally deferred (`XGBoost` not attempted; no `SHAP` generated).
+2. **Baseline Evaluation Complete:** Evaluated the `3` simple baselines on `15` non-overlapping `4Q` excess windows (`Flat/Apartment`). Naive persistence performed worse than the zero-excess benchmark (`MAE = 17.937` vs `13.816 pp`), and LOLO historical mean worsened MAE in `3` of `5` localities (`Mohan Nagar`, `Pratap Vihar`, `Vaishali`).
+3. **Publication Classification & No Numerical Outlook:** Publication classification is **`Experimental / Research Appendix`**. Because `N = 5`–`15` non-overlapping windows are too small for defensible uncertainty intervals, **no numerical outlook is published** (Outcomes 4 & 5).
+
+**Reference:**
+- [Task 6.5 Baseline Evaluation Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/docs/task6_5_baseline_evaluation_report.md)
+- [Task 6.5 Baseline Script](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/backend/research/real_estate_prices/scripts/task6_5_baseline_evaluation.py)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10
+
+---
+
+## Phase 6 — Task 6.6: Platform Integration & Phase Completion (Gate 6)
+
+**Status:**
+Completed (`2026-12-10`); Pending Developer 1 & Developer 2 Joint Sign-Off
+
+**Decision:**
+1. **Track A Public API & Frontend Integration:** Added Track A-compliant endpoints (`/api/v1/real-estate/market-benchmarks`, `/api/v1/real-estate/methodology`, `/api/v1/real-estate/{locality_id}/infrastructure-milestones`) and updated `RealEstateDashboard.tsx` to display city-level benchmarks, the negative/inconclusive internal infrastructure backtest summary, and the Gate 4 ML deferral status with zero `99acres` exposure and no prediction endpoints.
+2. **Phase 5 Independence Preserved:** Zero Phase 6 outputs or real-estate data enter Phase 5 scoring.
+
+**Reference:**
+- [Phase 6 Test Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase6_test_report.md)
+- [Phase 6 Completion Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase6_completion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10
+
+---
+
+## Phase 6 — Task 6.3: Pre-Registered Historical Infrastructure Exposure Backtest Plan
+
+**Status:**
+Pre-Registered (`2026-12-10`) Prior to Backtest Execution; Pending Gate 3 Joint Review
+
+**Pre-Registered Specification:**
+1. **Primary Hypothesis:** Localities within `<= 2.0 km` of `INFRA-04` (Namo Bharat RRTS Priority Section, operational `2023-10-20` / `2023-Q4`) experienced different subsequent excess quarterly asking-price appreciation (vs `NHB RESIDEX Ghaziabad HPI@Assessment`) than less-exposed pilot localities (`> 3.0 km`).
+2. **Fixed Comparison Assignment:** Exposed (`Vasundhara` `0.910 km`, `Mohan Nagar` `1.966 km`) vs Less-Exposed (`Pratap Vihar` `3.138 km`, `Indirapuram` `3.300 km`, `Vaishali` `3.979 km`), with balanced complete-case sensitivity (`Vasundhara` vs `Indirapuram` + `Vaishali`).
+3. **Mandatory Checks:** Pre-trend difference (`2022-Q2`–`2023-Q2`), placebo operational milestone (`2022-Q4`), anticipation window (`[-2Q, -1Q]`), and explicit `EXPLORATORY` framing due to $N=5$ localities.
+
+**Reference:**
+- [Phase 6 Infrastructure Backtest](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase6_infrastructure_backtest.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-10

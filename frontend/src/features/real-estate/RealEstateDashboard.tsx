@@ -255,22 +255,45 @@ export const RealEstateDashboard: React.FC<RealEstateDashboardProps> = ({
         </Card>
       </div>
 
-      {/* Terminology & Real Estate Growth Outlook Separation */}
+      {/* Terminology & Phase 6 Infrastructure Backtest + Growth Outlook Separation */}
       <MarketTerminologyCard />
+
+      <Card
+        title="Historical Infrastructure Backtest (Phase 6 — Internal Research Summary)"
+        subtitle="Pre-registered quasi-experimental evaluation of dated infrastructure milestones (independent of Phase 5 scoring)."
+        action={<Badge tone="unavailable">Negative / Inconclusive</Badge>}
+      >
+        <div className="text-xs text-slate-700 space-y-2 leading-relaxed">
+          <p>
+            Official dated milestones (including <strong>INFRA-04</strong> Namo Bharat RRTS Priority Section,
+            operational <code>2023-10-20</code>, and pre-2022 Metro/Expressway corridors) were evaluated in an internal
+            Track B event-study and difference-in-differences backtest against <strong>NHB RESIDEX Ghaziabad</strong>.
+          </p>
+          <p className="text-slate-600">
+            <strong>Finding:</strong> Pre-trend divergence and a spurious <code>+7.46 pp</code> pre-event placebo DID
+            in <code>2022-Q4</code> fail parallel-trend diagnostics; post-operational DID estimates were negative
+            (<code>-2.54 pp</code> to <code>-7.19 pp</code>). Proximity does <strong>not</strong> establish causal
+            property appreciation. Restricted locality-level asking prices remain excluded under Track A.
+          </p>
+        </div>
+      </Card>
 
       <Card
         title="Real Estate Growth Outlook (Phase 6 Experimental ML)"
         subtitle="Strict separation from Current Neighbourhood Quality and Future Infrastructure."
-        action={<Badge tone="unavailable">Phase 6 Pending</Badge>}
+        action={<Badge tone="unavailable">ML Deferred (Gate 4)</Badge>}
       >
         <div className="text-xs text-slate-700 space-y-2 leading-relaxed">
           <p>
-            Predictive price appreciation modeling (XGBoost + SHAP explainability) is scheduled for
-            Phase 6 after locality-level training features and licensing boundaries are finalized.
+            Supervised ML model fitting (Ridge &amp; XGBoost) is <strong>formally deferred</strong> under
+            pre-committed Gate 4 quantitative eligibility thresholds: the pilot dataset contains{' '}
+            <strong>5 localities</strong>, <strong>19 complete quarters</strong>, and{' '}
+            <strong>15 non-overlapping 4Q excess windows</strong> (below the minimum <code>10</code> localities,{' '}
+            <code>20</code> quarters, <code>200</code> rows, and <code>50</code> non-overlapping window thresholds).
           </p>
           <p className="text-slate-600">
-            In Phase 4, no unvalidated growth predictions, appreciation percentages, or locality
-            asking-price rankings are computed or shown.
+            In accordance with Phase 6 Gate 5, no numerical outlook, prediction gauge, or locality appreciation
+            forecast is published. Simple internal baselines did not establish a reliable geographic signal.
           </p>
         </div>
       </Card>
