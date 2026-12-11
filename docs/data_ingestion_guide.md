@@ -27,6 +27,8 @@ PYTHONPATH=. ./venv/bin/python -m app.ingestion.cli ingest aqi \
   --input research/aqi/processed/historical_24h_consolidated.csv
 ```
 
+The `all` target also idempotently loads the checked-in infrastructure project register and project-locality impact sample.
+
 ## 4. Validation, Staging, Transactions & Idempotency
 
 - **Validation Outcomes:** `PASS`, `PASS_WITH_WARNINGS`, `QUARANTINED`, `REJECTED`.

@@ -8,6 +8,7 @@ import sys
 
 from app.database.connection import SessionLocal
 from app.ingestion.core.base import REPO_ROOT
+from app.ingestion.infrastructure_seed import seed_infrastructure_register
 from app.ingestion.pipelines.aqi import AqiHistorical24hPipeline
 from app.ingestion.pipelines.crime import CrimePipeline
 from app.ingestion.pipelines.education import EducationPipeline
@@ -77,6 +78,8 @@ def main(argv: list[str] | None = None) -> int:
                 pipe = _build_pipeline(pipe_name, session, args.batch_size)
                 rep = pipe.run(default_path, dry_run=args.dry_run)
                 reports.append(rep.to_dict())
+            if not args.dry_run:
+                seed_infrastructure_register(session)
             print(json.dumps({"status": "completed", "runs": len(reports), "reports": reports}, indent=2))
             return 0
 

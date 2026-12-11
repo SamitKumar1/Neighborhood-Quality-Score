@@ -31,6 +31,7 @@ from app.models.indicators import (
     PropertyPriceObservation,
     TransitInfrastructure,
 )
+from app.models.infrastructure import InfrastructureProject, ProjectLocalityImpact
 
 
 @pytest.fixture
@@ -52,6 +53,8 @@ def test_production_table_reconciliation_counts(db_session):
     assert db_session.execute(select(func.count()).select_from(CrimeObservation)).scalar_one() == 1255
     assert db_session.execute(select(func.count()).select_from(PropertyPriceObservation)).scalar_one() == 167
     assert db_session.execute(select(func.count()).select_from(MarketBenchmark)).scalar_one() == 117
+    assert db_session.execute(select(func.count()).select_from(InfrastructureProject)).scalar_one() == 9
+    assert db_session.execute(select(func.count()).select_from(ProjectLocalityImpact)).scalar_one() == 45
 
     # 99acres publication gate must block public view exposure
     pub_cnt = db_session.execute(
