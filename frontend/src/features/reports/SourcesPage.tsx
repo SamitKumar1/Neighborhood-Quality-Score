@@ -38,10 +38,10 @@ export const SourcesPage: React.FC = () => {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-lg font-bold text-slate-900">
-            Reports, Data Sources &amp; Methodology
+            Sources, Licences and Attribution
           </h1>
           <p className="text-xs text-slate-500">
-            Verify source provenance, publication/ML eligibility, documented methodology, and exportable locality dossiers.
+            Verify source provenance, open-data licences, third-party library notices, publication/ML eligibility, documented methodology, and exportable locality dossiers.
           </p>
         </div>
         <Link to="/methodology">
@@ -56,11 +56,12 @@ export const SourcesPage: React.FC = () => {
       <Tabs items={HUB_TABS} activeId={activeTab} onChange={setActiveTab} />
 
       {activeTab === 'sources' && (
-        <Card
-          title={`Data Source Registry (${data.count} Datasets)`}
-          subtitle="Tracks organization, resolution, temporal coverage, license terms, and three independent eligibility classifications."
-        >
-          <DataTable<SourceDatasetOut>
+        <div className="space-y-6">
+          <Card
+            title={`Data Source Registry (${data.count} Datasets)`}
+            subtitle="Tracks organization, resolution, temporal coverage, license terms, and three independent eligibility classifications."
+          >
+            <DataTable<SourceDatasetOut>
             rowKey={(r) => r.dataset_code}
             rows={data.datasets}
             columns={[
@@ -119,7 +120,58 @@ export const SourcesPage: React.FC = () => {
               },
             ]}
           />
-        </Card>
+          </Card>
+
+          <Card
+            title="Licences, Terms &amp; Third-Party Notices"
+            subtitle="Distinguishes confirmed open-data permissions from gated or restricted sources."
+          >
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-700 leading-relaxed">
+              <div className="rounded-lg border border-slate-200 p-3 space-y-1">
+                <p className="font-semibold text-slate-900">OpenStreetMap (ODbL 1.0)</p>
+                <p>
+                  Locality reference points, education facilities, healthcare facilities, green
+                  spaces, transit stations, and road corridors are derived from OpenStreetMap data
+                  (© OpenStreetMap contributors), licensed under the Open Database License (ODbL).
+                  Derivatives must preserve attribution and share-alike obligations where applicable.
+                </p>
+              </div>
+              <div className="rounded-lg border border-slate-200 p-3 space-y-1">
+                <p className="font-semibold text-slate-900">Copernicus Sentinel-2 (ESA)</p>
+                <p>
+                  Post-monsoon NDVI green-cover metrics use Copernicus Sentinel-2 imagery processed
+                  under the European Union Copernicus Sentinel Data Terms (free, full, and open
+                  access with attribution: &ldquo;Contains modified Copernicus Sentinel data&rdquo;).
+                </p>
+              </div>
+              <div className="rounded-lg border border-slate-200 p-3 space-y-1">
+                <p className="font-semibold text-slate-900">Government &amp; Public Institutional Sources</p>
+                <p>
+                  <strong>Confirmed Public/Research Use:</strong> CPCB / data.gov.in (Government
+                  Open Data License — India, attribution required), NCRB / UP Police district
+                  aggregates (public statistical releases, district-level only), NHB RESIDEX &amp;
+                  RBI HPI (public city-level indices), and NCRTC / DMRC official milestone releases.
+                  <br />
+                  <strong>Unresolved / Restricted:</strong> <code>99acres_asking_prices_v1</code>{' '}
+                  remains <code>gated_pending_licensing</code> and is excluded from public APIs
+                  and exports.
+                </p>
+              </div>
+              <div className="rounded-lg border border-slate-200 p-3 space-y-1">
+                <p className="font-semibold text-slate-900">Map Tiles &amp; Software Libraries</p>
+                <p>
+                  <strong>Map Tiles:</strong> Configurable via <code>VITE_MAP_TILE_URL</code>{' '}
+                  (defaults to OpenStreetMap raster tiles for local demo; hosted pilots must
+                  comply with the tile provider&apos;s usage policy).
+                  <br />
+                  <strong>MapLibre GL JS:</strong> Licensed under BSD-3-Clause.
+                  <br />
+                  <strong>Plotly.js:</strong> Licensed under MIT License.
+                </p>
+              </div>
+            </div>
+          </Card>
+        </div>
       )}
 
       {activeTab === 'methodology' && <MethodologySection />}

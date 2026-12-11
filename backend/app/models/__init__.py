@@ -21,13 +21,16 @@ from app.models.indicators import (
     TransitInfrastructure,
 )
 from app.models.infrastructure import InfrastructureProject, ProjectLocalityImpact
+from app.models.ops import DataChangelogEntry, DataIssueReport, PublicationOverride
 from app.models.scoring import ScoreComponent, ScoreSnapshot
 
 __all__ = [
     "AqiObservation",
     "AqiStation",
     "CrimeObservation",
+    "DataChangelogEntry",
     "DataIngestionRun",
+    "DataIssueReport",
     "DataQualityCheck",
     "DataSource",
     "EducationFacility",
@@ -40,6 +43,7 @@ __all__ = [
     "MarketBenchmark",
     "ProjectLocalityImpact",
     "PropertyPriceObservation",
+    "PublicationOverride",
     "ScoreComponent",
     "ScoreSnapshot",
     "SourceDataset",

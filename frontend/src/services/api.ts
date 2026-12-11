@@ -311,6 +311,52 @@ export const apiClient = {
     request<GeographicUncertaintySummary[]>('/scores/geographic-uncertainty', {
       signal,
     }),
+
+  getChangelog: (signal?: AbortSignal) =>
+    request<{
+      count: number;
+      entries: Array<{
+        version_id: string;
+        published_date: string;
+        change_description: string;
+        affected_scope: string;
+        source_or_methodology_change: string;
+        reason: string;
+      }>;
+    }>('/changelog', { signal }),
+
+  getIssues: (signal?: AbortSignal) =>
+    request<{
+      count: number;
+      issues: Array<{
+        issue_code: string;
+        reported_at: string;
+        affected_target: string;
+        issue_category: string;
+        description: string;
+        status: string;
+        resolution_note: string | null;
+      }>;
+    }>('/issues', { signal, useCache: false }),
+
+  createIssue: (payload: {
+    affected_target: string;
+    issue_category: string;
+    description: string;
+    optional_contact?: string;
+  }) =>
+    request<{
+      issue_code: string;
+      reported_at: string;
+      affected_target: string;
+      issue_category: string;
+      status: string;
+      privacy_note: string;
+    }>('/issues', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+      useCache: false,
+    }),
 };
 
 export const apiService = apiClient;

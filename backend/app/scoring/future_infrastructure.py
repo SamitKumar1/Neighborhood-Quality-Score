@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session, aliased
 from app.models.core import Locality, SourceDataset
 from app.models.infrastructure import InfrastructureProject, ProjectLocalityImpact
 from app.models.scoring import ScoreComponent, ScoreSnapshot
+from app.services.publication_policy import PUBLIC_ELIGIBILITY_VALUES
 
 CategoricalStatus = Literal[
     "Verified under-construction project identified within documented distance threshold",
@@ -198,6 +199,7 @@ class FutureInfrastructureAssessor:
         all_projects = session.execute(
             select(InfrastructureProject, SourceDataset.dataset_code)
             .join(SourceDataset, InfrastructureProject.source_dataset_id == SourceDataset.id)
+            .where(SourceDataset.publication_eligibility.in_(PUBLIC_ELIGIBILITY_VALUES))
             .order_by(InfrastructureProject.project_code.asc())
         ).all()
 

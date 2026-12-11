@@ -267,6 +267,8 @@ class IndicatorRepository:
             .where(
                 ProjectLocalityImpact.locality_id == locality_id,
                 InfrastructureProject.status != "operational",
+                SourceDataset.publication_eligibility.in_(PUBLIC_ELIGIBILITY_VALUES),
+                ImpactSourceDataset.publication_eligibility.in_(PUBLIC_ELIGIBILITY_VALUES),
             )
             .order_by(InfrastructureProject.project_code.asc())
         ).all()
@@ -287,7 +289,7 @@ class IndicatorRepository:
         include_operational: bool = False,
     ) -> list[dict[str, Any]]:
         ImpactSourceDataset = aliased(SourceDataset)
-        filters = []
+        filters = [SourceDataset.publication_eligibility.in_(PUBLIC_ELIGIBILITY_VALUES)]
         if status:
             filters.append(InfrastructureProject.status == status.lower())
         elif not include_operational:

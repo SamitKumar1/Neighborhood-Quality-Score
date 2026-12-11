@@ -10,14 +10,19 @@ interface ComparisonMapProps {
   localities: LocalityOverviewResponse[];
 }
 
+const MAP_TILE_URL =
+  import.meta.env.VITE_MAP_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const MAP_TILE_ATTRIBUTION =
+  import.meta.env.VITE_MAP_TILE_ATTRIBUTION || '© OpenStreetMap contributors (ODbL)';
+
 const OSM_STYLE: maplibregl.StyleSpecification = {
   version: 8,
   sources: {
     osm: {
       type: 'raster',
-      tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+      tiles: [MAP_TILE_URL],
       tileSize: 256,
-      attribution: '© OpenStreetMap contributors',
+      attribution: MAP_TILE_ATTRIBUTION,
     },
   },
   layers: [{ id: 'osm-tiles', type: 'raster', source: 'osm' }],
@@ -132,6 +137,12 @@ export const ComparisonMap: React.FC<ComparisonMapProps> = ({ localities }) => {
       <div className="space-y-3">
         <div className="relative w-full h-[360px] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
           <div ref={containerRef} className="w-full h-full" />
+          <div
+            className="pointer-events-auto absolute bottom-2 right-2 z-10 rounded bg-white/90 px-2 py-0.5 text-[10px] text-slate-600 shadow-sm border border-slate-200"
+            aria-label="Map attribution"
+          >
+            {MAP_TILE_ATTRIBUTION} • MapLibre GL
+          </div>
         </div>
         <div className="flex flex-wrap items-center gap-4 text-[11px] text-slate-600">
           <span className="inline-flex items-center gap-1.5">

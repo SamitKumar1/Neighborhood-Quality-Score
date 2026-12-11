@@ -54,6 +54,21 @@ const ScoringDiagnosticsPage = lazy(() =>
     default: m.ScoringDiagnosticsPage,
   })),
 );
+const TermsAndPrivacyPage = lazy(() =>
+  import('../../features/reports/TermsAndPrivacyPage').then((m) => ({
+    default: m.TermsAndPrivacyPage,
+  })),
+);
+const ChangelogPage = lazy(() =>
+  import('../../features/reports/ChangelogPage').then((m) => ({
+    default: m.ChangelogPage,
+  })),
+);
+const ReportIssuePage = lazy(() =>
+  import('../../features/reports/ReportIssuePage').then((m) => ({
+    default: m.ReportIssuePage,
+  })),
+);
 
 export const AppRouter: React.FC = () => (
   <Suspense fallback={<LoadingState message="Loading module…" />}>
@@ -69,6 +84,10 @@ export const AppRouter: React.FC = () => (
         <Route path="scoring" element={<ScoringDiagnosticsPage />} />
         <Route path="methodology" element={<MethodologyPage />} />
         <Route path="sources" element={<SourcesPage />} />
+        <Route path="terms" element={<TermsAndPrivacyPage />} />
+        <Route path="privacy" element={<TermsAndPrivacyPage />} />
+        <Route path="changelog" element={<ChangelogPage />} />
+        <Route path="report-issue" element={<ReportIssuePage />} />
         <Route
           path="*"
           element={

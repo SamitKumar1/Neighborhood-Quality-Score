@@ -27,14 +27,19 @@ interface InteractiveMapProps {
   onSelectFeature: (feature: SelectedMapFeature) => void;
 }
 
+const MAP_TILE_URL =
+  import.meta.env.VITE_MAP_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const MAP_TILE_ATTRIBUTION =
+  import.meta.env.VITE_MAP_TILE_ATTRIBUTION || '© OpenStreetMap contributors (ODbL)';
+
 const OSM_STYLE: maplibregl.StyleSpecification = {
   version: 8,
   sources: {
     osm: {
       type: 'raster',
-      tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+      tiles: [MAP_TILE_URL],
       tileSize: 256,
-      attribution: '© OpenStreetMap contributors',
+      attribution: MAP_TILE_ATTRIBUTION,
     },
   },
   layers: [{ id: 'osm-tiles', type: 'raster', source: 'osm' }],
@@ -599,6 +604,12 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
   return (
     <div className="relative w-full h-[380px] sm:h-[460px] lg:h-[540px] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
       <div ref={containerRef} className="w-full h-full" />
+      <div
+        className="pointer-events-auto absolute bottom-2 right-2 z-10 rounded bg-white/90 px-2 py-0.5 text-[10px] text-slate-600 shadow-sm border border-slate-200"
+        aria-label="Map attribution"
+      >
+        {MAP_TILE_ATTRIBUTION} • MapLibre GL • Copernicus Sentinel-2 • CPCB
+      </div>
 
       {visibleLayers.ndvi && greenCover?.satellite_vegetation?.[0] && (
         <div className="absolute top-3 left-3 bg-white/95 backdrop-blur-xs border border-emerald-300 rounded-lg px-3 py-2 text-[11px] shadow-sm max-w-xs">

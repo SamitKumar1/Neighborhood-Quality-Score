@@ -16,7 +16,7 @@ from app.database.connection import get_db
 from app.repositories.indicator_repository import IndicatorRepository
 from app.schemas.indicators import MarketBenchmarkOut
 from app.services.locality_service import LocalityService
-from app.services.publication_policy import PublicationPolicy
+from app.services.publication_policy import PUBLIC_ELIGIBILITY_VALUES, PublicationPolicy
 
 router = APIRouter(prefix="/real-estate", tags=["real-estate"])
 
@@ -115,10 +115,11 @@ def get_locality_infrastructure_milestones(
             JOIN infrastructure_projects p ON p.id = i.project_id
             JOIN source_datasets sd ON sd.id = p.source_dataset_id
             WHERE i.locality_id = :loc_id
+              AND sd.publication_eligibility = ANY(:pub_vals)
             ORDER BY p.project_code
             """
         ),
-        {"loc_id": loc.id},
+        {"loc_id": loc.id, "pub_vals": list(PUBLIC_ELIGIBILITY_VALUES)},
     ).fetchall()
 
     milestones = [

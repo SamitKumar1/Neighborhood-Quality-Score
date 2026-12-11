@@ -21,6 +21,9 @@ class Settings(BaseSettings):
 
     app_name: str = Field(default="Neighborhood Quality Score API", alias="APP_NAME")
     environment: str = Field(default="development", alias="APP_ENV")
+    enable_api_docs: bool = Field(default=True, alias="ENABLE_API_DOCS")
+    max_request_body_bytes: int = Field(default=65536, alias="MAX_REQUEST_BODY_BYTES")
+    rate_limit_requests_per_minute: int = Field(default=300, alias="RATE_LIMIT_RPM")
     frontend_origin_raw: str = Field(
         default="http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173",
         alias="FRONTEND_ORIGIN",
@@ -32,6 +35,21 @@ class Settings(BaseSettings):
     postgres_host: str = Field(default="localhost", alias="POSTGRES_HOST")
     postgres_port: int = Field(default=5432, alias="POSTGRES_PORT")
     database_url_override: str | None = Field(default=None, alias="DATABASE_URL")
+    db_pool_size: int = Field(default=5, alias="DB_POOL_SIZE")
+    db_max_overflow: int = Field(default=10, alias="DB_MAX_OVERFLOW")
+    db_pool_recycle: int = Field(default=1800, alias="DB_POOL_RECYCLE")
+    db_statement_timeout_ms: int = Field(default=15000, alias="DB_STATEMENT_TIMEOUT_MS")
+
+    def validate_runtime_security(self) -> None:
+        """Fail fast if production mode is started with insecure defaults."""
+        if self.environment.strip().lower() != "production":
+            return
+        if not self.database_url_override and (
+            not self.postgres_password or "replace_with" in self.postgres_password
+        ):
+            raise ValueError("POSTGRES_PASSWORD must be set to a non-placeholder value in production.")
+        if "*" in self.frontend_origin:
+            raise ValueError("Wildcard CORS origin '*' is prohibited in production.")
 
     @field_validator("database_url_override", mode="before")
     @classmethod

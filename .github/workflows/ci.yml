@@ -1,0 +1,67 @@
+name: CI & Manual Pilot Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  frontend-check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+
+  backend-and-publication-boundary:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4-alpine
+        env:
+          POSTGRES_DB: neighbourhood_score
+          POSTGRES_USER: nqs_ci
+          POSTGRES_PASSWORD: nqs_ci_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U nqs_ci -d neighbourhood_score"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      APP_ENV: test
+      DATABASE_URL: postgresql://nqs_ci:nqs_ci_password@localhost:5432/neighbourhood_score
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: alembic upgrade head
+      - run: pytest tests/test_phase7_security_and_publication_boundary.py tests/test_phase6_publication_controls.py tests/test_health.py -v
+      - run: pytest -q
+
+  deploy-production:
+    needs: [frontend-check, backend-and-publication-boundary]
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Manual Deployment Approval Gate
+        run: echo "Manual deployment approved for pilot environment."

@@ -689,3 +689,65 @@ Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 **Date:**
 2026-12-10
+
+---
+
+## Phase 7 — Task 7.4: Pre-Committed Numerical Release Criteria
+
+**Status:**
+Frozen Prior to Task 7.4 Testing (`2026-12-11`)
+
+**Pre-Committed Acceptance Criteria:**
+1. **Locality API latency:** `p95` below `750 ms` on a warm instance.
+2. **Comparison API latency:** `p95` below `750 ms` on a warm instance.
+3. **Cold-start behaviour:** First-request latency measured and documented separately; UI displays loading/retry state and does not misreport cold-start as warm performance.
+4. **First meaningful mobile load:** Below `4 seconds` on a documented mid-range phone and typical mobile connection.
+5. **Automated accessibility:** Zero critical automated accessibility violations.
+6. **Lighthouse accessibility:** Score of at least `90` on tested critical pages.
+7. **Backup restoration:** Complete within `30 minutes`, with required record-count checks passing.
+8. **Pilot comprehension:** At least `80%` of participants answer each pre-registered comprehension question correctly.
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 7 — Task 7.6: Pre-Registered Homebuyer Usability Pilot Protocol
+
+**Status:**
+Frozen Prior to Participant Recruitment (`2026-12-11`)
+
+**Target Sample & Scope:**
+- `8–12` participants, including real or prospective NCR homebuyers not affiliated with the developers.
+- Usability and comprehension study only; not a statistically representative study of all NCR homebuyers.
+
+**Fixed 10-Task Script:**
+1. Find `Vasundhara` or another assigned pilot locality.
+2. Open its locality profile and identify what the Current Quality Score includes.
+3. Find an unavailable indicator (`Water` or `Power`) and explain what it means.
+4. Locate the AQI evidence and identify its geographic resolution (monitoring station).
+5. Compare two localities side-by-side.
+6. Find school and healthcare accessibility information.
+7. Inspect a future infrastructure item and identify its status/evidence (`Proposed`, numeric score suppressed).
+8. Find historical real-estate context (`/real-estate`) and distinguish it from a price prediction.
+9. Open the methodology and sources/licences/disclaimer pages.
+10. Find the `Report a Data Issue` workflow.
+
+**Pre-Registered Comprehension Questions (`>= 80%` Pass Bar Per Question, Reported as `n/N`):**
+1. *Does a missing indicator mean it scored zero?* -> **No.** Missing means required data is unavailable or ineligible.
+2. *Is the displayed AQI measured at this exact property?* -> **No.** It comes from an identified monitoring station as contextual evidence.
+3. *Does the Current Quality Score predict property price growth?* -> **No.** It is a separate assessment of selected neighbourhood-quality indicators.
+4. *Does a nearby infrastructure project guarantee direct connectivity?* -> **No.** Proximity does not establish access, completion, or property benefit.
+5. *Is the crime figure necessarily specific to this locality?* -> **No.** Crime data is district/metropolitan-level context.
+6. *Does the Future Infrastructure Assessment guarantee a project will be completed?* -> **No.** Status and supporting evidence must be checked.
+7. *Does an asking price represent a completed property transaction?* -> **No.** Asking prices and transaction prices differ.
+8. *Is a city-level housing index the price of this locality?* -> **No.** It is a broader city/regional benchmark, not a locality price.
+9. *Does the platform provide a valuation or investment recommendation?* -> **No.** It is an informational research tool.
+10. *Does the five-locality pilot represent all of NCR?* -> **No.** It is a limited demonstration scope.
+
+**Feedback Classification:**
+- **Critical misunderstanding** | **Major usability issue** | **Minor usability issue** | **Suggestion**
+- One focused fix-and-retest round permitted for critical misunderstandings, reporting original and retest results separately.
+
+**Date:**
+2026-12-11

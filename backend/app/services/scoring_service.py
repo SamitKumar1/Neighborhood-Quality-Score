@@ -24,6 +24,7 @@ from app.scoring.future_infrastructure import (
     FutureInfrastructureAssessor,
     LocalityFutureAssessment,
 )
+from app.services.publication_policy import PublicationPolicy
 from app.scoring.sensitivity import (
     GeographicUncertaintySummary,
     SensitivitySuiteReport,
@@ -37,6 +38,77 @@ class ScoringService:
 
     _sensitivity_cache: SensitivitySuiteReport | None = None
     _geo_uncertainty_cache: list[GeographicUncertaintySummary] | None = None
+    _score_cache: dict[tuple[str, date | None], LocalityScoreResult] = {}
+    _all_scores_cache: dict[date | None, list[LocalityScoreResult]] = {}
+
+    @staticmethod
+    def clear_caches() -> None:
+        """Invalidate in-memory analytical caches after runtime kill-switch or data changes."""
+        ScoringService._sensitivity_cache = None
+        ScoringService._geo_uncertainty_cache = None
+        ScoringService._score_cache.clear()
+        ScoringService._all_scores_cache.clear()
+
+    @staticmethod
+    def _apply_runtime_overrides(session: Session, result: LocalityScoreResult) -> LocalityScoreResult:
+        """Apply DB-backed kill-switch overrides without requiring redeployment."""
+        loc_overrides = PublicationPolicy.get_suppressed_locality_scores(session)
+        ind_overrides = PublicationPolicy.get_suppressed_indicators(session, result.locality_code)
+
+        if result.locality_code in loc_overrides:
+            reason = loc_overrides[result.locality_code]
+            result.publication_state = "SCORE_SUPPRESSED"
+            result.central_score = None
+            result.central_score_exact = None
+            result.sensitivity_min = None
+            result.sensitivity_max = None
+            result.score_tier = None
+            result.suppression.score_suppressed = True
+            result.suppression.publication_state = "SCORE_SUPPRESSED"
+            if reason not in result.suppression.reasons:
+                result.suppression.reasons.append(f"Runtime publication override: {reason}")
+            if reason not in result.suppression.limitations:
+                result.suppression.limitations.append(f"Score suppressed via publication control: {reason}")
+            result.explanation.summary = (
+                f"Current Quality Score for {result.locality_name} is SUPPRESSED: {reason}"
+            )
+            return result
+
+        if ind_overrides:
+            suppressed_any_mandatory = False
+            for dom in result.domains:
+                for ind in dom.indicators:
+                    if ind.indicator_id in ind_overrides:
+                        reason = ind_overrides[ind.indicator_id]
+                        ind.available = False
+                        ind.raw_value = None
+                        ind.normalized_value = None
+                        ind.effective_weight = 0.0
+                        ind.validation_status = "suppressed"
+                        ind.missingness_status = "RESTRICTED_PUBLICATION"
+                        ind.limitations.append(f"Suppressed via publication control: {reason}")
+                        if dom.domain_id in ("air_quality", "green_environment", "education", "healthcare", "operational_transit"):
+                            suppressed_any_mandatory = True
+                if any(i.indicator_id in ind_overrides for i in dom.indicators):
+                    if not any(i.available for i in dom.indicators):
+                        dom.available = False
+                        dom.score = None
+                        dom.weighted_contribution = 0.0
+                        dom.validation_status = "suppressed"
+            if suppressed_any_mandatory:
+                result.publication_state = "SCORE_SUPPRESSED"
+                result.central_score = None
+                result.central_score_exact = None
+                result.sensitivity_min = None
+                result.sensitivity_max = None
+                result.score_tier = None
+                result.suppression.score_suppressed = True
+                result.suppression.publication_state = "SCORE_SUPPRESSED"
+                result.suppression.reasons.append("One or more indicators suppressed via runtime publication control.")
+                result.explanation.summary = (
+                    f"Current Quality Score for {result.locality_name} is SUPPRESSED due to runtime indicator hold."
+                )
+        return result
 
     @staticmethod
     def get_current_score_for_locality(
@@ -44,19 +116,28 @@ class ScoringService:
         locality_code: str,
         score_as_of_date: date | None = None,
     ) -> LocalityScoreResult:
-        engine = CurrentQualityScoringEngine()
-        result = engine.evaluate_locality(session, locality_code, score_as_of_date=score_as_of_date)
-        if result is None:
-            raise ResourceNotFoundError(f"Locality '{locality_code}' not found.")
-        return result
+        cache_key = (locality_code.strip().lower(), score_as_of_date)
+        cached = ScoringService._score_cache.get(cache_key)
+        if cached is None:
+            engine = CurrentQualityScoringEngine()
+            result = engine.evaluate_locality(session, locality_code, score_as_of_date=score_as_of_date)
+            if result is None:
+                raise ResourceNotFoundError(f"Locality '{locality_code}' not found.")
+            ScoringService._score_cache[cache_key] = result
+            cached = result
+        return ScoringService._apply_runtime_overrides(session, cached.model_copy(deep=True))
 
     @staticmethod
     def get_current_scores_all(
         session: Session,
         score_as_of_date: date | None = None,
     ) -> list[LocalityScoreResult]:
-        engine = CurrentQualityScoringEngine()
-        return engine.evaluate_all_localities(session, score_as_of_date=score_as_of_date)
+        results = ScoringService._all_scores_cache.get(score_as_of_date)
+        if results is None:
+            engine = CurrentQualityScoringEngine()
+            results = engine.evaluate_all_localities(session, score_as_of_date=score_as_of_date)
+            ScoringService._all_scores_cache[score_as_of_date] = results
+        return [ScoringService._apply_runtime_overrides(session, r.model_copy(deep=True)) for r in results]
 
     @staticmethod
     def get_sensitivity_report(session: Session) -> SensitivitySuiteReport:
