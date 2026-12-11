@@ -19,6 +19,7 @@ export const TermsAndPrivacyPage: React.FC = () => (
       tone="warning"
       items={[
         'The five pilot localities (Vasundhara, Vaishali, Indirapuram, Pratap Vihar, and Mohan Nagar) represent a limited demonstration scope and must not be interpreted as comprehensive NCR coverage.',
+        'Selection-Effect Disclosure: These localities were selected as a Ghaziabad data-availability cohort, not a random or representative sample of Delhi NCR.',
       ]}
     />
 
@@ -61,6 +62,11 @@ export const TermsAndPrivacyPage: React.FC = () => (
           <strong>Independent Verification Required:</strong> Users should independently verify
           all material facts, civic approvals, title records, and on-ground conditions before
           making any property decision.
+        </li>
+        <li>
+          <strong>Governance &amp; Legal Review Notice:</strong> This Terms and Disclaimer text was
+          prepared by the project team as an operational transparency notice and has not undergone
+          formal external legal review.
         </li>
       </ul>
     </Card>

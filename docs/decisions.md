@@ -712,6 +712,25 @@ Frozen Prior to Task 7.4 Testing (`2026-12-11`)
 
 ---
 
+## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+
+**Status:**
+Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+
+**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
+- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
+- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
+- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+
+**Governance & Release Classification Decision:**
+- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
+- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+
+**Date:**
+2026-12-11
+
+---
+
 ## Phase 7 — Task 7.6: Pre-Registered Homebuyer Usability Pilot Protocol
 
 **Status:**
@@ -748,6 +767,147 @@ Frozen Prior to Participant Recruitment (`2026-12-11`)
 **Feedback Classification:**
 - **Critical misunderstanding** | **Major usability issue** | **Minor usability issue** | **Suggestion**
 - One focused fix-and-retest round permitted for critical misunderstandings, reporting original and retest results separately.
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+
+**Status:**
+Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+
+**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
+- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
+- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
+- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+
+**Governance & Release Classification Decision:**
+- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
+- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.1: Breadth-versus-Depth Direction Decision
+
+**Status:**
+Recorded (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 1)
+
+**Selected Strategy:**
+**Option D — Depth-First (Existing-Locality Depth + Bounded Water/Power Feasibility Audit; Geographic Expansion Deferred)**
+
+**Rationale:**
+1. Phase 7's `8–12` external NCR homebuyer usability pilot and live browser Lighthouse/mobile checks remain open and must be completed before expanding scope.
+2. The 5 canonical baseline localities (`Vasundhara`, `Vaishali`, `Indirapuram`, `Pratap Vihar`, `Mohan Nagar`) have known evidence weaknesses (`Mohan Nagar` low-confidence metro proxy, `Pratap Vihar` `5.055 km` AQI station distance, unverified OSM school/healthcare completeness) that offer higher homebuyer value to resolve than adding thin new localities.
+3. Water availability and power reliability will undergo a bounded official/utility source feasibility audit; if no validated locality-level source exists, no numerical indicator will be invented.
+4. A frozen **Locality Eligibility Policy** will be established in Phase 8, while new geographic expansion (`0` localities added in Phase 8) is deferred until baseline depth and pilot comprehension gates pass (per Phase 8 Principle 14).
+
+**Reference:**
+- [Phase 8 Pilot Outcome & Direction Review](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase8_pilot_outcome_review.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+
+**Status:**
+Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+
+**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
+- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
+- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
+- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+
+**Governance & Release Classification Decision:**
+- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
+- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.3: Frozen Locality Eligibility Policy & Capacity Cap
+
+**Status:**
+Frozen (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 3)
+
+**Policy Version:** `locality_eligibility_v1.0-frozen` (Effective `2026-12-11`)
+
+**Key Frozen Decisions:**
+1. **Original-Five Calibration:** All 5 canonical localities (`Vasundhara`, `Vaishali`, `Indirapuram`, `Pratap Vihar`, `Mohan Nagar`) pass without silent exemptions (`Pratap Vihar` and `Mohan Nagar` remain `SCORE_AVAILABLE_WITH_LIMITATIONS`).
+2. **Capacity Cap:** Maximum supported locality count for the two-developer team is **frozen at `5` localities** (`~114 hrs/year` estimated maintenance).
+3. **Expansion Decision:** **No new localities (`0`) added in Phase 8**; `Noida Sector 62` rejected (cross-district comparability), and Ghaziabad candidates (`Kaushambi`, `Kavi Nagar`, `Raj Nagar Extension`, `Crossings Republik`) deferred under the capacity cap.
+4. **Selection-Effect Disclosure:** Any future eligible cohort is a data-availability sample, not representative of NCR.
+
+**Reference:**
+- [Phase 8 Expansion & Eligibility Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase8_expansion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+
+**Status:**
+Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+
+**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
+- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
+- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
+- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+
+**Governance & Release Classification Decision:**
+- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
+- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.4: Pre-Committed Ground-Truth Audit Thresholds
+
+**Status:**
+Frozen Prior to Audit Execution (`2026-12-11`)
+
+**Frozen Thresholds:**
+1. **Facility Sample Match Rate (Education & Healthcare):** At least `85%` verified match rate (`seed = 42` deterministic sample).
+2. **Transit & Green-Space Sample Match Rate:** At least `80%` verified match rate (`seed = 42` deterministic sample).
+3. **Strict Evidence Rule:** An unavailable independent second source must **never** be counted as a successful match; unverifiable records are recorded separately.
+4. **Audit Failure Rule:** Failing an audit threshold excludes the affected facility-based indicator from numerical scoring (retaining eligible raw evidence with an explicit validation limitation).
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+
+**Status:**
+Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+
+**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
+- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
+- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
+- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+
+**Governance & Release Classification Decision:**
+- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
+- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
 
 **Date:**
 2026-12-11

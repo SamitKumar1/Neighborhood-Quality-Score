@@ -1,6 +1,7 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Card } from '../../components/cards/Card';
 import { Badge } from '../../components/common/Badge';
+import { Button } from '../../components/common/Button';
 import type { LocalityOverviewResponse } from '../../types/api';
 import { confidenceToTone } from '../../utils/confidence';
 
@@ -12,17 +13,20 @@ interface ComparisonRowDef {
   category: string;
   scopeNote: string;
   comparable: boolean;
+  isAvailable: (ov: LocalityOverviewResponse) => boolean;
   renderCell: (ov: LocalityOverviewResponse) => React.ReactNode;
 }
 
 export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
   localities,
 }) => {
+  const [showLocalitySpecific, setShowLocalitySpecific] = useState(false);
   const rows: ComparisonRowDef[] = [
     {
       category: 'Geographic Reference & Confidence',
       scopeNote: 'Canonical V1 point registry (boundary unavailable)',
       comparable: false,
+      isAvailable: () => true,
       renderCell: (ov) => (
         <div className="space-y-1">
           <Badge tone={confidenceToTone(ov.locality.coordinate_confidence)}>
@@ -38,6 +42,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'AQI Monitoring Coverage',
       scopeNote: 'monitoring_station • 5 V1 pollutants (24H) • Geodesic km',
       comparable: false,
+      isAvailable: (ov) => Boolean(ov.aqi_context.nearest_station),
       renderCell: (ov) => {
         const stn = ov.aqi_context.nearest_station;
         const sample = ov.aqi_context.latest_observations_sample[0];
@@ -62,6 +67,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Education Accessibility (Schools Only)',
       scopeNote: 'OSM geodesic counts (1/3/5 km) • Colleges separate',
       comparable: true,
+      isAvailable: (ov) => ov.education_accessibility.school_within_5km >= 0,
       renderCell: (ov) => {
         const ed = ov.education_accessibility;
         return (
@@ -81,6 +87,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Healthcare: Hospitals (Separate)',
       scopeNote: 'OSM geodesic counts • Distinct from clinics',
       comparable: true,
+      isAvailable: (ov) => Boolean(ov.healthcare_accessibility.category_summary?.hospital),
       renderCell: (ov) => {
         const hosp = ov.healthcare_accessibility.category_summary?.hospital;
         if (!hosp) return <Badge tone="unavailable">Unavailable</Badge>;
@@ -101,6 +108,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Healthcare: Clinics (Separate)',
       scopeNote: 'OSM geodesic counts • Distinct from hospitals',
       comparable: true,
+      isAvailable: (ov) => Boolean(ov.healthcare_accessibility.category_summary?.clinic),
       renderCell: (ov) => {
         const cl = ov.healthcare_accessibility.category_summary?.clinic;
         if (!cl) return <Badge tone="unavailable">Unavailable</Badge>;
@@ -121,6 +129,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Green Cover (Sentinel-2 NDVI, 10 m)',
       scopeNote: '1.5 km buffer total spectral vegetation (not parkland)',
       comparable: true,
+      isAvailable: (ov) => Boolean(ov.green_cover.satellite_vegetation_latest),
       renderCell: (ov) => {
         const ndvi = ov.green_cover.satellite_vegetation_latest;
         if (!ndvi) return <Badge tone="unavailable">Unavailable</Badge>;
@@ -140,6 +149,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'OSM Green Spaces (Mapped Parks)',
       scopeNote: 'OSM parks/gardens within 1.5 km (separate from NDVI)',
       comparable: true,
+      isAvailable: (ov) => ov.green_cover.osm_green_spaces_within_1_5km_count >= 0,
       renderCell: (ov) => (
         <p className="font-semibold text-slate-900 tabular-nums">
           {ov.green_cover.osm_green_spaces_within_1_5km_count} mapped features
@@ -150,6 +160,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Operational Transit (INFRA-01..07)',
       scopeNote: 'Geodesic km (not travel time) • Excludes proposed INFRA-08/09',
       comparable: true,
+      isAvailable: (ov) => Boolean(ov.operational_transit.nearest_metro_station || ov.operational_transit.nearest_rrts_station),
       renderCell: (ov) => {
         const tr = ov.operational_transit;
         return (
@@ -182,6 +193,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Crime Context (Macro Scope)',
       scopeNote: 'Ghaziabad District & Metro City only (NON-COMPARABLE at locality level)',
       comparable: false,
+      isAvailable: () => true,
       renderCell: (ov) => (
         <div className="space-y-1">
           <Badge tone="info">Macro Context Only</Badge>
@@ -195,6 +207,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Future Infrastructure (Proposed)',
       scopeNote: 'INFRA-08 & 09 pending DPR/geometry • Excluded from Current Score',
       comparable: false,
+      isAvailable: (ov) => Boolean(ov.future_infrastructure_context),
       renderCell: (ov) => {
         const fut = ov.future_infrastructure_context;
         if (!fut) return <Badge tone="unavailable">Unavailable</Badge>;
@@ -212,6 +225,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Water Availability',
       scopeNote: 'No verified historical locality telemetry in V1',
       comparable: false,
+      isAvailable: () => false,
       renderCell: (ov) => (
         <Badge tone="unavailable">
           {ov.unavailable_indicators.water_availability || 'UNAVAILABLE'}
@@ -222,6 +236,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Power Reliability',
       scopeNote: 'No historical feeder outage logs in V1',
       comparable: false,
+      isAvailable: () => false,
       renderCell: (ov) => (
         <Badge tone="unavailable">
           {ov.unavailable_indicators.power_reliability || 'UNAVAILABLE'}
@@ -232,6 +247,7 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
       category: 'Real Estate Market Context',
       scopeNote: '99acres gated (SOURCE_NOT_CLEARED) • NHB/RBI city indices macro only',
       comparable: false,
+      isAvailable: () => false,
       renderCell: (ov) => {
         const pr = ov.property_market_context;
         return (
@@ -246,10 +262,27 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
     },
   ];
 
+  const commonRows = rows.filter((r) => localities.every((ov) => r.isAvailable(ov)));
+  const nonCommonCount = rows.length - commonRows.length;
+  const displayedRows = showLocalitySpecific ? rows : commonRows;
+
   return (
     <Card
       title="Side-by-Side Evidence Comparison Matrix"
-      subtitle="All 11 domains displayed side-by-side with explicit comparability flags and missing-data preservation (never imputed as zero)."
+      subtitle={`Showing ${displayedRows.length} of ${rows.length} indicators (${commonRows.length} common across all selected localities; missing values never imputed as zero).`}
+      action={
+        nonCommonCount > 0 ? (
+          <Button
+            size="sm"
+            variant="secondary"
+            onClick={() => setShowLocalitySpecific((v) => !v)}
+          >
+            {showLocalitySpecific
+              ? 'Show Common Indicators Only'
+              : `Show Unavailable / Locality-Specific (${nonCommonCount})`}
+          </Button>
+        ) : undefined
+      }
     >
       <div className="overflow-x-auto border border-slate-200 rounded-lg">
         <table className="min-w-full divide-y divide-slate-200 text-xs">
@@ -257,23 +290,35 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
             <tr>
               <th className="px-3.5 py-3 text-left min-w-[210px]">Indicator &amp; Scope</th>
               <th className="px-3 py-3 text-left min-w-[110px]">Comparability</th>
-              {localities.map((ov) => (
-                <th key={ov.locality.locality_code} className="px-3.5 py-3 text-left min-w-[190px]">
-                  <span className="text-slate-900 font-bold">{ov.locality.name}</span>
-                </th>
-              ))}
+              {localities.map((ov) => {
+                const availCount = rows.filter((r) => r.isAvailable(ov)).length;
+                return (
+                  <th key={ov.locality.locality_code} className="px-3.5 py-3 text-left min-w-[190px]">
+                    <span className="text-slate-900 font-bold block">{ov.locality.name}</span>
+                    <span className="text-[10px] font-normal text-slate-500">
+                      Coverage: {availCount}/{rows.length} • {ov.locality.coordinate_confidence} conf.
+                    </span>
+                  </th>
+                );
+              })}
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-100 bg-white">
-            {rows.map((row) => (
+            {displayedRows.map((row) => {
+              const isCommon = localities.every((ov) => row.isAvailable(ov));
+              return (
               <tr key={row.category} className="align-top hover:bg-slate-50/60">
                 <td className="px-3.5 py-3">
                   <p className="font-semibold text-slate-900">{row.category}</p>
                   <p className="text-[11px] text-slate-500 mt-0.5">{row.scopeNote}</p>
                 </td>
                 <td className="px-3.5 py-3">
-                  <Badge tone={row.comparable ? 'high' : 'medium'}>
-                    {row.comparable ? 'Comparable' : 'Caution / Macro'}
+                  <Badge tone={!isCommon ? 'unavailable' : row.comparable ? 'high' : 'medium'}>
+                    {!isCommon
+                      ? 'Unavailable / Specific'
+                      : row.comparable
+                        ? 'Comparable'
+                        : 'Caution / Macro'}
                   </Badge>
                 </td>
                 {localities.map((ov) => (
@@ -282,7 +327,8 @@ export const ComparisonMatrixTable: React.FC<ComparisonMatrixTableProps> = ({
                   </td>
                 ))}
               </tr>
-            ))}
+              );
+            })}
           </tbody>
         </table>
       </div>

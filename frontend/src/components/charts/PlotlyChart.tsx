@@ -8,6 +8,7 @@ interface PlotlyChartProps {
   config?: Partial<Config>;
   className?: string;
   height?: number;
+  ariaLabel?: string;
 }
 
 export const PlotlyChart: React.FC<PlotlyChartProps> = ({
@@ -16,6 +17,7 @@ export const PlotlyChart: React.FC<PlotlyChartProps> = ({
   config,
   className = '',
   height = 320,
+  ariaLabel,
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
 
@@ -51,5 +53,12 @@ export const PlotlyChart: React.FC<PlotlyChartProps> = ({
     };
   }, [data, layout, config, height]);
 
-  return <div ref={containerRef} className={`w-full ${className}`} />;
+  return (
+    <div
+      ref={containerRef}
+      role="img"
+      aria-label={ariaLabel || 'Interactive data visualization; see accompanying table for exact values.'}
+      className={`w-full ${className}`}
+    />
+  );
 };

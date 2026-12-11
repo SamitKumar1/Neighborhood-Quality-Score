@@ -50,9 +50,11 @@ export const ReportIssuePage: React.FC = () => {
       </div>
 
       <DisclosureBanner
-        title="Anonymous Reporting by Default"
+        title="Anonymous Reporting &amp; 5-Working-Day Acknowledgement Target"
         tone="info"
         items={[
+          'Use this form for data corrections, incorrect locality associations, licensing/attribution concerns, takedown requests, or material publication issues.',
+          'Acknowledgement Target: The two-developer team aims to acknowledge reports within 5 working days (this is an acknowledgement target, not a promise that every investigation completes within 5 days).',
           'No personal information is required. If you optionally provide a contact email/handle, it is used solely to clarify your report and is never displayed publicly.',
         ]}
       />

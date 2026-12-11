@@ -75,11 +75,11 @@ export const ComparisonPage: React.FC = () => {
       </div>
 
       <DisclosureBanner
-        title="Comparison Integrity Policy"
+        title="Comparison Integrity &amp; Coverage Parity Policy"
         tone="info"
         items={[
           'No overall winner or unapproved composite Quality Score is calculated — inspect differences across each domain directly.',
-          'Missing values remain missing (never converted to zero) and non-comparable scopes are explicitly flagged.',
+          'Missing values remain missing (never converted to zero) and unequal evidence coverage or proxy confidence (e.g., Mohan Nagar low-confidence proxy or Pratap Vihar 5.055 km AQI station) is never treated as equivalent.',
         ]}
       />
 
