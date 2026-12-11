@@ -1,0 +1,17 @@
+# Known Limitations (Canonical Source of Truth)
+
+**Document ID:** `docs/known_limitations.md`  
+**Effective Version:** `v0.1-frozen` (`2026-12-11`)  
+**Usage Rule:** This document is the single canonical source for all public limitations across `README.md`, `docs/final_project_report.md`, `docs/portfolio_case_study.md`, and public UI disclosures.
+
+1. **Geographic Scope & Non-Representativeness:** Covers **5 canonical Ghaziabad pilot localities only** (`Vasundhara`, `Vaishali`, `Indirapuram`, `Pratap Vihar`, `Mohan Nagar`). This is a data-availability demonstration cohort, **not** a random or representative sample of Delhi NCR.
+2. **Geographic Reference & Missing Ward Boundaries:** No official municipal ward boundary polygons are available (`boundary_availability_status = 'unavailable'`). `Mohan Nagar` uses a `low`-confidence metro station proxy (`node:6397652318`, `N=500` Monte Carlo spread `[48.04–55.50]`).
+3. **Data Availability & Freshness:** Datasets have distinct observation windows and batch/periodic cadences (see `docs/phase7_data_as_of_inventory.md`). None of the public V1 scores are live real-time feeds.
+4. **AQI Station-to-Locality Limitations:** AQI values come from identified CPCB/UPPCB monitoring stations, not property-level sensors. `Pratap Vihar` relies on a station `5.055 km` away (`> 5.0 km` full-confidence threshold, flagged `SCORE_AVAILABLE_WITH_LIMITATIONS`).
+5. **Crime Geographic Resolution:** `crime_ghaziabad_historical_v1` (`2010–2022`) contains Ghaziabad district and metropolitan-city aggregates only (`context_only`). It must never be interpreted as a locality-specific or building-level crime rate.
+6. **OSM Completeness & Capacity Limitations:** Education (`186` records) and healthcare (`274` records) are derived from OpenStreetMap; crowd-mapped coverage may be incomplete, includes non-hospital healthcare tags (e.g., pharmacies/veterinary clinics in raw table), and measures proximity/count rather than institutional capacity or quality.
+7. **NDVI vs. Accessible Green Space:** Sentinel-2 NDVI (`10 m`, post-monsoon) measures total spectral vegetation within a circular buffer, including private/unpaved vegetation—not accessible public park area (`osm_green_spaces_v1` is tracked separately).
+8. **Infrastructure Proximity vs. Actual Connectivity:** All distances are straight-line WGS84 geodesic distances, not road travel time, walkability, or guaranteed last-mile access.
+9. **Water & Power Data Gaps:** `Water Availability` and `Power Reliability` are **excluded (`SOURCE_UNAVAILABLE`)** from the V1 Current Quality Score because no validated locality-level historical telemetry exists; they are never imputed as zero.
+10. **Asking Prices vs. Market Indices & Backtest:** `99acres_asking_prices_v1` (`167` rows) is `gated_pending_licensing` (Track B internal only) and reflects asking prices, not registered transaction prices. Public Track A exposes only city-level `NHB RESIDEX` (Ghaziabad) and `RBI HPI` (Delhi). Internal `INFRA-04` backtesting yielded **negative / inconclusive** causal evidence (`+7.464 pp` spurious `2022-Q4` placebo DID).
+11. **ML Deferral & Non-Advisory Nature:** Real-estate ML (`Gate 4`) was **formally deferred** (`DEFERRED_FAILED_THRESHOLDS`; Ridge deferred, XGBoost not attempted; no numerical growth outlook published). Future Infrastructure numerical scoring is also **suppressed** (`INFRA-08`/`09` lack DPR geometry). The platform is an informational research tool—not a property valuation, investment recommendation, or safety guarantee.

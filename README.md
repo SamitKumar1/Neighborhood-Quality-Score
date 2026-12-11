@@ -1,21 +1,48 @@
 # Neighbourhood Quality Score (Ghaziabad V1 Pilot)
 
-An evidence-backed, transparent FastAPI + PostGIS + React/TypeScript platform for exploring neighbourhood quality across five canonical Ghaziabad pilot localities (**Vasundhara**, **Vaishali**, **Indirapuram**, **Pratap Vihar**, **Mohan Nagar**).
+An evidence-backed, transparent neighbourhood intelligence platform for prospective NCR homebuyers, built with **FastAPI**, **PostgreSQL 16 + PostGIS 3.4**, and **React + TypeScript + MapLibre GL + Plotly.js**.
 
-> **Scope & Governance Notice:** This is a limited demonstration/pilot scope—not comprehensive NCR coverage, not a property valuation, and not investment advice. `99acres` asking prices and deferred ML experiments remain strictly internal (Track B) and are blocked at the API boundary.
+---
 
-## Architecture
+## 1. Project Overview, Problem & Intended Users
 
-- `backend/` — FastAPI (`/api/v1/*`), SQLAlchemy/GeoAlchemy2, Alembic migrations, Phase 5 scoring (`v0.1-frozen`), Phase 6 publication policy, and Phase 7 operational CLI (`ops_cli.py`).
-- `frontend/` — React 19 + TypeScript + Vite + Tailwind CSS + MapLibre GL + Plotly.js.
-- `config/` — Frozen methodology (`scoring_spec_v0_1.json`), indicator eligibility (`indicator_eligibility_v1.json`), and Phase 6 readiness config.
-- `scripts/` — Reproducible local demo (`demo_local.sh`), backup & restore verification (`backup_db.sh`, `restore_verify_db.sh`), and uptime/latency monitor (`health_monitor.py`).
-- `docs/` — Phase 1–8 architecture, methodology, backtest, release readiness, runbook, and governance reports.
+- **Problem Statement:** Prospective NCR homebuyers rely on fragmented marketing claims, unverified portal listings, and opaque "overall scores" that conflate air quality, transit proximity, future infrastructure speculation, and property prices.
+- **Intended Users:** Prospective homebuyers researching neighbourhoods in Ghaziabad who want transparent, source-attributed evidence with explicit uncertainty and missingness disclosures.
+- **Actual Release Classification:** **`Internal Demonstration`** (technical, security, publication-boundary, golden-regression, and backup/restore gates pass; external `8–12` participant usability pilot sessions, independent cold-start reproduction, and legal review of Terms remain pending before `Limited Controlled Pilot` / `Public Beta`).
 
-## Reproducible Local Demo
+## 2. Supported Localities & Key Working Capabilities
+
+- **Supported Pilot Localities (`5`):** `Vasundhara`, `Vaishali`, `Indirapuram`, `Pratap Vihar`, `Mohan Nagar`. *(Demonstration scope only — not representative of Delhi NCR.)*
+- **Key Working Capabilities:**
+  - **Current Neighbourhood Quality Score (`v0.1-frozen`):** Evaluates `5` domains (`AQI 0.25`, `Operational Transit 0.25`, `Healthcare 0.20`, `Education 0.15`, `Green Environment 0.15`) with `S0–S4` sensitivity ranges and `N=500` Monte Carlo geographic uncertainty. `Water` and `Power` remain explicitly `SOURCE_UNAVAILABLE` (never zero-imputed).
+  - **Future Infrastructure Assessment:** Separate categorical evidence summary (`INFRA-08`/`09` lack DPR geometry; numerical score suppressed).
+  - **Fair Side-by-Side Comparison:** Common-indicator default across 2–5 localities with per-locality coverage (`availCount/11`) and `coordinate_confidence`; never declares a winner.
+  - **Track A Real-Estate Context:** City-level `NHB RESIDEX` (Ghaziabad) and `RBI HPI` (Delhi) benchmarks only; `99acres` asking prices and deferred ML models remain strictly gated (Track B).
+  - **Operational & Governance Controls:** Runtime kill switch (`publication_overrides` without redeployment), `/sources` (licences & attribution), `/terms` & `/privacy`, `/changelog`, and anonymous `/report-issue`.
+
+## 3. Screenshots & Demonstration Status
+
+- *Desktop screenshots and the 4–6 minute real-app walkthrough recording are pending human desktop capture.*
+- **Static / Read-Only Fallback Archive:** Available immediately without a database at [`static_fallback/index.html`](static_fallback/index.html) (`static_fallback/public_snapshot.json`).
+- **Live Demo Status:** Not currently hosted on a public URL (`Internal Demonstration`); reproducible locally via Docker + `demo_local.sh`. If a live URL is later published and expires after the 3-month pilot, this section will direct users to the tagged archive and `static_fallback/index.html`.
+
+## 4. Architecture & Technology Stack
+
+See [docs/architecture.md](docs/architecture.md) for the full system diagram and trade-offs.
+- **Backend:** Python 3.13, FastAPI, Pydantic v2, SQLAlchemy 2, GeoAlchemy2, Shapely, Alembic (`17` pinned packages in `backend/requirements.txt`).
+- **Database:** PostgreSQL 16 + PostGIS 3.4 (`postgis/postgis:16-3.4-alpine`).
+- **Frontend:** React 19, TypeScript, Vite 8, Tailwind CSS 4, MapLibre GL JS, Plotly.js.
+
+## 5. Data Sources, Licensing & Methodology
+
+- **Code Licence:** [MIT License](LICENSE) (applies to original source code only; does not grant rights to third-party data).
+- **Data Sources (`16` public, `2` restricted):** Auto-inventoried in [docs/generated/phase9_evidence_inventory.md](docs/generated/phase9_evidence_inventory.md). Includes OpenStreetMap (`ODbL 1.0`), Copernicus Sentinel-2, CPCB/UPPCB (`GODL-India`), NCRB/UP Police (`context_only`), NHB RESIDEX, RBI HPI, and NCRTC/DMRC official milestones. See [docs/phase9_licence_and_attribution_audit.md](docs/phase9_licence_and_attribution_audit.md).
+- **Methodology:** [docs/phase5_methodology.md](docs/phase5_methodology.md) (`v0.1-frozen`).
+
+## 6. Installation, Local Execution & Testing
 
 1. Copy `.env.example` to `.env` and `frontend/.env.example` to `frontend/.env`, setting a local `POSTGRES_PASSWORD`.
-2. Initialize PostgreSQL/PostGIS, apply Alembic migrations, and run pre-publication quality checks:
+2. Start PostGIS, run migrations, and execute pre-publication quality checks:
    ```bash
    ./scripts/demo_local.sh
    ```
@@ -29,31 +56,22 @@ An evidence-backed, transparent FastAPI + PostGIS + React/TypeScript platform fo
    ```
 5. Open `http://localhost:5173`.
 
-## Verification Commands
+### Verification Commands
+```bash
+# Backend RC suite (golden regression, security, publication boundary, kill switch, E2E)
+cd backend && ./venv/bin/pytest \
+  tests/test_phase8_golden_regression_and_anchors.py \
+  tests/test_phase7_security_and_publication_boundary.py \
+  tests/test_phase7_ops_and_kill_switch.py \
+  tests/test_phase7_e2e_and_failure_states.py \
+  tests/test_phase6_publication_controls.py \
+  tests/test_health.py -q
 
-- **Backend Phase 7 & 8 Regression:**
-  ```bash
-  cd backend && ./venv/bin/pytest \
-    tests/test_phase8_golden_regression_and_anchors.py \
-    tests/test_phase7_security_and_publication_boundary.py \
-    tests/test_phase7_ops_and_kill_switch.py \
-    tests/test_phase7_e2e_and_failure_states.py \
-    tests/test_phase6_publication_controls.py \
-    tests/test_health.py -v
-  ```
-- **Frontend Build & Lint:**
-  ```bash
-  cd frontend && npm run build && npm run lint
-  ```
-- **Backup & Restore Verification:**
-  ```bash
-  ./scripts/backup_db.sh ./backups
-  ./scripts/restore_verify_db.sh ./backups/<dump-file>.dump
-  ```
+# Frontend type-check, production build, and lint
+cd frontend && npm run build && npm run lint
+```
 
-## Key Documentation
-- [Phase 7 Completion & Portfolio Report](docs/phase7_completion_report.md)
-- [Phase 8 Completion Report](docs/phase8_completion_report.md)
-- [Phase 8 Release Decision & Governance](docs/phase8_release_decision.md)
-- [Operational Runbook](docs/phase7_runbook.md)
-- [Data As-Of Inventory](docs/phase7_data_as_of_inventory.md)
+## 7. Known Limitations & Future Work
+
+- **Canonical Limitations:** See [docs/known_limitations.md](docs/known_limitations.md) (5-locality scope, `Mohan Nagar` `low`-confidence proxy, `Pratap Vihar` `5.055 km` AQI station, district-only crime, `Water`/`Power` `SOURCE_UNAVAILABLE`, `INFRA-08`/`09` suppressed, `99acres` gated, `INFRA-04` backtest negative/inconclusive, ML deferred).
+- **Future Work:** Execute external `8–12` participant usability pilot & independent cold-start reproduction, complete field second-source verification of OSM facilities, obtain legal review of Terms & Disclaimer, and evaluate utility-level water/power telemetry.

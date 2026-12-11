@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neighbourhood Quality Score — Read-Only Static Archive</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; color: #0f172a; line-height: 1.5; }
+    .banner { background: #fef3c7; border: 1px solid #f59e0b; padding: 0.75rem 1rem; border-radius: 8px; margin-bottom: 1.5rem; font-size: 0.9rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: 0.9rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 0.5rem 0.75rem; text-align: left; }
+    th { background: #f1f5f9; }
+    footer { border-top: 1px solid #e2e8f0; padding-top: 1rem; margin-top: 2rem; font-size: 0.8rem; color: #475569; }
+  </style>
+</head>
+<body>
+  <h1>Neighbourhood Quality Score (Ghaziabad V1 Pilot)</h1>
+  <div class="banner">
+    <strong>Read-Only Static Snapshot</strong> • Generated: <code>2026-12-11T10:46:43.994851+00:00</code> • Methodology: <code>v0.1-frozen</code>.<br/>
+    This archived view is read-only and does not reflect live updates. Not a property valuation, investment recommendation, or NCR-wide survey.
+  </div>
+
+  <h2>1. Current Neighbourhood Quality Scores (5 Canonical Pilot Localities)</h2>
+  <p>Includes Air Quality, Green Environment, Education, Healthcare, and Operational Transit. <strong>Water Availability</strong> and <strong>Power Reliability</strong> are <code>SOURCE_UNAVAILABLE</code> (excluded, never zero-imputed).</p>
+  <table>
+    <thead><tr><th>Locality</th><th>Central Score</th><th>Sensitivity Range (S0–S4)</th><th>Publication State</th><th>Coord. Confidence</th></tr></thead>
+    <tbody><tr><td><strong>Indirapuram</strong></td><td>56</td><td>52–63</td><td>SCORE_AVAILABLE</td><td>medium</td></tr><tr><td><strong>Mohan Nagar</strong></td><td>53</td><td>46–58</td><td>SCORE_AVAILABLE_WITH_LIMITATIONS</td><td>low</td></tr><tr><td><strong>Pratap Vihar</strong></td><td>44</td><td>39–50</td><td>SCORE_AVAILABLE_WITH_LIMITATIONS</td><td>medium</td></tr><tr><td><strong>Vaishali</strong></td><td>64</td><td>60–71</td><td>SCORE_AVAILABLE_WITH_LIMITATIONS</td><td>medium</td></tr><tr><td><strong>Vasundhara</strong></td><td>57</td><td>55–63</td><td>SCORE_AVAILABLE</td><td>high</td></tr></tbody>
+  </table>
+
+  <h2>2. Future Infrastructure &amp; Real-Estate Context</h2>
+  <ul>
+    <li><strong>Future Infrastructure:</strong> Categorical evidence summary only (<code>CATEGORICAL_EVIDENCE_SUMMARY_ONLY</code>); numerical score suppressed (<code>INFRA-08</code>/<code>09</code> lack DPR geometry).</li>
+    <li><strong>Real Estate (Track A):</strong> City-level NHB RESIDEX (Ghaziabad) and RBI HPI (Delhi) only (117 benchmark records). <code>99acres</code> asking prices remain gated (Track B) and are excluded.</li>
+    <li><strong>Full Machine-Readable Public Snapshot:</strong> <a href="./public_snapshot.json">public_snapshot.json</a></li>
+  </ul>
+
+  <footer>
+    Data Attribution: © OpenStreetMap contributors (ODbL) • Contains modified Copernicus Sentinel-2 data • CPCB • NCRB • NHB RESIDEX • RBI HPI • NCRTC/DMRC.<br/>
+    Code Licence: MIT (does not grant rights to third-party data).
+  </footer>
+</body>
+</html>

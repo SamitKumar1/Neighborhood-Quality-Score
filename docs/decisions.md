@@ -731,6 +731,52 @@ Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
 
 ---
 
+## Phase 9 — Task 9.1: Final Scope Freeze & Freeze Protocol
+
+**Status:**
+Scope Frozen (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 1)
+
+**Frozen Baseline:**
+- `5` canonical Ghaziabad localities (`v0.1-frozen` Current Quality Score, categorical Future Infrastructure, Track A Real Estate).
+- Auto-generated evidence inventory (`docs/generated/phase9_evidence_inventory.json`, `0` warnings).
+- **Freeze Protocol:** After Gate 1 approval, changes to data, methodology, and scores are prohibited except documented release-blocking defects approved by both developers with required retesting.
+- **Public Repo Export Note (D2):** Track B `99acres_*.csv` research files in the internal working repo must be excluded from any public repository/archive release.
+
+**Reference:**
+- [Phase 9 Release Scope](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_release_scope.md)
+- [Phase 9 Security & Leakage Audit](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_repository_security_and_leakage_audit.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-11
+
+---
+
+## Phase 9 — Task 9.4: Final Release Decision, Sunset Plan & Project Closure
+
+**Status:**
+Recorded (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 4)
+
+**Final Decisions:**
+1. **Final Release Classification:** **`Internal Demonstration`** (no automatic promotion; transitions to `Limited Controlled Pilot` only after external usability pilot, independent cold-start reproduction, and outside methodology review pass).
+2. **Maintain-or-Sunset Decision:** **Option B — Sunset & Archived Mode** (`static_fallback/index.html` + `public_snapshot.json`) as the permanent default, with a bounded 3-month pilot window if hosted.
+3. **Methodology & Scope:** Frozen at `v0.1-frozen` across `5` canonical Ghaziabad localities (`16` public datasets, `2` restricted datasets excluded).
+
+**References:**
+- [Phase 9 Release Decision](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_release_decision.md)
+- [Phase 9 Maintenance or Sunset Plan](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_maintenance_or_sunset.md)
+- [Phase 9 Completion Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_completion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
+
+**Date:**
+2026-12-11
+
+---
+
 ## Phase 7 — Task 7.6: Pre-Registered Homebuyer Usability Pilot Protocol
 
 **Status:**
@@ -773,19 +819,23 @@ Frozen Prior to Participant Recruitment (`2026-12-11`)
 
 ---
 
-## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+## Phase 9 — Task 9.4: Final Release Decision, Sunset Plan & Project Closure
 
 **Status:**
-Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+Recorded (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 4)
 
-**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
-- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
-- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
-- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+**Final Decisions:**
+1. **Final Release Classification:** **`Internal Demonstration`** (no automatic promotion; transitions to `Limited Controlled Pilot` only after external usability pilot, independent cold-start reproduction, and outside methodology review pass).
+2. **Maintain-or-Sunset Decision:** **Option B — Sunset & Archived Mode** (`static_fallback/index.html` + `public_snapshot.json`) as the permanent default, with a bounded 3-month pilot window if hosted.
+3. **Methodology & Scope:** Frozen at `v0.1-frozen` across `5` canonical Ghaziabad localities (`16` public datasets, `2` restricted datasets excluded).
 
-**Governance & Release Classification Decision:**
-- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
-- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+**References:**
+- [Phase 9 Release Decision](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_release_decision.md)
+- [Phase 9 Maintenance or Sunset Plan](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_maintenance_or_sunset.md)
+- [Phase 9 Completion Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_completion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 **Date:**
 2026-12-11
@@ -817,19 +867,23 @@ Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 ---
 
-## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+## Phase 9 — Task 9.4: Final Release Decision, Sunset Plan & Project Closure
 
 **Status:**
-Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+Recorded (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 4)
 
-**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
-- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
-- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
-- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+**Final Decisions:**
+1. **Final Release Classification:** **`Internal Demonstration`** (no automatic promotion; transitions to `Limited Controlled Pilot` only after external usability pilot, independent cold-start reproduction, and outside methodology review pass).
+2. **Maintain-or-Sunset Decision:** **Option B — Sunset & Archived Mode** (`static_fallback/index.html` + `public_snapshot.json`) as the permanent default, with a bounded 3-month pilot window if hosted.
+3. **Methodology & Scope:** Frozen at `v0.1-frozen` across `5` canonical Ghaziabad localities (`16` public datasets, `2` restricted datasets excluded).
 
-**Governance & Release Classification Decision:**
-- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
-- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+**References:**
+- [Phase 9 Release Decision](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_release_decision.md)
+- [Phase 9 Maintenance or Sunset Plan](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_maintenance_or_sunset.md)
+- [Phase 9 Completion Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_completion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 **Date:**
 2026-12-11
@@ -860,19 +914,23 @@ Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 ---
 
-## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+## Phase 9 — Task 9.4: Final Release Decision, Sunset Plan & Project Closure
 
 **Status:**
-Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+Recorded (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 4)
 
-**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
-- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
-- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
-- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+**Final Decisions:**
+1. **Final Release Classification:** **`Internal Demonstration`** (no automatic promotion; transitions to `Limited Controlled Pilot` only after external usability pilot, independent cold-start reproduction, and outside methodology review pass).
+2. **Maintain-or-Sunset Decision:** **Option B — Sunset & Archived Mode** (`static_fallback/index.html` + `public_snapshot.json`) as the permanent default, with a bounded 3-month pilot window if hosted.
+3. **Methodology & Scope:** Frozen at `v0.1-frozen` across `5` canonical Ghaziabad localities (`16` public datasets, `2` restricted datasets excluded).
 
-**Governance & Release Classification Decision:**
-- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
-- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+**References:**
+- [Phase 9 Release Decision](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_release_decision.md)
+- [Phase 9 Maintenance or Sunset Plan](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_maintenance_or_sunset.md)
+- [Phase 9 Completion Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_completion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 **Date:**
 2026-12-11
@@ -895,19 +953,29 @@ Frozen Prior to Audit Execution (`2026-12-11`)
 
 ---
 
-## Phase 8 — Task 8.6: Second Usability Pilot Protocol & Release Governance
+
+---
+
+
+---
+
+## Phase 9 — Task 9.4: Final Release Decision, Sunset Plan & Project Closure
 
 **Status:**
-Protocol Frozen (`2026-12-11`); External Human Sessions Pending (Gate 6)
+Recorded (`2026-12-11`); Pending Developer 1 & Developer 2 Joint Sign-Off (Gate 4)
 
-**Comprehension Question Set (Phase 7 `Q1–Q10` Unchanged + 2 Phase 8 Questions, `>= 80%` Per-Question Bar):**
-- `Q1–Q10`: Retained verbatim from Phase 7 Task 7.6.
-- `Q11`: *Why might a comparison show only the common indicator set?* -> **To ensure fair comparison across indicators available for all selected localities without concealing unequal coverage.**
-- `Q12`: *Does a passing facility audit prove that the underlying source is complete?* -> **No. A passing sample does not prove complete OpenStreetMap or source coverage.**
+**Final Decisions:**
+1. **Final Release Classification:** **`Internal Demonstration`** (no automatic promotion; transitions to `Limited Controlled Pilot` only after external usability pilot, independent cold-start reproduction, and outside methodology review pass).
+2. **Maintain-or-Sunset Decision:** **Option B — Sunset & Archived Mode** (`static_fallback/index.html` + `public_snapshot.json`) as the permanent default, with a bounded 3-month pilot window if hosted.
+3. **Methodology & Scope:** Frozen at `v0.1-frozen` across `5` canonical Ghaziabad localities (`16` public datasets, `2` restricted datasets excluded).
 
-**Governance & Release Classification Decision:**
-- **Current Classification:** `Internal Demonstration` (target `Limited Controlled Pilot` once `8–12` external sessions pass).
-- **Public Beta Status:** **Not Approved** (Terms & Disclaimer have not undergone qualified legal review, and external usability pilot sessions are pending).
+**References:**
+- [Phase 9 Release Decision](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_release_decision.md)
+- [Phase 9 Maintenance or Sunset Plan](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_maintenance_or_sunset.md)
+- [Phase 9 Completion Report](file:///Users/samitkumar/Desktop/Neighborhood-Quality-Score/docs/phase9_completion_report.md)
+
+**Agreed by:**
+Pending Developer 1 and Developer 2 Joint Sign-Off.
 
 **Date:**
 2026-12-11
