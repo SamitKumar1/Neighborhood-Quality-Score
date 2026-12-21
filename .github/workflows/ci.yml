@@ -53,6 +53,12 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements.txt
       - run: alembic upgrade head
+      - name: Populate the disposable PostGIS test database
+        run: |
+          python -m app.ingestion.cli ingest all --batch-size 1000 > "$RUNNER_TEMP/ingestion.json"
+          PYTHONPATH=. python tests/seed_infrastructure.py
+          python -m app.geospatial.cli all > "$RUNNER_TEMP/geospatial.json"
+          python -m app.scoring.cli --persist
       - run: pytest tests/test_phase7_security_and_publication_boundary.py tests/test_phase6_publication_controls.py tests/test_health.py -v
       - run: pytest -q
 
